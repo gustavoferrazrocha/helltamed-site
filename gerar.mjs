@@ -81,10 +81,18 @@ function redes(j) {
 }
 
 const modelo = ler("src/modelo.html");
+
+// ---------- fichas das criaturas (dados/criaturas.json, gerado por importar-do-jogo.mjs) ----------
+// O jogo sai em portugues e ingles: pt-br usa o texto das habilidades em portugues, os outros idiomas o ingles do jogo.
+const FICHAS = JSON.parse(ler("dados/criaturas.json")).criaturas;
+const fichas = (codigo) => Object.fromEntries(Object.entries(FICHAS).map(([id, c]) => [id, {
+  a: c.atributos, r: c.resistencias,
+  h: c.habilidades.map((h) => [...h[codigo === "pt-br" ? "pt" : "en"], h.mana ?? null, h.recarga ?? null]),
+}]));
 function pagina({ codigo, j }) {
   const lang = j._idioma.html_lang;
   const lista = idiomas.map((o) => `<li><a href="../${o.codigo}/" hreflang="${o.j._idioma.html_lang}" lang="${o.j._idioma.html_lang}" data-codigo="${o.codigo}"${o.codigo === codigo ? ' aria-current="page"' : ""}>${esc(o.j._idioma.nome)}</a></li>`).join("");
-  const dados = JSON.stringify({ el: j.el, raridade: j.raridade, papel: j.papel, criatura: j.criatura, pet: j.pet, circulos: j.lista_circulos, ui: j.ui }).replace(/</g, "\\u003c");
+  const dados = JSON.stringify({ el: j.el, raridade: j.raridade, papel: j.papel, criatura: j.criatura, pet: j.pet, circulos: j.lista_circulos, ui: j.ui, ficha: j.ficha, fichas: fichas(codigo), fichaEmIngles: !["pt-br", "en"].includes(codigo) }).replace(/</g, "\\u003c");
   const especiais = {
     raiz: "../",
     // og:image e twitter:image precisam de endereço absoluto; sem "url" no site.json, caem para relativo

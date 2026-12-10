@@ -11,6 +11,8 @@ Site estático de apresentação, em 11 idiomas. Não tem framework nem dependê
 | `site.json` | Lista de idiomas, idioma padrão e URL pública do site. |
 | `gerar.mjs` | Gera `/<idioma>/index.html` e a raiz `index.html`. |
 | `img/` | Arte do jogo (sprites, fundos, pets). |
+| `dados/criaturas.json` | Atributos e habilidades das criaturas. **Gerado** por `importar-do-jogo.mjs`. |
+| `importar-do-jogo.mjs` | Lê o jogo e atualiza `dados/criaturas.json`. |
 | `index.html`, `pt-br/`, `en/`… | **Gerados.** Não edite à mão; faça commit deles. |
 
 A raiz (`/`) manda o visitante para o idioma do navegador (ou o último escolhido no seletor); sem correspondência, vai para o inglês.
@@ -48,6 +50,18 @@ o quadro mostra um placeholder "Em breve" sobre arte do jogo desfocada. Para pô
 Vídeo (`.mp4`/`.webm`) toca mudo e em loop, e pesa bem menos que GIF: prefira para gravações do jogo.
 Quadros com mídia abrem ampliados ao clicar. As legendas ficam em `midia.*` nos textos (as das telas reaproveitam
 nomes já traduzidos, como `refugio.titulo`).
+
+## Ficha das criaturas (modal)
+
+Clicar num card da seção Criaturas abre a ficha: atributos base (antes de raridade, nível e equipamento)
+e as 4 habilidades (Ataque Básico, Passiva, Perseguição, Ultimate, com mana e recarga da Ultimate).
+As setas ‹ › e as do teclado passam para a criatura seguinte da lista filtrada.
+
+- Dados: `dados/criaturas.json`, **gerado** a partir do jogo. Não edite à mão. Quando o balanceamento mudar:
+  `node importar-do-jogo.mjs "C:\Users\goeh\Documents\Helltamed"` e depois `node gerar.mjs`.
+  O script só lê o jogo (`data/characters`, `data/skills`, `data/idiomas/en.json`).
+- Texto das habilidades: pt-br usa o português do jogo; os outros 10 idiomas usam o inglês oficial do jogo
+  (os 9 idiomas só do site mostram um aviso). Rótulos da ficha ficam em `ficha.*` nos textos.
 
 ## Adicionar um idioma
 
