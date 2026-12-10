@@ -4,7 +4,7 @@
     "titulo": "Hell Tamed : RPG de collection aux combats tactiques automatiques",
     "descricao": "Apprivoisez des créatures, placez une équipe de quatre sur une grille 3x3 et descendez les Neuf Cercles de l'Enfer. Combats automatiques en temps réel, combos et Ultimes."
   },
-  "nav": { "rotulo": "Principal", "como": "Comment ça marche", "combate": "Combat", "criaturas": "Créatures", "circulos": "Les Cercles", "sistemas": "Systèmes", "duvidas": "FAQ", "idioma": "Langue" },
+  "nav": { "rotulo": "Principal", "como": "Comment ça marche", "combate": "Combat", "criaturas": "Créatures", "circulos": "Les Cercles", "sistemas": "Systèmes", "duvidas": "FAQ", "idioma": "Langue", "midia": "Médias" },
   "hero": {
     "lema": "Personne ne descend seul.",
     "texto": "Un RPG de collection aux combats tactiques automatiques. Apprivoisez des créatures, placez une équipe de quatre sur la grille et descendez les Neuf Cercles de l'Enfer. La victoire revient à qui compose la bonne équipe, pas à qui clique le plus vite."
@@ -25,6 +25,7 @@
   "passo2": { "titulo": "Partez en chasse", "texto": "Choisissez la région et la difficulté. Cinq vagues en 3 à 5 minutes, qui se répètent en boucle." },
   "passo3": { "titulo": "Ramassez le butin", "texto": "Équipement, matériaux, copies et, avec de la chance, une créature sauvage prête à combattre à vos côtés." },
   "passo4": { "titulo": "Investissez et descendez plus bas", "texto": "Niveaux, Éveils, Forge et Marques. Réunissez le Sceau du Seigneur et affrontez le boss du Cercle." },
+  "midia": { "titulo": "Le jeu en mouvement", "texto": "Captures et GIF tirés directement du jeu en développement. Les images arriveront ici au fil de l'avancée de Hell Tamed.", "captura": "Capture", "em_breve": "Bientôt", "leg_hunt": "Une chasse : combos en chaîne et Ultimate", "leg_time": "Composer l'équipe sur la grille 3x3", "anterior": "Précédent", "proximo": "Suivant", "fechar": "Fermer" },
   "combate": { "titulo": "Combat tactique en temps réel" },
   "regra1": { "icone": "A", "titulo": "ATB continu, sans tours", "texto": "Chaque créature a sa propre barre. Plus de Vitesse, plus d'actions. Le mode auto est activé ; vous choisissez seulement quand lancer chaque Ultime et sur quelle cible." },
   "regra2": { "icone": "C", "titulo": "Chaînes de combo", "texto": "L'Attaque de base applique un état. Les alliés qui y réagissent poursuivent la cible l'un après l'autre, et la chaîne remplit le mana de l'équipe." },

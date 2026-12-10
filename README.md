@@ -27,6 +27,19 @@ O gerador para sem gerar nada se algum idioma não tiver uma chave, estiver vazi
 
 `lista_circulos` tem um item por Círculo, na ordem I a IX: `[nome, pecado, elemento, condição nova, Senhor]`.
 
+## Seção de mídia (capturas e GIFs)
+
+A seção `#midia` em `src/modelo.html` tem 6 quadros (`<figure class="shot" data-src="">`). Com `data-src` vazio,
+o quadro mostra um placeholder "Em breve" sobre arte do jogo desfocada. Para pôr a mídia de verdade:
+
+1. Copie o arquivo para `img/midia/` (ex.: `img/midia/hunt.mp4`).
+2. No quadro certo, preencha `data-src="hunt.mp4"`. Aceita `.png .jpg .webp .gif .mp4 .webm`.
+3. Rode `node gerar.mjs`.
+
+Vídeo (`.mp4`/`.webm`) toca mudo e em loop, e pesa bem menos que GIF: prefira para gravações do jogo.
+Quadros com mídia abrem ampliados ao clicar. As legendas ficam em `midia.*` nos textos (as das telas reaproveitam
+nomes já traduzidos, como `refugio.titulo`).
+
 ## Adicionar um idioma
 
 Copie `textos/en.json` para `textos/<codigo>.json`, traduza, preencha `_idioma` e acrescente o código em `site.json`.
