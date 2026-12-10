@@ -88,3 +88,14 @@ isso cria as tags `hreflang` e `canonical` que os buscadores usam para mostrar o
 
 No inglês, nomes de criaturas, pets, regiões e condições seguem o `data/idiomas/en.json` do jogo.
 Nos outros idiomas foram traduzidos para o site; o jogo em si sai em português e inglês.
+
+## Árvore da Conta (seção `#arvore`)
+
+Versão de bolso das Marcas do Domador do jogo (Árvore da Conta v2): 54 das ~325 marcas, com os nomes, valores,
+escolhas únicas e a curva de custo do jogo (`peso × (100 + 11 × (N − 1)^1,6)`, peso 1 / 1,5 / 3). O visitante começa
+com 8.000 Ossos de teste.
+
+- Desenho e regras: bloco `ÁRVORE DA CONTA` no fim de `src/modelo.html` (função `n(...)` = um nó).
+- Textos: chave `arvore` em `textos/<idioma>.json` (nomes em `arvore.no`, efeitos em `arvore.ef`).
+- Ícones: `img/arvore/`, copiados de `assets/arvore_da_conta/icone_*.png` do jogo (sem o prefixo `icone_`).
+

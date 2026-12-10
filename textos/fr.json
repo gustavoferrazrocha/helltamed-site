@@ -240,5 +240,24 @@
       "sucesso": "L'ACIER A CÉDÉ",
       "falha": "LA BRAISE S'EST ÉTEINTE"
     }
+  },
+  "arvore": {
+    "titulo": "Gravez vos Marques",
+    "texto": "Une version de poche de l'Arbre du Compte. Partez du Feu de camp et gravez des marques voisines avec des Os. Chaque marque coûte plus que la précédente, et les choix uniques scellent leurs rivales. Le jeu compte environ 325 marques ; ici, 54.",
+    "rotulo": "Arbre du Compte interactif",
+    "ossos": "Os",
+    "marcas": "Marques gravées",
+    "proxima": "Marque suivante",
+    "gravar": "Graver la marque · {custo}",
+    "gravar_vazio": "Graver la marque",
+    "desfazer": "Annuler",
+    "recomecar": "Recommencer",
+    "nota": "Touchez une marque pour voir son effet, puis touchez-la à nouveau pour la graver. Dans le jeu, les Os viennent des chasses, et retirer une marque (Cautériser) coûte des Os sans rien rembourser.",
+    "tipo": {"inicio": "Départ", "marca": "Marque", "notavel": "Marque notable", "juramento": "Serment"},
+    "estado": {"inicio": "Toute marque commence ici.", "gravada": "Gravée.", "disponivel": "Disponible : {custo} Os.", "caro": "Pas assez d'Os : coûte {custo}.", "longe": "Gravez d'abord une marque voisine.", "selada": "Scellée : vous avez déjà choisi {nome}."},
+    "unica": {"frente": "Choix unique : une seule formation de la Colonne Avant.", "equipe": "Choix unique : un style d'équipe.", "juramento": "Choix unique : un Serment élémentaire.", "selo": "Choix unique : un Seigneur (ou l'Hérétique)."},
+    "regiao": {"guerra": "Guerre", "correntes": "Chaînes", "afinidades": "Affinités", "senhores": "Les Neuf Seigneurs", "cacada": "Chasse", "espolio": "Butin"},
+    "no": {"fogueira": "Feu de camp", "carne": "Passage de la Chair", "furia": "Passage de la Fureur", "osso": "Passage de l'Os", "instinto": "Instinct infernal", "encruzilhada": "Carrefour de l'Avant", "slot1": "Débloquer l'Emplacement I", "vital": "Formation vitale", "ferro": "Formation de fer", "amigos": "Plus qu'amis", "lobo": "Loup solitaire", "elo": "Maillon", "elo_ferro": "Maillon de fer", "golpe": "Coup", "golpe_seco": "Coup sec", "corrente": "Chaîne infinie", "afinidade": "Affinité", "altar": "Autel des Serments", "jur_fogo": "Serment du Feu", "jur_agua": "Serment de l'Eau", "jur_terra": "Serment de la Terre", "brasa": "Braise éternelle", "mare": "Marée vive", "rocha": "Roche vive", "sangue": "Sang pur", "oferenda": "Offrande", "trono": "Trône brisé", "jur_senhor": "Serment à {senhor}", "herege": "Hérétique", "rastreio": "Pistage", "cacador": "Chasseur aguerri", "solitario": "Chasseur solitaire", "faro": "Flair", "faro_selo": "Flair du Sceau", "tesouro": "Trésor", "prosperidade": "Prospérité infernale", "acumulo": "Accumulation", "bolso": "Poche profonde", "bandeja_funda": "Plateau profond"},
+    "ef": {"fogueira": "Le cœur de l'arbre, toujours allumé.", "vida_time": "+{v} % de Vie pour toute l'équipe", "poder_time": "+{v} % de Puissance pour toute l'équipe", "defesa_time": "+{v} % de Défense pour toute l'équipe", "vida_max": "+{v} % de Vie max. pour tous les personnages", "slot": "Débloque +{v} place dans l'équipe", "vital": "Colonne Avant : le bonus devient {v} % de Vie", "ferro": "Colonne Avant : le bonus devient {v} % de Défense", "persegue": "+{v} % de dégâts de Poursuite pour toute l'équipe", "basico": "+{v} % de dégâts de l'Attaque de base pour toute l'équipe", "velocidade": "+{v} % de Vitesse pour toute l'équipe", "critico": "+{v} % de Chance critique pour toute l'équipe", "el_juramento": "+{v} % de Vie et +{v} % de Puissance pour les personnages {el}", "brasa": "+8 % de Chance critique et +6 % de Puissance pour les personnages Feu", "mare": "+15 % de Puissance de soin et +6 % de Vie pour les personnages Eau", "rocha": "+15 % de Défense et +6 % de Vie pour les personnages Terre", "ossos": "+{v} % d'Os reçus", "rastro": "Piste de tous les Sceaux raccourcie de {v} %", "selo": "Chance du Sceau de {senhor} +{v} %", "xp": "+{v} % d'XP pour l'équipe", "bandeja": "+{v} places sur le Plateau du butin", "k_amigos": "Serment : l'équipe compte au plus 2 personnages, qui deviennent bien plus forts.", "k_lobo": "Serment : un seul personnage combat, avec la puissance de toute une équipe.", "k_corrente": "Serment : les Poursuites frappent bien plus fort, mais l'Ultime coûte plus de mana.", "k_sangue": "Serment : le bonus de l'élément juré vaut 50 % de plus ; les personnages d'un autre élément perdent 10 % de Vie.", "k_herege": "Serment : tous les Sceaux tombent 20 % plus souvent, mais vous ne jurez fidélité à aucun Seigneur.", "k_solitario": "Serment : l'équipe apprend bien plus vite, mais ceux qui restent dehors n'apprennent rien.", "k_acumulo": "Serment : beaucoup plus d'Os, mais l'équipe apprend plus lentement."}
   }
 }

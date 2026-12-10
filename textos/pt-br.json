@@ -240,5 +240,24 @@
       "sucesso": "O AÇO ACEITOU",
       "falha": "A BRASA APAGOU"
     }
+  },
+  "arvore": {
+    "titulo": "Grave as suas Marcas",
+    "texto": "Uma versão de bolso da Árvore da Conta. Comece na Fogueira e grave marcas vizinhas com Ossos. Cada marca custa mais que a anterior, e as escolhas únicas selam as rivais. No jogo são cerca de 325 marcas; aqui, 54.",
+    "rotulo": "Árvore da Conta interativa",
+    "ossos": "Ossos",
+    "marcas": "Marcas gravadas",
+    "proxima": "Próxima marca",
+    "gravar": "Gravar marca · {custo}",
+    "gravar_vazio": "Gravar marca",
+    "desfazer": "Desfazer",
+    "recomecar": "Recomeçar",
+    "nota": "Toque numa marca para ver o efeito e toque de novo para gravar. No jogo, os Ossos vêm das hunts, e retirar uma marca (Cauterizar) custa Ossos e não devolve nada.",
+    "tipo": {"inicio": "Início", "marca": "Marca", "notavel": "Marca notável", "juramento": "Juramento"},
+    "estado": {"inicio": "Toda marca começa aqui.", "gravada": "Gravada.", "disponivel": "Disponível: {custo} Ossos.", "caro": "Ossos insuficientes: custa {custo}.", "longe": "Grave antes uma marca vizinha.", "selada": "Selada: você já escolheu {nome}."},
+    "unica": {"frente": "Escolha única: só uma formação da Coluna da Frente.", "equipe": "Escolha única: um estilo de equipe.", "juramento": "Escolha única: um Juramento Elemental.", "selo": "Escolha única: um Senhor (ou o Herege)."},
+    "regiao": {"guerra": "Guerra", "correntes": "Correntes", "afinidades": "Afinidades", "senhores": "Os Nove Senhores", "cacada": "Caçada", "espolio": "Espólio"},
+    "no": {"fogueira": "Fogueira", "carne": "Passagem da Carne", "furia": "Passagem da Fúria", "osso": "Passagem do Osso", "instinto": "Instinto Infernal", "encruzilhada": "Encruzilhada da Frente", "slot1": "Desbloquear Slot Extra I", "vital": "Formação Vital", "ferro": "Formação de Ferro", "amigos": "Mais que Amigos", "lobo": "Lobo Solitário", "elo": "Elo", "elo_ferro": "Elo de Ferro", "golpe": "Golpe", "golpe_seco": "Golpe Seco", "corrente": "Corrente Infinita", "afinidade": "Afinidade", "altar": "Altar dos Juramentos", "jur_fogo": "Juramento de Fogo", "jur_agua": "Juramento da Água", "jur_terra": "Juramento de Terra", "brasa": "Brasa Eterna", "mare": "Maré Viva", "rocha": "Rocha Viva", "sangue": "Sangue Puro", "oferenda": "Oferenda", "trono": "Trono Partido", "jur_senhor": "Juramento a {senhor}", "herege": "Herege", "rastreio": "Rastreio", "cacador": "Caçador Experiente", "solitario": "Caçador Solitário", "faro": "Faro", "faro_selo": "Faro do Selo", "tesouro": "Tesouro", "prosperidade": "Prosperidade Infernal", "acumulo": "Acúmulo", "bolso": "Bolso Fundo", "bandeja_funda": "Bandeja Funda"},
+    "ef": {"fogueira": "O centro da árvore, sempre acesa.", "vida_time": "+{v}% de Vida para todo o time", "poder_time": "+{v}% de Poder para todo o time", "defesa_time": "+{v}% de Defesa para todo o time", "vida_max": "+{v}% de Vida Máxima para todos os personagens", "slot": "Libera +{v} vaga no time", "vital": "Coluna da Frente: o bônus passa a {v}% de Vida", "ferro": "Coluna da Frente: o bônus passa a {v}% de Defesa", "persegue": "+{v}% de dano das Perseguições para todo o time", "basico": "+{v}% de dano do Básico para todo o time", "velocidade": "+{v}% de Velocidade para todo o time", "critico": "+{v}% de Chance Crítica para todo o time", "el_juramento": "+{v}% de Vida e +{v}% de Poder para os personagens de {el}", "brasa": "+8% de Chance Crítica e +6% de Poder para os personagens de Fogo", "mare": "+15% de Poder de Cura e +6% de Vida para os personagens de Água", "rocha": "+15% de Defesa e +6% de Vida para os personagens de Terra", "ossos": "+{v}% de Ossos recebidos", "rastro": "Rastro de todos os Selos {v}% mais curto", "selo": "Chance do Selo de {senhor} +{v}%", "xp": "+{v}% de XP para o time", "bandeja": "+{v} vagas na Bandeja do Saque", "k_amigos": "Juramento: a equipe fica com no máximo 2 personagens, e eles ficam muito mais fortes.", "k_lobo": "Juramento: só um personagem luta, com o poder de um time inteiro.", "k_corrente": "Juramento: as Perseguições batem muito mais forte, mas a Ultimate custa mais mana.", "k_sangue": "Juramento: o bônus do elemento jurado vale 50% a mais; quem é de outro elemento perde 10% de Vida.", "k_herege": "Juramento: todos os Selos caem 20% mais, mas você não jura a nenhum Senhor.", "k_solitario": "Juramento: o time aprende muito mais rápido, mas quem fica fora não aprende nada.", "k_acumulo": "Juramento: muito mais Ossos, mas o time aprende mais devagar."}
   }
 }

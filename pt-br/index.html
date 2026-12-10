@@ -324,6 +324,52 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
 @media(max-width:900px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.sys{grid-template-columns:repeat(2,minmax(0,1fr))}.media{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}.lang{margin-left:auto}}
 @media(max-width:600px){.loop,.sys,.places,.media{grid-template-columns:minmax(0,1fr)}.shot.big{grid-column:auto;grid-row:auto}.shot.big .frame{aspect-ratio:16/9}.hero .logo{width:min(260px,80%)}.arena{padding:10px}.card .spr{width:120px;height:120px;margin:-22px auto -26px}.lucifer{grid-template-columns:minmax(0,1fr)}.roster{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
 @media(prefers-reduced-motion:reduce){.spr{animation:none}html{scroll-behavior:auto}}
+/* árvore da conta (mini Marcas do Domador) */
+.av{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;margin-top:28px;align-items:start}
+.av-pele{position:relative;border-radius:10px;overflow:hidden;border:1px solid #ffffff14;background:radial-gradient(circle at 50% 50%,#2a0d0b 0,#160a0a 45%,#0a0708 100%);aspect-ratio:1}
+.av-pele::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,#f25d2710 0 2px,transparent 3px) 0 0/90px 110px,radial-gradient(circle at 70% 60%,#f25d2714 0 1.5px,transparent 2.5px) 0 0/130px 90px;animation:av-brasas 14s linear infinite;pointer-events:none}
+@keyframes av-brasas{to{background-position:0 -440px,0 -360px}}
+.av-pele svg{position:relative;display:block;width:100%;height:100%;touch-action:manipulation;user-select:none}
+.av-pele .ln{stroke:#4e3a2a;stroke-width:3}
+.av-pele .ln.on{stroke:#F25D27;stroke-width:4;filter:drop-shadow(0 0 4px #F25D27)}
+.av-pele .ln.pt{stroke:#b5552e;stroke-dasharray:6 5}
+.av-pele .no{cursor:pointer;outline:none}
+.av-pele .no .aro{fill:none;stroke:#4e3a2a;stroke-width:3.5}
+.av-pele .no .reg{fill:none;stroke-width:1.6;opacity:.55}
+.av-pele .no .cravo{fill:#4e3a2a}
+.av-pele .no image{image-rendering:pixelated;opacity:.45}
+.av-pele .no.dis .aro{stroke:#b5552e;animation:av-pulso 1.6s ease-in-out infinite}
+.av-pele .no.dis image{opacity:.8}
+.av-pele .no.on .aro{stroke:#F25D27;filter:drop-shadow(0 0 5px #F25D27)}
+.av-pele .no.on .cravo{fill:#F25D27}
+.av-pele .no.on .reg{opacity:1}
+.av-pele .no.on image{opacity:1}
+.av-pele .no.sel{opacity:.28}
+.av-pele .no.foco .aro{stroke:#64E8D1;stroke-width:4.5}
+.av-pele .no:focus-visible .aro{stroke:#64E8D1}
+.av-pele .no.estouro .aro{animation:av-estouro .5s ease-out}
+@keyframes av-pulso{50%{stroke:#F25D27;stroke-opacity:.55}}
+@keyframes av-estouro{0%{stroke-width:14;stroke:#ffd08a}100%{stroke-width:3.5}}
+.av-pele .rot{font:900 26px "Rubik Dirt","Noto Sans SC","Noto Sans JP","Noto Sans KR",Impact,sans-serif;font-synthesis:none;letter-spacing:.06em;text-anchor:middle;opacity:.8;pointer-events:none}
+.av-painel{background:var(--shark);border:1px solid #ffffff12;border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.av-cont{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.av-cont div{background:#101012;border-radius:6px;padding:8px 4px}
+.av-cont b{display:block;font-size:20px;color:#fff;font-variant-numeric:tabular-nums}
+.av-cont span{font-size:11px;color:var(--mute);line-height:1.2;display:block}
+.av-ficha{min-height:176px;border-top:1px solid #ffffff14;padding-top:14px}
+.av-ficha h3{font-size:24px;color:#fff;margin-bottom:2px}
+.av-ficha .tp{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+.av-ficha ul{margin:0 0 10px;padding-left:18px;font-size:14px;color:#cfc8c8}
+.av-ficha .ex{font-size:13px;color:#e0a15a;margin:0 0 8px}
+.av-ficha .st{font-size:13px;color:var(--mute);margin:0}
+.av-acoes{display:flex;flex-wrap:wrap;gap:8px}
+.av-acoes .btn{min-height:44px;padding:0 14px;font-size:14px}
+.av-acoes .btn:first-child{flex:1 1 100%;justify-content:center}
+.av-acoes .btn:disabled{opacity:.4;cursor:not-allowed;filter:none}
+.av-nota{font-size:12.5px;color:var(--mute);margin:0}
+@media(max-width:900px){.av{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.av-painel{order:-1}.av-ficha{min-height:0}.av-pele{aspect-ratio:auto;height:min(64vh,520px);overflow:auto;overscroll-behavior:contain}.av-pele svg{width:720px;height:720px;max-width:none}}
+@media(prefers-reduced-motion:reduce){.av-pele::before,.av-pele .no.dis .aro{animation:none}}
 </style>
 
 </head>
@@ -491,6 +537,28 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
     <article><h3>Pets e Bestiário</h3><p>Vença hunts para registrar o Bestiário e liberar pets. Cada um reage a uma condição na luta.</p></article>
   </div>
   <div class="pets" id="pets" aria-label="pets"></div>
+</div></section>
+
+<section class="band" id="arvore" style="background:linear-gradient(var(--bg),#0b0b10)"><div class="wrap">
+  <h2>Grave as suas Marcas</h2>
+  <p class="lead">Uma versão de bolso da Árvore da Conta. Comece na Fogueira e grave marcas vizinhas com Ossos. Cada marca custa mais que a anterior, e as escolhas únicas selam as rivais. No jogo são cerca de 325 marcas; aqui, 54.</p>
+  <div class="av">
+    <div class="av-pele"><svg id="avSvg" viewBox="-520 -520 1040 1040" role="group" aria-label="Árvore da Conta interativa"></svg></div>
+    <div class="av-painel" aria-live="polite">
+      <div class="av-cont">
+        <div><b id="avOssos"></b><span>Ossos</span></div>
+        <div><b id="avMarcas"></b><span>Marcas gravadas</span></div>
+        <div><b id="avProx"></b><span>Próxima marca</span></div>
+      </div>
+      <div class="av-ficha" id="avFicha"></div>
+      <div class="av-acoes">
+        <button type="button" class="btn" id="avGravar"></button>
+        <button type="button" class="btn ghost" id="avDesfazer">Desfazer</button>
+        <button type="button" class="btn ghost" id="avRecomecar">Recomeçar</button>
+      </div>
+      <p class="av-nota">Toque numa marca para ver o efeito e toque de novo para gravar. No jogo, os Ossos vêm das hunts, e retirar uma marca (Cauterizar) custa Ossos e não devolve nada.</p>
+    </div>
+  </div>
 </div></section>
 
 <section class="band faq" id="duvidas" style="background:#0b0b10"><div class="wrap" style="max-width:860px">
@@ -861,6 +929,137 @@ $("fjItem").addEventListener("click",e=>{
 });
 drop("raro");render();log(FT.inicio);
 }
+}
+</script>
+<script>
+/* ÁRVORE DA CONTA: versão de bolso das Marcas do Domador (Árvore da Conta v2 do jogo).
+   Nomes, valores, escolhas únicas e a curva de custo vêm do jogo; o desenho é reduzido. */
+{
+const R="../",LANG="pt-BR",D={"a":{"titulo":"Grave as suas Marcas","texto":"Uma versão de bolso da Árvore da Conta. Comece na Fogueira e grave marcas vizinhas com Ossos. Cada marca custa mais que a anterior, e as escolhas únicas selam as rivais. No jogo são cerca de 325 marcas; aqui, 54.","rotulo":"Árvore da Conta interativa","ossos":"Ossos","marcas":"Marcas gravadas","proxima":"Próxima marca","gravar":"Gravar marca · {custo}","gravar_vazio":"Gravar marca","desfazer":"Desfazer","recomecar":"Recomeçar","nota":"Toque numa marca para ver o efeito e toque de novo para gravar. No jogo, os Ossos vêm das hunts, e retirar uma marca (Cauterizar) custa Ossos e não devolve nada.","tipo":{"inicio":"Início","marca":"Marca","notavel":"Marca notável","juramento":"Juramento"},"estado":{"inicio":"Toda marca começa aqui.","gravada":"Gravada.","disponivel":"Disponível: {custo} Ossos.","caro":"Ossos insuficientes: custa {custo}.","longe":"Grave antes uma marca vizinha.","selada":"Selada: você já escolheu {nome}."},"unica":{"frente":"Escolha única: só uma formação da Coluna da Frente.","equipe":"Escolha única: um estilo de equipe.","juramento":"Escolha única: um Juramento Elemental.","selo":"Escolha única: um Senhor (ou o Herege)."},"regiao":{"guerra":"Guerra","correntes":"Correntes","afinidades":"Afinidades","senhores":"Os Nove Senhores","cacada":"Caçada","espolio":"Espólio"},"no":{"fogueira":"Fogueira","carne":"Passagem da Carne","furia":"Passagem da Fúria","osso":"Passagem do Osso","instinto":"Instinto Infernal","encruzilhada":"Encruzilhada da Frente","slot1":"Desbloquear Slot Extra I","vital":"Formação Vital","ferro":"Formação de Ferro","amigos":"Mais que Amigos","lobo":"Lobo Solitário","elo":"Elo","elo_ferro":"Elo de Ferro","golpe":"Golpe","golpe_seco":"Golpe Seco","corrente":"Corrente Infinita","afinidade":"Afinidade","altar":"Altar dos Juramentos","jur_fogo":"Juramento de Fogo","jur_agua":"Juramento da Água","jur_terra":"Juramento de Terra","brasa":"Brasa Eterna","mare":"Maré Viva","rocha":"Rocha Viva","sangue":"Sangue Puro","oferenda":"Oferenda","trono":"Trono Partido","jur_senhor":"Juramento a {senhor}","herege":"Herege","rastreio":"Rastreio","cacador":"Caçador Experiente","solitario":"Caçador Solitário","faro":"Faro","faro_selo":"Faro do Selo","tesouro":"Tesouro","prosperidade":"Prosperidade Infernal","acumulo":"Acúmulo","bolso":"Bolso Fundo","bandeja_funda":"Bandeja Funda"},"ef":{"fogueira":"O centro da árvore, sempre acesa.","vida_time":"+{v}% de Vida para todo o time","poder_time":"+{v}% de Poder para todo o time","defesa_time":"+{v}% de Defesa para todo o time","vida_max":"+{v}% de Vida Máxima para todos os personagens","slot":"Libera +{v} vaga no time","vital":"Coluna da Frente: o bônus passa a {v}% de Vida","ferro":"Coluna da Frente: o bônus passa a {v}% de Defesa","persegue":"+{v}% de dano das Perseguições para todo o time","basico":"+{v}% de dano do Básico para todo o time","velocidade":"+{v}% de Velocidade para todo o time","critico":"+{v}% de Chance Crítica para todo o time","el_juramento":"+{v}% de Vida e +{v}% de Poder para os personagens de {el}","brasa":"+8% de Chance Crítica e +6% de Poder para os personagens de Fogo","mare":"+15% de Poder de Cura e +6% de Vida para os personagens de Água","rocha":"+15% de Defesa e +6% de Vida para os personagens de Terra","ossos":"+{v}% de Ossos recebidos","rastro":"Rastro de todos os Selos {v}% mais curto","selo":"Chance do Selo de {senhor} +{v}%","xp":"+{v}% de XP para o time","bandeja":"+{v} vagas na Bandeja do Saque","k_amigos":"Juramento: a equipe fica com no máximo 2 personagens, e eles ficam muito mais fortes.","k_lobo":"Juramento: só um personagem luta, com o poder de um time inteiro.","k_corrente":"Juramento: as Perseguições batem muito mais forte, mas a Ultimate custa mais mana.","k_sangue":"Juramento: o bônus do elemento jurado vale 50% a mais; quem é de outro elemento perde 10% de Vida.","k_herege":"Juramento: todos os Selos caem 20% mais, mas você não jura a nenhum Senhor.","k_solitario":"Juramento: o time aprende muito mais rápido, mas quem fica fora não aprende nada.","k_acumulo":"Juramento: muito mais Ossos, mas o time aprende mais devagar."}},"el":{"agua":"Água","fogo":"Fogo","terra":"Terra","ar":"Ar","luz":"Luz","trevas":"Trevas"},"senhores":["Belial","Asmodeus","Belzebu","Mammon","Flégias","Erínias","Aamon","Gerião","Leviatã"]},A=D.a;
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const num=n=>n.toLocaleString(LANG);
+const OSSOS=8000;
+/* custo pela ordem: peso x (100 + 11 x (N-1)^1,6); peso: marca 1, notável 1,5, juramento 3 (balance.json > arvore_da_conta) */
+const PESO=[1,1.5,3];
+const custo=(tipo,N)=>Math.round(PESO[tipo]*(100+11*Math.pow(N-1,1.6)));
+/* cores das regiões (tools/gerar_arvore_da_conta_assets.py) */
+const COR={inicio:"#E3DDDD",passagem:"#968A7E",grid:"#5B8BD6",equipe:"#D63A3A",correntes:"#48C4A4",afinidades:"#DED4C8",el_fogo:"#F05C28",el_agua:"#408EF0",el_terra:"#A4763E",selos:"#A05BD6",cacada:"#CE6A34",inventario:"#D6B25B"};
+const ANG={guerra:-90,correntes:-18,afinidades:48,senhores:118,cacada:170,espolio:216};
+const ROT={guerra:"grid",correntes:"correntes",afinidades:"afinidades",senhores:"selos",cacada:"cacada",espolio:"inventario"};
+const ANEL=105;
+const P=(reg,u,v=0)=>{const r=ANG[reg]*Math.PI/180,c=Math.cos(r),s=Math.sin(r);return[ANEL*c+c*u-s*v,ANEL*s+s*u+c*v]};
+const N=[],by={};
+/* n(id, posição, tipo 0/1/2, cor da região, ícone, nome [chave, valores], efeitos [[chave, valores]], escolha única, ligado a) */
+function n(id,p,tipo,cor,ic,nome,ef,excl,liga){const o={id,x:p[0],y:p[1],tipo,cor,ic,nome,ef,excl,viz:[]};N.push(o);by[id]=o;for(const l of liga||[]){o.viz.push(l);by[l].viz.push(id)}}
+const S=D.senhores;
+n("fogueira",[0,0],0,"inicio","inicio",["fogueira"],[["fogueira"]]);
+const PASS=[["carne","vida_time","regeneration"],["furia","poder_time","poder"],["osso","defesa_time","defesa"]];
+Object.keys(ANG).forEach((reg,i)=>{const[nm,ef,ic]=PASS[i%3];n("r_"+reg,P(reg,0),0,"passagem",ic,[nm],[[ef,{v:1}]],null,["fogueira"].concat(i?["r_"+Object.keys(ANG)[i-1]]:[]))});
+by.r_guerra.viz.push("r_espolio");by.r_espolio.viz.push("r_guerra");
+/* GUERRA: vagas do time, formação da Frente, estilo de equipe */
+n("g1",P("guerra",70),0,"grid","instinto_infernal",["instinto"],[["vida_max",{v:1}]],null,["r_guerra"]);
+n("g2",P("guerra",135),0,"grid","instinto_infernal",["instinto"],[["vida_max",{v:1}]],null,["g1"]);
+n("g3",P("guerra",205,-70),1,"grid","terceiro_slot",["slot1"],[["slot",{v:1}]],null,["g2"]);
+n("g4",P("guerra",200,65),0,"grid","instinto",["encruzilhada"],[["vida_max",{v:1}]],null,["g2"]);
+n("g5",P("guerra",275,25),1,"grid","regeneration",["vital"],[["vital",{v:40}]],"frente",["g4"]);
+n("g6",P("guerra",262,125),1,"grid","defesa",["ferro"],[["ferro",{v:25}]],"frente",["g4"]);
+n("g7",P("guerra",275,-120),0,"grid","instinto_infernal",["instinto"],[["vida_max",{v:1}]],null,["g3"]);
+n("g8",P("guerra",348,-75),2,"equipe","mais_que_amigos",["amigos"],[["k_amigos"]],"equipe",["g7"]);
+n("g9",P("guerra",330,-185),2,"equipe","lobo_solitario",["lobo"],[["k_lobo"]],"equipe",["g7"]);
+/* CORRENTES: Perseguições e Básico */
+n("c1",P("correntes",70),0,"correntes","perseguicao",["elo"],[["persegue",{v:2}]],null,["r_correntes"]);
+n("c2",P("correntes",135),0,"correntes","perseguicao",["elo"],[["persegue",{v:2}]],null,["c1"]);
+n("c3",P("correntes",205,-50),1,"correntes","perseguicao",["elo_ferro"],[["persegue",{v:12}],["velocidade",{v:4}]],null,["c2"]);
+n("c4",P("correntes",195,55),0,"correntes","basico",["golpe"],[["basico",{v:3}]],null,["c2"]);
+n("c5",P("correntes",265,85),1,"correntes","basico",["golpe_seco"],[["basico",{v:12}],["critico",{v:4}]],null,["c4"]);
+n("c6",P("correntes",275,-70),0,"correntes","perseguicao",["elo"],[["persegue",{v:3}]],null,["c3"]);
+n("c7",P("correntes",345,-95),2,"equipe","corrente_infinita",["corrente"],[["k_corrente"]],null,["c6"]);
+/* AFINIDADES: Juramento Elemental (no jogo são seis elementos; aqui, três) */
+n("a1",P("afinidades",70),0,"afinidades","elemento",["afinidade"],[["vida_time",{v:1}]],null,["r_afinidades"]);
+n("a2",P("afinidades",135),0,"afinidades","elemento",["altar"],[["poder_time",{v:1}]],null,["a1"]);
+[["fogo",-80,"brasa"],["agua",0,"mare"],["terra",80,"rocha"]].forEach(([e,v,nt])=>{
+  n("j_"+e,P("afinidades",v?212:225,v),1,"el_"+e,"elemento_"+e,["jur_"+e],[["el_juramento",{v:5,el:D.el[e]}]],"juramento",["a2"]);
+  n("n_"+e,P("afinidades",v?297:312,v*1.15),1,"el_"+e,"elemento_"+e,[nt],[[nt]],null,["j_"+e])});
+n("a3",P("afinidades",100,95),0,"afinidades","elemento",["afinidade"],[["vida_time",{v:1}]],null,["a1"]);
+n("a4",P("afinidades",150,170),2,"equipe","sangue_puro",["sangue"],[["k_sangue"]],null,["a3"]);
+/* OS NOVE SENHORES: um Senhor (ou o Herege) */
+n("s1",P("senhores",70),0,"selos","ossos",["oferenda"],[["ossos",{v:1}]],null,["r_senhores"]);
+n("s2",P("senhores",135),0,"selos","rastro",["trono"],[["rastro",{v:2}]],null,["s1"]);
+[[0,-80,"belial"],[3,0,"mammon"],[8,80,"leviata"]].forEach(([i,v,ic])=>n("sj"+i,P("senhores",v?212:228,v),1,"selos","selo_de_"+ic,["jur_senhor",{senhor:S[i]}],[["selo",{senhor:S[i],v:50}]],"selo",["s2"]));
+n("s3",P("senhores",100,75),0,"selos","ossos",["oferenda"],[["ossos",{v:1}]],null,["s1"]);
+n("s4",P("senhores",170,135),2,"equipe","herege",["herege"],[["k_herege"]],"selo",["s3"]);
+/* CAÇADA e ESPÓLIO: a conta */
+[["cacada","h","cacada","xp",["rastreio",1,3,"cacador",10,"solitario","cacador_solitario"],["faro","rastro",4,"faro_selo",10]],
+ ["espolio","e","inventario","ossos",["tesouro",1,2,"prosperidade",10,"acumulo","acumulo"],["bolso","bandeja",2,"bandeja_funda",6]]].forEach(([reg,k,cor,ef,[t,v1,v2,nt,vn,kj,ikj],[r2,ef2,w2,n2,wn2]])=>{
+  const ic=ef==="xp"?"xp":"ossos",icn=ef==="xp"?"xp":"prosperidade_infernal",ic2=ef2;
+  n(k+1,P(reg,70),0,cor,ic,[t],[[ef,{v:v1}]],null,["r_"+reg]);
+  n(k+2,P(reg,135),0,cor,ic,[t],[[ef,{v:v2}]],null,[k+1]);
+  n(k+3,P(reg,205,-50),1,cor,icn,[nt],[[ef,{v:vn}]],null,[k+2]);
+  n(k+4,P(reg,275,-65),0,cor,ic,[t],[[ef,{v:v2}]],null,[k+3]);
+  n(k+5,P(reg,345,-85),2,"equipe",ikj,[kj],[["k_"+kj]],null,[k+4]);
+  n(k+6,P(reg,195,55),0,cor,ic2,[r2],[[ef2,{v:w2}]],null,[k+2]);
+  n(k+7,P(reg,265,80),1,cor,ic2,[n2],[[ef2,{v:wn2}]],null,[k+6])});
+
+/* estado */
+let ordem=[],foco="fogueira";
+const on=id=>id==="fogueira"||ordem.includes(id);
+const selada=o=>o.excl&&N.find(m=>m!==o&&m.excl===o.excl&&on(m.id));
+const perto=o=>o.viz.some(on);
+const gasto=()=>ordem.reduce((s,id,i)=>s+custo(by[id].tipo,i+1),0);
+const preco=o=>custo(o.tipo,ordem.length+1);
+const pode=o=>!on(o.id)&&perto(o)&&!selada(o)&&OSSOS-gasto()>=preco(o);
+const nome=o=>fmt(A.no[o.nome[0]],o.nome[1]||{});
+
+/* desenho */
+const NS="http://www.w3.org/2000/svg",svg=document.getElementById("avSvg");
+const el=(t,a,pai)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(pai)pai.appendChild(e);return e};
+const gl=el("g",{},svg),gr=el("g",{},svg),gn=el("g",{},svg);
+const LN=[];
+const vistos=new Set();
+for(const o of N)for(const v of o.viz){const k=[o.id,v].sort().join("|");if(vistos.has(k))continue;vistos.add(k);LN.push({a:o,b:by[v],e:el("line",{x1:o.x,y1:o.y,x2:by[v].x,y2:by[v].y,class:"ln"},gl)})}
+const RAIO=o=>o.id==="fogueira"?30:[18,23,25][o.tipo];
+for(const o of N){
+  const r=RAIO(o),g=el("g",{class:"no",transform:`translate(${o.x.toFixed(1)} ${o.y.toFixed(1)})`,tabindex:0,role:"button","aria-label":nome(o),"data-id":o.id},gn);
+  if(o.tipo===2){const s=r*1.3;el("polygon",{points:`0,${-s} ${s},0 0,${s} ${-s},0`,fill:"#140c0b"},g)}
+  else el("circle",{r,fill:"#140c0b"},g);
+  const ri=o.tipo===2?r*.75:r-3.5,im=ri*1.45;
+  el("image",{href:`${R}img/arvore/${o.ic}.png`,x:-im,y:-im,width:im*2,height:im*2},g);
+  el("circle",{r:ri,class:"reg",stroke:COR[o.cor]},g);
+  if(o.tipo===2){const s=r*1.3;el("polygon",{points:`0,${-s} ${s},0 0,${s} ${-s},0`,class:"aro"},g)}
+  else{el("circle",{r,class:"aro"},g);if(o.tipo===1||o.id==="fogueira")for(let k=0;k<4;k++){const a=Math.PI/4+k*Math.PI/2,x=Math.cos(a)*(r+1),y=Math.sin(a)*(r+1);el("polygon",{points:`${x},${y-4} ${x+4},${y} ${x},${y+4} ${x-4},${y}`,class:"cravo"},g)}}
+  o.g=g;
+  g.addEventListener("click",()=>{if(foco===o.id&&pode(o))gravar(o);else{foco=o.id;pintar()}});
+  g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();g.dispatchEvent(new MouseEvent("click"))}});
+}
+for(const reg in ANG){const[x,y]=P(reg,0);const r=ANG[reg]*Math.PI/180;const t=el("text",{x:Math.cos(r)*492,y:Math.sin(r)*492+8,class:"rot",fill:COR[ROT[reg]]},gr);t.textContent=A.regiao[reg]}
+document.fonts.ready.then(()=>gr.querySelectorAll("text").forEach(t=>{const b=t.getBBox(),x=+t.getAttribute("x"),m=508-b.width/2;if(Math.abs(x)>m)t.setAttribute("x",Math.sign(x)*m)}));
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function pintar(){
+  for(const o of N){const c=o.g.classList;c.toggle("on",on(o.id));c.toggle("dis",!on(o.id)&&perto(o)&&!selada(o));c.toggle("sel",!on(o.id)&&!!selada(o));c.toggle("foco",o.id===foco)}
+  for(const l of LN){const a=on(l.a.id),b=on(l.b.id);l.e.classList.toggle("on",a&&b);l.e.classList.toggle("pt",a!==b&&!selada(a?l.b:l.a))}
+  const resto=OSSOS-gasto();
+  $("avOssos").textContent=num(resto);$("avMarcas").textContent=num(ordem.length);$("avProx").textContent=num(custo(0,ordem.length+1));
+  const o=by[foco],sl=selada(o);
+  const tipo=o.id==="fogueira"?A.tipo.inicio:A.tipo[["marca","notavel","juramento"][o.tipo]];
+  let st;
+  if(o.id==="fogueira")st=A.estado.inicio;
+  else if(on(o.id))st=A.estado.gravada;
+  else if(sl)st=fmt(A.estado.selada,{nome:nome(sl)});
+  else if(!perto(o))st=A.estado.longe;
+  else if(resto<preco(o))st=fmt(A.estado.caro,{custo:num(preco(o))});
+  else st=fmt(A.estado.disponivel,{custo:num(preco(o))});
+  $("avFicha").innerHTML=`<h3 style="color:${["#fff","#f1d36b","#F25D27"][o.tipo]}">${esc(nome(o))}</h3><p class="tp" style="color:${COR[o.cor]}">${esc(tipo)}</p><ul>${o.ef.map(([k,v])=>`<li>${esc(fmt(A.ef[k],v||{}))}</li>`).join("")}</ul>${o.excl?`<p class="ex">${esc(A.unica[o.excl])}</p>`:""}<p class="st">${esc(st)}</p>`;
+  const b=$("avGravar");b.disabled=!pode(o);b.textContent=pode(o)?fmt(A.gravar,{custo:num(preco(o))}):A.gravar_vazio;
+  $("avDesfazer").disabled=!ordem.length;$("avRecomecar").disabled=!ordem.length;
+}
+function gravar(o){ordem.push(o.id);o.g.classList.remove("estouro");void o.g.getBBox();o.g.classList.add("estouro");pintar()}
+$("avGravar").onclick=()=>{const o=by[foco];if(pode(o))gravar(o)};
+$("avDesfazer").onclick=()=>{const id=ordem.pop();if(id)foco=id;pintar()};
+$("avRecomecar").onclick=()=>{ordem=[];foco="fogueira";pintar()};
+const pele=svg.parentNode;if(pele.scrollWidth>pele.clientWidth){pele.scrollLeft=(pele.scrollWidth-pele.clientWidth)/2;pele.scrollTop=(pele.scrollHeight-pele.clientHeight)/2}
+pintar();
 }
 </script>
 </body>

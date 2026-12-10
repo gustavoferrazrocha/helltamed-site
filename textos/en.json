@@ -240,5 +240,24 @@
       "sucesso": "THE STEEL ACCEPTED",
       "falha": "THE EMBER DIED"
     }
+  },
+  "arvore": {
+    "titulo": "Etch your Marks",
+    "texto": "A pocket version of the Account Tree. Start at the Campfire and etch neighboring marks with Bones. Each mark costs more than the last, and single choices seal their rivals. The game has about 325 marks; this one has 54.",
+    "rotulo": "Interactive Account Tree",
+    "ossos": "Bones",
+    "marcas": "Marks etched",
+    "proxima": "Next mark",
+    "gravar": "Etch mark · {custo}",
+    "gravar_vazio": "Etch mark",
+    "desfazer": "Undo",
+    "recomecar": "Start over",
+    "nota": "Tap a mark to see its effect, and tap again to etch it. In the game, Bones come from hunts, and removing a mark (Cauterize) costs Bones and refunds nothing.",
+    "tipo": {"inicio": "Start", "marca": "Mark", "notavel": "Notable mark", "juramento": "Oath"},
+    "estado": {"inicio": "Every mark starts here.", "gravada": "Etched.", "disponivel": "Available: {custo} Bones.", "caro": "Not enough Bones: costs {custo}.", "longe": "Etch a neighboring mark first.", "selada": "Sealed: you already chose {nome}."},
+    "unica": {"frente": "Single choice: only one Front Column formation.", "equipe": "Single choice: one team style.", "juramento": "Single choice: one Elemental Oath.", "selo": "Single choice: one Lord (or the Heretic)."},
+    "regiao": {"guerra": "War", "correntes": "Chains", "afinidades": "Affinities", "senhores": "The Nine Lords", "cacada": "Hunt", "espolio": "Spoils"},
+    "no": {"fogueira": "Campfire", "carne": "Passage of Flesh", "furia": "Passage of Fury", "osso": "Passage of Bone", "instinto": "Infernal Instinct", "encruzilhada": "Front Crossroads", "slot1": "Unlock Extra Slot I", "vital": "Vital Formation", "ferro": "Iron Formation", "amigos": "More than Friends", "lobo": "Lone Wolf", "elo": "Link", "elo_ferro": "Iron Link", "golpe": "Strike", "golpe_seco": "Dry Strike", "corrente": "Endless Chain", "afinidade": "Affinity", "altar": "Altar of Oaths", "jur_fogo": "Oath of Fire", "jur_agua": "Oath of Water", "jur_terra": "Oath of Earth", "brasa": "Eternal Ember", "mare": "Living Tide", "rocha": "Living Rock", "sangue": "Pure Blood", "oferenda": "Offering", "trono": "Broken Throne", "jur_senhor": "Oath to {senhor}", "herege": "Heretic", "rastreio": "Tracking", "cacador": "Seasoned Hunter", "solitario": "Lone Hunter", "faro": "Scent", "faro_selo": "Seal Scent", "tesouro": "Treasure", "prosperidade": "Infernal Prosperity", "acumulo": "Hoarding", "bolso": "Deep Pocket", "bandeja_funda": "Deep Tray"},
+    "ef": {"fogueira": "The heart of the tree, always lit.", "vida_time": "+{v}% Life for the whole team", "poder_time": "+{v}% Power for the whole team", "defesa_time": "+{v}% Defense for the whole team", "vida_max": "+{v}% Max HP for all characters", "slot": "Unlocks +{v} team slot", "vital": "Front Column: the bonus becomes {v}% Life", "ferro": "Front Column: the bonus becomes {v}% Defense", "persegue": "+{v}% Chase damage for the whole team", "basico": "+{v}% Basic Attack damage for the whole team", "velocidade": "+{v}% Speed for the whole team", "critico": "+{v}% Critical Chance for the whole team", "el_juramento": "+{v}% Life and +{v}% Power for {el} characters", "brasa": "+8% Critical Chance and +6% Power for Fire characters", "mare": "+15% Healing Power and +6% Life for Water characters", "rocha": "+15% Defense and +6% Life for Earth characters", "ossos": "+{v}% Bones received", "rastro": "Trail of every Seal {v}% shorter", "selo": "Seal of {senhor} chance +{v}%", "xp": "+{v}% XP for the team", "bandeja": "+{v} Loot Tray slots", "k_amigos": "Oath: the team holds at most 2 characters, and they become much stronger.", "k_lobo": "Oath: only one character fights, with the power of a whole team.", "k_corrente": "Oath: Chases hit much harder, but the Ultimate costs more mana.", "k_sangue": "Oath: the sworn element's bonus is worth 50% more; characters of other elements lose 10% Life.", "k_herege": "Oath: every Seal drops 20% more often, but you swear to no Lord.", "k_solitario": "Oath: the team learns much faster, but those left out learn nothing.", "k_acumulo": "Oath: many more Bones, but the team learns more slowly."}
   }
 }
