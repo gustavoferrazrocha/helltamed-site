@@ -112,5 +112,24 @@
     "glutinho": "먹보", "verme_de_lama": "진흙 벌레", "moedinha_mordedora": "깨무는 동전", "bau_faminto": "배고픈 상자",
     "bolha_do_estige": "스틱스 거품", "diabrete_ranzinza": "투덜이 꼬마 악마", "vela_herege": "이단의 양초", "fogo_fatuo": "디스의 도깨비불",
     "sanguessuga_rubra": "붉은 거머리", "chifrinho": "꼬마 뿔", "mascara_trapaceira": "속임수 가면", "lagrima_congelada": "얼어붙은 눈물"
+  },
+  "arvore": {
+    "titulo": "인장을 새겨 보세요",
+    "texto": "계정 트리의 미니 버전입니다. 모닥불에서 시작해 이웃한 인장을 뼈로 새기세요. 인장은 새길수록 비싸지고, 단 하나의 선택은 경쟁 인장을 봉인합니다. 게임에는 약 325개의 인장이 있고, 여기에는 54개가 있습니다.",
+    "rotulo": "인터랙티브 계정 트리",
+    "ossos": "뼈",
+    "marcas": "새긴 인장",
+    "proxima": "다음 인장",
+    "gravar": "인장 새기기 · {custo}",
+    "gravar_vazio": "인장 새기기",
+    "desfazer": "되돌리기",
+    "recomecar": "처음부터",
+    "nota": "인장을 누르면 효과를 볼 수 있고, 한 번 더 누르면 새깁니다. 게임에서 뼈는 사냥으로 얻으며, 인장을 지우는 것(소작)은 뼈가 들고 아무것도 돌려받지 못합니다.",
+    "tipo": {"inicio": "시작", "marca": "인장", "notavel": "핵심 인장", "juramento": "맹세"},
+    "estado": {"inicio": "모든 인장은 여기서 시작합니다.", "gravada": "새김.", "disponivel": "새길 수 있음: 뼈 {custo}.", "caro": "뼈가 부족합니다: {custo} 필요.", "longe": "먼저 이웃한 인장을 새기세요.", "selada": "봉인됨: 이미 '{nome}'을(를) 골랐습니다."},
+    "unica": {"frente": "단 하나의 선택: 전열 진형은 하나만.", "equipe": "단 하나의 선택: 팀 스타일 하나.", "juramento": "단 하나의 선택: 원소 맹세 하나.", "selo": "단 하나의 선택: 군주 하나(또는 이단자)."},
+    "regiao": {"guerra": "전쟁", "correntes": "사슬", "afinidades": "친화", "senhores": "아홉 군주", "cacada": "사냥", "espolio": "전리품"},
+    "no": {"fogueira": "모닥불", "carne": "살의 통로", "furia": "분노의 통로", "osso": "뼈의 통로", "instinto": "지옥의 본능", "encruzilhada": "전열의 갈림길", "slot1": "추가 슬롯 I 해금", "vital": "생명의 진형", "ferro": "강철의 진형", "amigos": "친구 이상", "lobo": "외로운 늑대", "elo": "고리", "elo_ferro": "강철 고리", "golpe": "일격", "golpe_seco": "날카로운 일격", "corrente": "끝없는 사슬", "afinidade": "친화", "altar": "맹세의 제단", "jur_fogo": "불의 맹세", "jur_agua": "물의 맹세", "jur_terra": "대지의 맹세", "brasa": "영원한 불씨", "mare": "살아 있는 조수", "rocha": "살아 있는 바위", "sangue": "순수한 피", "oferenda": "공물", "trono": "부서진 왕좌", "jur_senhor": "{senhor}에게 맹세", "herege": "이단자", "rastreio": "추적", "cacador": "노련한 사냥꾼", "solitario": "고독한 사냥꾼", "faro": "후각", "faro_selo": "봉인의 후각", "tesouro": "보물", "prosperidade": "지옥의 번영", "acumulo": "축적", "bolso": "깊은 주머니", "bandeja_funda": "깊은 쟁반"},
+    "ef": {"fogueira": "트리의 중심, 언제나 타오릅니다.", "vida_time": "팀 전체 생명력 +{v}%", "poder_time": "팀 전체 파워 +{v}%", "defesa_time": "팀 전체 방어력 +{v}%", "vida_max": "모든 캐릭터의 최대 생명력 +{v}%", "slot": "팀 슬롯 +{v} 해금", "vital": "전열: 보너스가 생명력 {v}%로 바뀜", "ferro": "전열: 보너스가 방어력 {v}%로 바뀜", "persegue": "팀 전체 추격 피해 +{v}%", "basico": "팀 전체 기본 공격 피해 +{v}%", "velocidade": "팀 전체 속도 +{v}%", "critico": "팀 전체 치명타 확률 +{v}%", "el_juramento": "{el} 캐릭터의 생명력 +{v}%, 파워 +{v}%", "brasa": "불 캐릭터의 치명타 확률 +8%, 파워 +6%", "mare": "물 캐릭터의 치유력 +15%, 생명력 +6%", "rocha": "대지 캐릭터의 방어력 +15%, 생명력 +6%", "ossos": "획득하는 뼈 +{v}%", "rastro": "모든 봉인의 흔적 {v}% 단축", "selo": "{senhor}의 봉인 확률 +{v}%", "xp": "팀 경험치 +{v}%", "bandeja": "전리품 쟁반 칸 +{v}", "k_amigos": "맹세: 팀은 최대 2명이 되지만, 둘은 훨씬 강해집니다.", "k_lobo": "맹세: 단 한 명만 싸우지만, 팀 전체의 힘을 가집니다.", "k_corrente": "맹세: 추격이 훨씬 강해지지만, 궁극기의 마나 소모가 늘어납니다.", "k_sangue": "맹세: 맹세한 원소의 보너스가 50% 늘고, 다른 원소 캐릭터는 생명력을 10% 잃습니다.", "k_herege": "맹세: 모든 봉인이 20% 더 잘 떨어지지만, 어느 군주에게도 맹세하지 않습니다.", "k_solitario": "맹세: 팀이 훨씬 빨리 성장하지만, 팀 밖의 캐릭터는 아무것도 배우지 못합니다.", "k_acumulo": "맹세: 뼈를 훨씬 많이 얻지만, 팀의 성장은 느려집니다."}
   }
 }

@@ -112,5 +112,24 @@
     "glutinho": "くいしんぼ", "verme_de_lama": "泥ミミズ", "moedinha_mordedora": "かみつきコイン", "bau_faminto": "腹ぺこ宝箱",
     "bolha_do_estige": "ステュクスの泡", "diabrete_ranzinza": "ひねくれ小鬼", "vela_herege": "異端のロウソク", "fogo_fatuo": "ディースの鬼火",
     "sanguessuga_rubra": "紅いヒル", "chifrinho": "ちびツノ", "mascara_trapaceira": "いかさま仮面", "lagrima_congelada": "凍った涙"
+  },
+  "arvore": {
+    "titulo": "刻印を刻もう",
+    "texto": "アカウントツリーのミニ版です。焚き火から始め、隣の刻印を骨で刻んでいきます。刻印は刻むたびに高くなり、唯一の選択はライバルを封じます。ゲームには約325個の刻印があり、ここでは54個です。",
+    "rotulo": "インタラクティブなアカウントツリー",
+    "ossos": "骨",
+    "marcas": "刻んだ刻印",
+    "proxima": "次の刻印",
+    "gravar": "刻印を刻む · {custo}",
+    "gravar_vazio": "刻印を刻む",
+    "desfazer": "元に戻す",
+    "recomecar": "最初から",
+    "nota": "刻印をタップすると効果が見られ、もう一度タップすると刻めます。ゲームでは骨はハントで手に入り、刻印を外す（焼灼）には骨がかかり、何も返ってきません。",
+    "tipo": {"inicio": "起点", "marca": "刻印", "notavel": "重要な刻印", "juramento": "誓い"},
+    "estado": {"inicio": "すべての刻印はここから始まります。", "gravada": "刻印済み。", "disponivel": "刻める：骨 {custo}。", "caro": "骨が足りません：{custo} 必要です。", "longe": "先に隣の刻印を刻んでください。", "selada": "封印：すでに「{nome}」を選んでいます。"},
+    "unica": {"frente": "唯一の選択：前列の陣形は1つだけ。", "equipe": "唯一の選択：チームスタイルは1つ。", "juramento": "唯一の選択：属性の誓いは1つ。", "selo": "唯一の選択：主を1人（または異端者）。"},
+    "regiao": {"guerra": "戦争", "correntes": "連鎖", "afinidades": "親和", "senhores": "九人の主", "cacada": "狩り", "espolio": "戦利品"},
+    "no": {"fogueira": "焚き火", "carne": "肉の小径", "furia": "憤怒の小径", "osso": "骨の小径", "instinto": "地獄の本能", "encruzilhada": "前列の分かれ道", "slot1": "追加枠Iを解放", "vital": "生命の陣形", "ferro": "鉄の陣形", "amigos": "友以上", "lobo": "一匹狼", "elo": "鎖の輪", "elo_ferro": "鉄の輪", "golpe": "一撃", "golpe_seco": "鋭い一撃", "corrente": "果てなき鎖", "afinidade": "親和", "altar": "誓いの祭壇", "jur_fogo": "火の誓い", "jur_agua": "水の誓い", "jur_terra": "土の誓い", "brasa": "永遠の熾火", "mare": "生ける潮", "rocha": "生ける岩", "sangue": "純血", "oferenda": "供物", "trono": "砕けた玉座", "jur_senhor": "{senhor}への誓い", "herege": "異端者", "rastreio": "追跡", "cacador": "熟練の狩人", "solitario": "孤高の狩人", "faro": "嗅覚", "faro_selo": "印章の嗅覚", "tesouro": "財宝", "prosperidade": "地獄の繁栄", "acumulo": "蓄積", "bolso": "深いポケット", "bandeja_funda": "深いトレイ"},
+    "ef": {"fogueira": "ツリーの中心。常に燃えている。", "vida_time": "チーム全体のHP +{v}%", "poder_time": "チーム全体のパワー +{v}%", "defesa_time": "チーム全体の防御 +{v}%", "vida_max": "全キャラクターの最大HP +{v}%", "slot": "チーム枠を +{v} 解放", "vital": "前列：ボーナスがHP {v}% になる", "ferro": "前列：ボーナスが防御 {v}% になる", "persegue": "チーム全体の追撃ダメージ +{v}%", "basico": "チーム全体の通常攻撃ダメージ +{v}%", "velocidade": "チーム全体のスピード +{v}%", "critico": "チーム全体の会心率 +{v}%", "el_juramento": "{el}属性キャラクターのHP +{v}%、パワー +{v}%", "brasa": "火属性キャラクターの会心率 +8%、パワー +6%", "mare": "水属性キャラクターの回復力 +15%、HP +6%", "rocha": "土属性キャラクターの防御 +15%、HP +6%", "ossos": "獲得する骨 +{v}%", "rastro": "すべての印章の痕跡が {v}% 短くなる", "selo": "{senhor}の印章のドロップ率 +{v}%", "xp": "チームのXP +{v}%", "bandeja": "戦利品トレイの枠 +{v}", "k_amigos": "誓い：チームは最大2人になるが、2人はずっと強くなる。", "k_lobo": "誓い：戦うのは1人だけ。そのかわりチーム全員分の力を持つ。", "k_corrente": "誓い：追撃がずっと強くなるが、アルティメットのマナ消費が増える。", "k_sangue": "誓い：誓った属性のボーナスが50%増えるが、他の属性のキャラクターはHPが10%減る。", "k_herege": "誓い：すべての印章が20%落ちやすくなるが、どの主にも誓わない。", "k_solitario": "誓い：チームの成長がずっと速くなるが、チーム外のキャラクターは何も学ばない。", "k_acumulo": "誓い：骨がずっと多く手に入るが、チームの成長は遅くなる。"}
   }
 }

@@ -112,5 +112,24 @@
     "glutinho": "Oburcuk", "verme_de_lama": "Çamur Solucanı", "moedinha_mordedora": "Isıran Bozukluk", "bau_faminto": "Aç Sandık",
     "bolha_do_estige": "Styx Baloncuğu", "diabrete_ranzinza": "Huysuz İblisçik", "vela_herege": "Sapkın Mum", "fogo_fatuo": "Dis'in Cinateşi",
     "sanguessuga_rubra": "Kızıl Sülük", "chifrinho": "Boynuzcuk", "mascara_trapaceira": "Düzenbaz Maske", "lagrima_congelada": "Donmuş Gözyaşı"
+  },
+  "arvore": {
+    "titulo": "İşaretlerini kazı",
+    "texto": "Hesap Ağacı'nın cep sürümü. Kamp Ateşi'nden başla ve komşu işaretleri Kemik ile kazı. Her işaret bir öncekinden pahalıdır, tek seçimler de rakiplerini mühürler. Oyunda yaklaşık 325 işaret var; burada 54.",
+    "rotulo": "Etkileşimli Hesap Ağacı",
+    "ossos": "Kemik",
+    "marcas": "Kazınan işaret",
+    "proxima": "Sonraki işaret",
+    "gravar": "İşareti kazı · {custo}",
+    "gravar_vazio": "İşareti kazı",
+    "desfazer": "Geri al",
+    "recomecar": "Baştan başla",
+    "nota": "Etkisini görmek için bir işarete dokun, kazımak için tekrar dokun. Oyunda Kemikler avlardan gelir; bir işareti kaldırmak (Dağlamak) Kemik tutar ve hiçbir şey geri vermez.",
+    "tipo": {"inicio": "Başlangıç", "marca": "İşaret", "notavel": "Önemli işaret", "juramento": "Yemin"},
+    "estado": {"inicio": "Her işaret buradan başlar.", "gravada": "Kazındı.", "disponivel": "Hazır: {custo} Kemik.", "caro": "Yetersiz Kemik: {custo} tutar.", "longe": "Önce komşu bir işaret kazı.", "selada": "Mühürlü: zaten {nome} seçtin."},
+    "unica": {"frente": "Tek seçim: Ön Sütun için yalnızca bir diziliş.", "equipe": "Tek seçim: tek bir takım tarzı.", "juramento": "Tek seçim: tek bir Element Yemini.", "selo": "Tek seçim: bir Efendi (ya da Sapkın)."},
+    "regiao": {"guerra": "Savaş", "correntes": "Zincirler", "afinidades": "Yakınlıklar", "senhores": "Dokuz Efendi", "cacada": "Av", "espolio": "Ganimet"},
+    "no": {"fogueira": "Kamp Ateşi", "carne": "Et Geçidi", "furia": "Öfke Geçidi", "osso": "Kemik Geçidi", "instinto": "Cehennem İçgüdüsü", "encruzilhada": "Ön Kavşağı", "slot1": "Ek Yuva I'i Aç", "vital": "Can Dizilişi", "ferro": "Demir Diziliş", "amigos": "Dosttan Öte", "lobo": "Yalnız Kurt", "elo": "Halka", "elo_ferro": "Demir Halka", "golpe": "Darbe", "golpe_seco": "Kuru Darbe", "corrente": "Sonsuz Zincir", "afinidade": "Yakınlık", "altar": "Yeminler Sunağı", "jur_fogo": "Ateş Yemini", "jur_agua": "Su Yemini", "jur_terra": "Toprak Yemini", "brasa": "Sönmeyen Kor", "mare": "Canlı Gelgit", "rocha": "Canlı Kaya", "sangue": "Saf Kan", "oferenda": "Adak", "trono": "Kırık Taht", "jur_senhor": "{senhor} Yemini", "herege": "Sapkın", "rastreio": "İz Sürme", "cacador": "Deneyimli Avcı", "solitario": "Yalnız Avcı", "faro": "Koku", "faro_selo": "Mühür Kokusu", "tesouro": "Hazine", "prosperidade": "Cehennem Bolluğu", "acumulo": "İstif", "bolso": "Derin Cep", "bandeja_funda": "Derin Tepsi"},
+    "ef": {"fogueira": "Ağacın kalbi, hep yanar.", "vida_time": "Tüm takıma +%{v} Can", "poder_time": "Tüm takıma +%{v} Güç", "defesa_time": "Tüm takıma +%{v} Savunma", "vida_max": "Tüm karakterlere +%{v} Maksimum Can", "slot": "Takımda +{v} yer açar", "vital": "Ön Sütun: bonus %{v} Can olur", "ferro": "Ön Sütun: bonus %{v} Savunma olur", "persegue": "Tüm takıma +%{v} Kovalama hasarı", "basico": "Tüm takıma +%{v} Temel Saldırı hasarı", "velocidade": "Tüm takıma +%{v} Hız", "critico": "Tüm takıma +%{v} Kritik Şansı", "el_juramento": "{el} karakterlerine +%{v} Can ve +%{v} Güç", "brasa": "Ateş karakterlerine +%8 Kritik Şansı ve +%6 Güç", "mare": "Su karakterlerine +%15 İyileştirme Gücü ve +%6 Can", "rocha": "Toprak karakterlerine +%15 Savunma ve +%6 Can", "ossos": "Alınan Kemik +%{v}", "rastro": "Tüm Mühürlerin izi %{v} daha kısa", "selo": "{senhor} Mührü şansı +%{v}", "xp": "Takıma +%{v} XP", "bandeja": "Ganimet Tepsisi'nde +{v} yer", "k_amigos": "Yemin: takımda en fazla 2 karakter kalır ve çok daha güçlü olurlar.", "k_lobo": "Yemin: tek bir karakter savaşır, bütün bir takımın gücüyle.", "k_corrente": "Yemin: Kovalamalar çok daha sert vurur, ama Ultimate daha çok mana ister.", "k_sangue": "Yemin: yemin edilen elementin bonusu %50 daha değerli; başka elementten olanlar %10 Can kaybeder.", "k_herege": "Yemin: tüm Mühürler %20 daha sık düşer, ama hiçbir Efendi'ye yemin etmezsin.", "k_solitario": "Yemin: takım çok daha hızlı öğrenir, ama dışarıda kalanlar hiç öğrenmez.", "k_acumulo": "Yemin: çok daha fazla Kemik, ama takım daha yavaş öğrenir."}
   }
 }

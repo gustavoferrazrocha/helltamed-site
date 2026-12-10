@@ -112,5 +112,24 @@
     "glutinho": "小贪吃", "verme_de_lama": "泥虫", "moedinha_mordedora": "咬人硬币", "bau_faminto": "饥饿宝箱",
     "bolha_do_estige": "冥河泡泡", "diabrete_ranzinza": "暴躁小鬼", "vela_herege": "异端蜡烛", "fogo_fatuo": "狄斯鬼火",
     "sanguessuga_rubra": "赤红水蛭", "chifrinho": "小犄角", "mascara_trapaceira": "诡诈面具", "lagrima_congelada": "冰封之泪"
+  },
+  "arvore": {
+    "titulo": "刻下你的印记",
+    "texto": "账号天赋树的迷你版。从篝火出发，用骨头刻下相邻的印记。每个印记都比上一个更贵，而唯一选择会封印与之竞争的印记。游戏中约有 325 个印记，这里有 54 个。",
+    "rotulo": "可互动的账号天赋树",
+    "ossos": "骨头",
+    "marcas": "已刻印记",
+    "proxima": "下一个印记",
+    "gravar": "刻下印记 · {custo}",
+    "gravar_vazio": "刻下印记",
+    "desfazer": "撤销",
+    "recomecar": "重新开始",
+    "nota": "点击印记查看效果，再点一次即可刻下。在游戏中，骨头来自狩猎；移除印记（灼除）需要花费骨头，且不会返还任何东西。",
+    "tipo": {"inicio": "起点", "marca": "印记", "notavel": "重要印记", "juramento": "誓约"},
+    "estado": {"inicio": "所有印记都从这里开始。", "gravada": "已刻下。", "disponivel": "可刻下：{custo} 骨头。", "caro": "骨头不足：需要 {custo}。", "longe": "请先刻下相邻的印记。", "selada": "已封印：你已选择了「{nome}」。"},
+    "unica": {"frente": "唯一选择：前排只能有一种阵型。", "equipe": "唯一选择：一种队伍风格。", "juramento": "唯一选择：一个元素誓约。", "selo": "唯一选择：一位领主（或异端）。"},
+    "regiao": {"guerra": "战争", "correntes": "锁链", "afinidades": "亲和", "senhores": "九大领主", "cacada": "狩猎", "espolio": "战利品"},
+    "no": {"fogueira": "篝火", "carne": "血肉之径", "furia": "狂怒之径", "osso": "白骨之径", "instinto": "地狱本能", "encruzilhada": "前排岔路", "slot1": "解锁额外栏位 I", "vital": "生命阵型", "ferro": "钢铁阵型", "amigos": "不止是朋友", "lobo": "孤狼", "elo": "链环", "elo_ferro": "钢铁链环", "golpe": "打击", "golpe_seco": "干脆一击", "corrente": "无尽锁链", "afinidade": "亲和", "altar": "誓约祭坛", "jur_fogo": "火之誓约", "jur_agua": "水之誓约", "jur_terra": "土之誓约", "brasa": "永恒余烬", "mare": "活潮", "rocha": "活岩", "sangue": "纯血", "oferenda": "供品", "trono": "破碎王座", "jur_senhor": "向{senhor}起誓", "herege": "异端", "rastreio": "追踪", "cacador": "老练猎手", "solitario": "孤独猎手", "faro": "嗅觉", "faro_selo": "寻印嗅觉", "tesouro": "宝藏", "prosperidade": "地狱繁荣", "acumulo": "囤积", "bolso": "深口袋", "bandeja_funda": "深托盘"},
+    "ef": {"fogueira": "天赋树的中心，永远燃烧。", "vida_time": "全队生命 +{v}%", "poder_time": "全队力量 +{v}%", "defesa_time": "全队防御 +{v}%", "vida_max": "所有角色最大生命 +{v}%", "slot": "解锁 +{v} 个队伍栏位", "vital": "前排：加成变为 {v}% 生命", "ferro": "前排：加成变为 {v}% 防御", "persegue": "全队追击伤害 +{v}%", "basico": "全队普通攻击伤害 +{v}%", "velocidade": "全队速度 +{v}%", "critico": "全队暴击率 +{v}%", "el_juramento": "{el}属性角色生命 +{v}%，力量 +{v}%", "brasa": "火属性角色暴击率 +8%，力量 +6%", "mare": "水属性角色治疗强度 +15%，生命 +6%", "rocha": "土属性角色防御 +15%，生命 +6%", "ossos": "获得的骨头 +{v}%", "rastro": "所有领主之印的踪迹缩短 {v}%", "selo": "{senhor}之印掉落率 +{v}%", "xp": "队伍经验 +{v}%", "bandeja": "战利品托盘 +{v} 格", "k_amigos": "誓约：队伍最多只有 2 名角色，但他们会强大得多。", "k_lobo": "誓约：只有一名角色出战，却拥有整支队伍的力量。", "k_corrente": "誓约：追击伤害大幅提高，但终极技能消耗更多法力。", "k_sangue": "誓约：所誓元素的加成提高 50%；其他元素的角色失去 10% 生命。", "k_herege": "誓约：所有领主之印的掉落率提高 20%，但你不向任何领主起誓。", "k_solitario": "誓约：队伍成长快得多，但队伍外的角色什么也学不到。", "k_acumulo": "誓约：获得多得多的骨头，但队伍成长变慢。"}
   }
 }

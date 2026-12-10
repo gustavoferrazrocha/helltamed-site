@@ -100,6 +100,8 @@ function pagina({ codigo, j }) {
     botoes_finais: botoesFinais(j),
     redes: redes(j),
     dados,
+    // árvore da conta: textos dela, nomes dos elementos e os Senhores na ordem dos Círculos
+    dados_arvore: JSON.stringify({ a: j.arvore, el: j.el, senhores: j.lista_circulos.map((c) => c[4]) }).replace(/</g, "\\u003c"),
   };
   return modelo.replace(/\{\{([\w.]+)\}\}/g, (_, k) => {
     if (k in especiais) return especiais[k];
