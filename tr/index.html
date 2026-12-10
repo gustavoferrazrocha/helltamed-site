@@ -189,6 +189,30 @@ nav .links a:hover{color:#fff}
 .pets{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
 .pets figure{margin:0;width:76px;text-align:center;font-size:11px;color:var(--mute);line-height:1.25}
 .pets img{width:54px;height:54px;margin:0 auto 4px;image-rendering:pixelated}
+/* mídia: cada .shot tem data-src; vazio = placeholder com arte de fundo */
+.media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(0,auto);gap:12px;margin-top:28px}
+.shot{position:relative;margin:0;border-radius:10px;overflow:hidden;background:var(--shark);border:1px solid #ffffff14}
+.shot.big{grid-column:span 2;grid-row:span 2}
+.shot .frame{position:relative;aspect-ratio:16/9;height:100%;width:100%;display:block;padding:0;border:0;background:#000 center/cover no-repeat;color:inherit;font:inherit;cursor:default}
+.shot.big .frame{aspect-ratio:auto;min-height:100%}
+.shot .frame>img,.shot .frame>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot.vazio .frame{overflow:hidden}
+.shot.vazio .frame::before{content:"";position:absolute;inset:-12px;background:var(--bgimg) center/cover no-repeat;filter:blur(3px) grayscale(.5) brightness(.38)}
+.shot.vazio .frame::after{content:"";position:absolute;inset:10px;border:2px dashed #ffffff26;border-radius:6px}
+.shot .soon{position:absolute;inset:0;display:grid;place-content:center;gap:6px;text-align:center;z-index:1;font-weight:800;color:#cfc8c8;font-size:14px}
+.shot .soon svg{width:34px;height:34px;margin:0 auto;color:var(--fl)}
+.shot:not(.vazio) .soon{display:none}
+.shot .kind{position:absolute;top:10px;left:10px;z-index:2;background:#101012d9;border:1px solid #ffffff2a;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.shot .kind.gif{color:var(--tq)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px 14px 10px;background:linear-gradient(transparent,#101012f0);font-weight:600;font-size:14px;pointer-events:none}
+.shot.clica .frame{cursor:zoom-in}
+.shot.clica:hover .frame>*{filter:brightness(1.1)}
+.lightbox{max-width:min(1200px,94vw);width:100%;padding:0;border:0;background:transparent;color:var(--ink)}
+.lightbox::backdrop{background:#000d}
+.lightbox .lb-media img,.lightbox .lb-media video{width:100%;max-height:80vh;object-fit:contain;border-radius:8px;background:#000}
+.lightbox p{text-align:center;margin:10px auto 0;font-weight:600}
+.lightbox .lb-bar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
+.lightbox button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:var(--shark);color:#fff;font-size:20px;cursor:pointer}
 /* faq */
 .faq details{border-bottom:1px solid #ffffff1a;padding:16px 0}
 .faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -203,8 +227,8 @@ nav .links a:hover{color:#fff}
 footer{background:#0a0a0b;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
 footer img{height:44px;width:auto}
-@media(max-width:900px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.sys{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}.lang{margin-left:auto}}
-@media(max-width:600px){.loop,.sys,.places{grid-template-columns:minmax(0,1fr)}.hero .logo{width:min(260px,80%)}.arena{padding:10px}.card .spr{width:120px;height:120px;margin:-22px auto -26px}.lucifer{grid-template-columns:minmax(0,1fr)}.roster{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
+@media(max-width:900px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.sys{grid-template-columns:repeat(2,minmax(0,1fr))}.media{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}.lang{margin-left:auto}}
+@media(max-width:600px){.loop,.sys,.places,.media{grid-template-columns:minmax(0,1fr)}.shot.big{grid-column:auto;grid-row:auto}.shot.big .frame{aspect-ratio:16/9}.hero .logo{width:min(260px,80%)}.arena{padding:10px}.card .spr{width:120px;height:120px;margin:-22px auto -26px}.lucifer{grid-template-columns:minmax(0,1fr)}.roster{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
 @media(prefers-reduced-motion:reduce){.spr{animation:none}html{scroll-behavior:auto}}
 </style>
 
@@ -212,7 +236,7 @@ footer img{height:44px;width:auto}
 <body>
 <nav aria-label="Ana menü"><div class="wrap">
   <a href="#topo"><img src="../img/logo.png" alt="Hell Tamed"></a>
-  <div class="links"><a href="#como">Nasıl oynanır</a><a href="#combate">Savaş</a><a href="#criaturas">Yaratıklar</a><a href="#circulos">Çemberler</a><a href="#sistemas">Sistemler</a><a href="#duvidas">SSS</a></div>
+  <div class="links"><a href="#como">Nasıl oynanır</a><a href="#midia">Medya</a><a href="#combate">Savaş</a><a href="#criaturas">Yaratıklar</a><a href="#circulos">Çemberler</a><a href="#sistemas">Sistemler</a><a href="#duvidas">SSS</a></div>
   <details class="lang"><summary aria-label="Dil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>TR</summary>
     <ul><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-codigo="pt-br">Português (Brasil)</a></li><li><a href="../en/" hreflang="en" lang="en" data-codigo="en">English</a></li><li><a href="../es/" hreflang="es" lang="es" data-codigo="es">Español</a></li><li><a href="../de/" hreflang="de" lang="de" data-codigo="de">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-codigo="fr">Français</a></li><li><a href="../it/" hreflang="it" lang="it" data-codigo="it">Italiano</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-codigo="tr" aria-current="page">Türkçe</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-codigo="zh">简体中文</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-codigo="ru">Русский</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-codigo="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-codigo="ko">한국어</a></li></ul></details>
 </div></nav>
@@ -251,6 +275,25 @@ footer img{height:44px;width:auto}
     <div class="step"><span class="n">III</span><h3>Ganimeti topla</h3><p>Ekipman, malzeme, kopyalar ve şansın varsa yanında savaşmayı kabul eden vahşi bir yaratık.</p></div>
     <div class="step"><span class="n">IV</span><h3>Yatırım yap ve daha derine in</h3><p>Seviye, Uyanışlar, Demirhane ve İşaretler. Efendi'nin Mührü'nü topla ve Çember'in boss'uyla yüzleş.</p></div>
   </div>
+</div></section>
+
+<section class="band" id="midia"><div class="wrap">
+  <h2>Oyunu hareket halinde gör</h2>
+  <p class="lead" style="margin-top:12px">Geliştirilmekte olan oyundan doğrudan ekran görüntüleri ve GIF'ler. Hell Tamed şekillendikçe yeni görseller buraya eklenecek.</p>
+  <!-- Para trocar um placeholder: copie o arquivo para img/midia/ e ponha o nome em data-src
+       (ex.: data-src="hunt.mp4"). Aceita .png .jpg .webp .gif .mp4 .webm; vídeo toca mudo e em loop. -->
+  <div class="media" id="media">
+    <figure class="shot big" data-src="" style="--bgimg:url(../img/cir/region_wrath.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>Yakında</span></div><figcaption>Bir av: zincirleme kombolar ve Ultimate</figcaption></figure>
+    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_limbo.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>Yakında</span></div><figcaption>Takımı 3x3 ızgarada kurmak</figcaption></figure>
+    <figure class="shot" data-src="" style="--bgimg:url(../img/refugio.jpg)"><span class="kind">Ekran görüntüsü</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>Yakında</span></div><figcaption>Cehennem Sığınağı</figcaption></figure>
+    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_greed.jpg)"><span class="kind">Ekran görüntüsü</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>Yakında</span></div><figcaption>Maden</figcaption></figure>
+    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_heresy.jpg)"><span class="kind">Ekran görüntüsü</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>Yakında</span></div><figcaption>Demirhane ve Örs</figcaption></figure>
+    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_traitor_lake.jpg)"><span class="kind">Ekran görüntüsü</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>Yakında</span></div><figcaption>Hesap Ağacı</figcaption></figure>
+  </div>
+  <dialog class="lightbox" id="lightbox" aria-label="Oyunu hareket halinde gör">
+    <div class="lb-bar"><button type="button" id="lbPrev" aria-label="Önceki">‹</button><button type="button" id="lbNext" aria-label="Sonraki">›</button><button type="button" id="lbClose" aria-label="Kapat">✕</button></div>
+    <div class="lb-media" id="lbMedia"></div><p id="lbCap"></p>
+  </dialog>
 </div></section>
 
 <section class="combat band" id="combate"><div class="wrap">
@@ -433,6 +476,27 @@ ci.innerHTML=CI.map(([rn,lv,img],i)=>{const[n,pec,el,db,b]=T.circulos[i];return`
 const step=d=>ci.scrollBy({left:d*(ci.firstElementChild.offsetWidth+14),behavior:"smooth"});
 document.getElementById("prev").onclick=()=>step(-1);document.getElementById("next").onclick=()=>step(1);
 ci.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){step(1);e.preventDefault()}if(e.key==="ArrowLeft"){step(-1);e.preventDefault()}});
+
+/* mídia: data-src vazio fica como placeholder; com arquivo vira imagem ou vídeo e abre ampliado */
+const ehVideo=f=>/\.(mp4|webm)$/i.test(f);
+const midia=(f,alt)=>ehVideo(f)?`<video src="${R}img/midia/${f}" autoplay muted loop playsinline aria-label="${alt}"></video>`:`<img src="${R}img/midia/${f}" alt="${alt}" loading="lazy">`;
+const shots=[...document.querySelectorAll("#media .shot")];
+const cheios=shots.filter(s=>s.dataset.src);
+shots.forEach(s=>{const f=s.dataset.src,cap=s.querySelector("figcaption").textContent;
+  if(!f){s.classList.add("vazio");return}
+  const fr=s.querySelector(".frame");fr.insertAdjacentHTML("afterbegin",midia(f,cap));
+  const b=document.createElement("button");b.type="button";b.className="frame";b.setAttribute("aria-label",cap);b.append(...fr.childNodes);fr.replaceWith(b);
+  s.classList.add("clica");b.onclick=()=>abrir(cheios.indexOf(s));
+});
+const lb=document.getElementById("lightbox");let atual=0;
+function abrir(i){if(!cheios.length)return;atual=(i+cheios.length)%cheios.length;const s=cheios[atual],cap=s.querySelector("figcaption").textContent;
+  document.getElementById("lbMedia").innerHTML=midia(s.dataset.src,cap).replace(' loading="lazy"',"");document.getElementById("lbCap").textContent=cap;
+  document.getElementById("lbPrev").hidden=document.getElementById("lbNext").hidden=cheios.length<2;if(!lb.open)lb.showModal()}
+document.getElementById("lbPrev").onclick=()=>abrir(atual-1);document.getElementById("lbNext").onclick=()=>abrir(atual+1);
+document.getElementById("lbClose").onclick=()=>lb.close();
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowRight")abrir(atual+1);if(e.key==="ArrowLeft")abrir(atual-1)});
+lb.addEventListener("close",()=>document.getElementById("lbMedia").innerHTML="");
 
 /* pets */
 const PE=["fagulha_abissal","alma_perdida","caveirinha","sopro_errante","glutinho","verme_de_lama","moedinha_mordedora","bau_faminto","bolha_do_estige","diabrete_ranzinza","vela_herege","fogo_fatuo","sanguessuga_rubra","chifrinho","mascara_trapaceira","lagrima_congelada"];

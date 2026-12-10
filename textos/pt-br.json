@@ -4,7 +4,7 @@
     "titulo": "Hell Tamed: RPG de coleção com combate tático automático",
     "descricao": "Dome criaturas, monte um time de quatro no grid 3x3 e desça os Nove Círculos do Inferno. Combate automático em tempo real, combos e Ultimates."
   },
-  "nav": { "rotulo": "Principal", "como": "Como funciona", "combate": "Combate", "criaturas": "Criaturas", "circulos": "Os Círculos", "sistemas": "Sistemas", "duvidas": "Dúvidas", "idioma": "Idioma" },
+  "nav": { "rotulo": "Principal", "como": "Como funciona", "combate": "Combate", "criaturas": "Criaturas", "circulos": "Os Círculos", "sistemas": "Sistemas", "duvidas": "Dúvidas", "idioma": "Idioma", "midia": "Mídia" },
   "hero": {
     "lema": "Ninguém desce sozinho.",
     "texto": "Um RPG de coleção com combate tático automático. Você doma criaturas, monta um time de quatro no grid e desce os Nove Círculos do Inferno. Vence quem monta a equipe certa, não quem clica mais rápido."
@@ -25,6 +25,7 @@
   "passo2": { "titulo": "Desça numa hunt", "texto": "Escolha a região e a dificuldade. São 5 waves em 3 a 5 minutos, com repetição em loop." },
   "passo3": { "titulo": "Recolha o saque", "texto": "Equipamentos, materiais, cópias e, com sorte, uma criatura selvagem que aceita lutar ao seu lado." },
   "passo4": { "titulo": "Invista e desça mais", "texto": "Nível, Despertares, Forja e Marcas. Junte o Selo do Senhor e enfrente o chefe do Círculo." },
+  "midia": { "titulo": "Veja o jogo rodando", "texto": "Capturas e GIFs direto do jogo em desenvolvimento. As imagens chegam aqui conforme o Hell Tamed toma forma.", "captura": "Captura", "em_breve": "Em breve", "leg_hunt": "Uma hunt: combos em cadeia e Ultimate", "leg_time": "Montando o time no grid 3x3", "anterior": "Anterior", "proximo": "Próxima", "fechar": "Fechar" },
   "combate": { "titulo": "Combate tático em tempo real" },
   "regra1": { "icone": "A", "titulo": "ATB contínuo, sem turnos", "texto": "Cada criatura tem a sua barra. Speed alta age mais vezes. O Auto vem ligado; você só escolhe quando soltar cada Ultimate e em qual alvo." },
   "regra2": { "icone": "C", "titulo": "Cadeias de combo", "texto": "O Ataque Básico aplica uma condição. Aliados que reagem a ela perseguem o alvo, um atrás do outro, e a cadeia enche a mana do time." },

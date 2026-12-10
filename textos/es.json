@@ -4,7 +4,7 @@
     "titulo": "Hell Tamed: RPG de colección con combate táctico automático",
     "descricao": "Doma criaturas, forma un equipo de cuatro en una cuadrícula de 3x3 y desciende por los Nueve Círculos del Infierno. Combate automático en tiempo real, combos y Ultimates."
   },
-  "nav": { "rotulo": "Principal", "como": "Cómo funciona", "combate": "Combate", "criaturas": "Criaturas", "circulos": "Los Círculos", "sistemas": "Sistemas", "duvidas": "Preguntas", "idioma": "Idioma" },
+  "nav": { "rotulo": "Principal", "como": "Cómo funciona", "combate": "Combate", "criaturas": "Criaturas", "circulos": "Los Círculos", "sistemas": "Sistemas", "duvidas": "Preguntas", "idioma": "Idioma", "midia": "Multimedia" },
   "hero": {
     "lema": "Nadie desciende solo.",
     "texto": "Un RPG de colección con combate táctico automático. Doma criaturas, coloca un equipo de cuatro en la cuadrícula y desciende por los Nueve Círculos del Infierno. Gana quien arma el equipo correcto, no quien hace clic más rápido."
@@ -25,6 +25,7 @@
   "passo2": { "titulo": "Baja a una cacería", "texto": "Elige la región y la dificultad. Son 5 oleadas en 3 a 5 minutos, que se repiten en bucle." },
   "passo3": { "titulo": "Recoge el botín", "texto": "Equipo, materiales, copias y, con suerte, una criatura salvaje que acepta luchar a tu lado." },
   "passo4": { "titulo": "Invierte y baja más", "texto": "Nivel, Despertares, Forja y Marcas. Reúne el Sello del Señor y enfréntate al jefe del Círculo." },
+  "midia": { "titulo": "Mira el juego en acción", "texto": "Capturas y GIF directamente del juego en desarrollo. Las imágenes llegarán aquí a medida que Hell Tamed tome forma.", "captura": "Captura", "em_breve": "Próximamente", "leg_hunt": "Una cacería: combos en cadena y Ultimate", "leg_time": "Armando el equipo en la cuadrícula 3x3", "anterior": "Anterior", "proximo": "Siguiente", "fechar": "Cerrar" },
   "combate": { "titulo": "Combate táctico en tiempo real" },
   "regra1": { "icone": "A", "titulo": "ATB continuo, sin turnos", "texto": "Cada criatura tiene su propia barra. Más velocidad significa actuar más veces. El modo automático viene activado; tú solo eliges cuándo lanzar cada Ultimate y contra qué objetivo." },
   "regra2": { "icone": "C", "titulo": "Cadenas de combo", "texto": "El Ataque Básico aplica una condición. Los aliados que reaccionan a ella persiguen al objetivo, uno tras otro, y la cadena llena el maná del equipo." },
