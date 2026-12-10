@@ -143,7 +143,9 @@ nav .links a:hover{color:#fff}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .sep{width:1px;background:#ffffff22;margin:0 4px}
 .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
-.card{background:var(--shark);border-radius:8px;padding:10px 10px 12px;border:1px solid #ffffff10;border-top:3px solid var(--r,#888);overflow:hidden}
+.card{background:var(--shark);border-radius:8px;padding:10px 10px 12px;border:1px solid #ffffff10;border-top:3px solid var(--r,#888);overflow:hidden;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .15s,border-color .15s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);border-color:#ffffff30;border-top-color:var(--r,#888)}
+.card:focus-visible{outline:2px solid var(--fl);outline-offset:2px}
 .card .spr{width:140px;height:140px;margin:-26px auto -30px}
 .card b{display:block;font-size:14px;line-height:1.25;margin-top:4px}
 .card small{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:4px}
@@ -259,6 +261,34 @@ nav .links a:hover{color:#fff}
 .lightbox p{text-align:center;margin:10px auto 0;font-weight:600}
 .lightbox .lb-bar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
 .lightbox button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:var(--shark);color:#fff;font-size:20px;cursor:pointer}
+/* ficha da criatura */
+.ficha{max-width:min(980px,94vw);width:100%;max-height:92vh;padding:0;border:1px solid #ffffff1a;border-top:4px solid var(--r,#888);border-radius:12px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.ficha::backdrop{background:#000c}
+.fi-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;gap:8px;padding:10px 10px 0;pointer-events:none}
+.fi-bar button{pointer-events:auto;width:40px;height:40px;border-radius:50%;border:1px solid #ffffff40;background:var(--shark);color:#fff;font-size:18px;cursor:pointer}
+.fi-bar button:hover{border-color:var(--fl)}
+.fi-topo{display:flex;align-items:center;gap:18px;padding:0 24px;margin-top:-30px}
+.fi-topo .spr{flex:0 0 170px;width:170px;height:170px;margin:-8px -12px -18px -20px}
+.fi-topo h3{font-size:clamp(26px,4vw,38px);line-height:1.05;margin:0 0 8px}
+.fi-tags{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;font-weight:600}
+.fi-tags .rar{color:var(--r);font-weight:800}
+.fi-corpo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px;padding:18px 24px 24px}
+.ficha h4{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.barra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin-bottom:10px;font-size:14px}
+.barra b{font-variant-numeric:tabular-nums}
+.barra i{grid-column:1/-1;height:6px;border-radius:3px;background:#ffffff14;overflow:hidden}
+.barra i::before{content:"";display:block;height:100%;width:var(--p);background:var(--c);border-radius:3px}
+.fi-lista{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;margin:16px 0 0;font-size:14px}
+.fi-lista dt{color:#cfc8c8}.fi-lista dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.fi-nota{font-size:12px;color:var(--mute);margin:14px 0 0}
+.hab{background:var(--shark);border-radius:8px;padding:12px 14px;margin-bottom:10px;border-left:3px solid var(--hc,#ffffff30)}
+.hab header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.hab .slot{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--hc,var(--mute))}
+.hab b{font-size:16px}
+.hab .custo{margin-left:auto;font-size:12px;color:var(--mp);font-weight:700}
+.hab p{margin:6px 0 0;font-size:14px;line-height:1.55;color:#d8d2d2}
+.hab .kw{font-weight:700;color:#fff}
+@media(max-width:700px){.fi-corpo{grid-template-columns:minmax(0,1fr);padding:14px 16px 18px}.fi-topo{padding:0 16px;gap:10px}.fi-topo{margin-top:0}.fi-bar{background:linear-gradient(var(--bg) 75%,#10101200);padding-bottom:6px}.fi-topo .spr{flex-basis:120px;width:120px;height:120px;margin:-4px -10px -14px -16px}}
 /* faq */
 .faq details{border-bottom:1px solid #ffffff1a;padding:16px 0}
 .faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -385,6 +415,14 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
   <div class="filters" id="filters"></div>
   <p class="count" id="count"></p>
   <div class="roster" id="roster"></div>
+  <dialog class="ficha" id="ficha" aria-labelledby="fiNome">
+    <div class="fi-bar"><button type="button" id="fiPrev" aria-label="{{midia.anterior}}">‹</button><button type="button" id="fiNext" aria-label="{{midia.proximo}}">›</button><button type="button" id="fiClose" aria-label="{{midia.fechar}}">✕</button></div>
+    <div class="fi-topo"><div class="spr" id="fiSpr"></div><div><h3 id="fiNome"></h3><div class="fi-tags" id="fiTags"></div></div></div>
+    <div class="fi-corpo">
+      <section><h4>{{ficha.atributos}}</h4><div id="fiAtr"></div><p class="fi-nota">{{ficha.nota}}</p></section>
+      <section><h4>{{ficha.habilidades}}</h4><div id="fiHab"></div></section>
+    </div>
+  </dialog>
 </div></section>
 
 <section class="band" id="circulos" style="background:linear-gradient(var(--bg),#0b0b10)"><div class="wrap">
@@ -538,12 +576,53 @@ const order=Object.keys(RA);
 const plural=new Intl.PluralRules(LANG);
 function renderRoster(){
   const list=C.filter(c=>(!F.el||c.el===F.el)&&(!F.ra||c.ra===F.ra)).sort((a,b)=>order.indexOf(b.ra)-order.indexOf(a.ra)||a.nome.localeCompare(b.nome,LANG));
-  document.getElementById("roster").innerHTML=list.map(c=>`<div class="card" style="--r:${RA[c.ra][1]}">${spr(c.id)}<b>${c.nome}</b><small><span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span></small></div>`).join("");
+  document.getElementById("roster").innerHTML=list.map(c=>`<button type="button" class="card" data-id="${c.id}" style="--r:${RA[c.ra][1]}" aria-haspopup="dialog" aria-label="${fmt(T.ficha.abrir,{nome:c.nome})}">${spr(c.id)}<b>${c.nome}</b><small><span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span></small></button>`).join("");
+  visiveis=list;
   const forma=T.ui.contagem[plural.select(list.length)]||T.ui.contagem.other;
   document.getElementById("count").textContent=fmt(forma,{n:list.length});
 }
+let visiveis=[];
 fl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;F[b.dataset.k]=b.dataset.v;fl.querySelectorAll(`[data-k=${b.dataset.k}]`).forEach(x=>x.setAttribute("aria-pressed",x===b));renderRoster()});
 renderRoster();
+
+/* ficha da criatura: atributos base e as 4 habilidades (dados do jogo, ver importar-do-jogo.mjs) */
+const fi=document.getElementById("ficha"),FT=T.ficha;let fiAtual=0;
+const MAXA=k=>Math.max(...Object.values(T.fichas).map(f=>f.a[k]||0));
+const BARRAS=[["hp_max",FT.vida,"var(--hp)"],["power",FT.poder,"var(--fl)"],["speed",FT.velocidade,"#f1d36b"],["defense",FT.defesa,"var(--mp)"]].map(([k,n,c])=>[k,n,c,MAXA(k)]);
+const num=(v,d=0)=>v.toLocaleString(LANG,{maximumFractionDigits:d});
+const pct=v=>num(v*100,1)+"%";
+const SLOT=[FT.basico,FT.passiva,FT.perseguicao,FT.ultimate],COR_SLOT=["#cfc8c8","#b06bff","var(--tq)","var(--leg)"];
+const escH=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+/* palavras-chave em MAIÚSCULAS (FOGO, CAÍDO, BURN...) ou, em chinês, japonês e coreano, entre 【】 ficam em destaque;
+   nomes de elemento ganham a cor do elemento */
+const KW_EL=Object.fromEntries(Object.entries(T.el).flatMap(([k,n])=>[[n.toLocaleUpperCase(LANG),k],[`【${n}】`,k]]));
+const destaca=s=>escH(s).replace(/【[^】]+】|(?<!\p{L})\p{Lu}{2,}(?:[ -]\p{Lu}{2,})*(?!\p{L})/gu,w=>`<span class="kw"${KW_EL[w]?` style="color:${COR_EL[KW_EL[w]]}"`:""}>${w}</span>`);
+function abrirFicha(i){
+  if(!visiveis.length)return;fiAtual=(i+visiveis.length)%visiveis.length;
+  const c=visiveis[fiAtual],f=T.fichas[c.id];if(!f)return;
+  fi.style.setProperty("--r",RA[c.ra][1]);
+  document.getElementById("fiSpr").style.backgroundImage=`url(${R}img/cri/${c.id}.png)`;
+  document.getElementById("fiNome").textContent=c.nome;
+  document.getElementById("fiTags").innerHTML=`<span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span>`;
+  const a=f.a,lin=[[FT.critico,pct(a.crit_chance||0)],[FT.dano_critico,"+"+pct(a.crit_damage||0)]];
+  if(a.penetration)lin.push([FT.penetracao,pct(a.penetration)]);
+  lin.push([FT.cura,pct(a.heal_power||1)],[FT.resist_efeitos,num(a.resist_efeitos||0,1)]);
+  if(a.lifesteal)lin.push([FT.roubo,pct(a.lifesteal)]);
+  const res=Object.entries(f.r).map(([el,v])=>`<dt style="color:${COR_EL[el]}">${T.el[el]}</dt><dd>${v>0?"+":""}${num(v,1)}%</dd>`).join("");
+  document.getElementById("fiAtr").innerHTML=BARRAS.map(([k,n,cor,mx])=>`<div class="barra"><span>${n}</span><b>${num(a[k]||0)}</b><i style="--p:${Math.round((a[k]||0)/mx*100)}%;--c:${cor}"></i></div>`).join("")
+    +`<dl class="fi-lista">${lin.map(([n,v])=>`<dt>${n}</dt><dd>${v}</dd>`).join("")}</dl>`
+    +(res?`<h4 style="margin-top:16px">${FT.resistencias}</h4><dl class="fi-lista" style="margin-top:0">${res}</dl>`:"");
+  document.getElementById("fiHab").innerHTML=f.h.map(([nome,desc,mana,cd],i)=>{
+    const custo=mana!=null?[fmt(FT.mana,{n:num(mana)}),cd!=null?fmt(FT.recarga,{n:cd}):""].filter(Boolean).join(" · "):"";
+    return`<article class="hab" style="--hc:${COR_SLOT[i]}"><header><span class="slot">${SLOT[i]}</span><b>${escH(nome)}</b>${custo?`<span class="custo">${custo}</span>`:""}</header><p>${destaca(desc)}</p></article>`}).join("");
+  fi.scrollTop=0;if(!fi.open)fi.showModal();
+}
+document.getElementById("roster").addEventListener("click",e=>{const b=e.target.closest(".card");if(b)abrirFicha(visiveis.findIndex(c=>c.id===b.dataset.id))});
+document.getElementById("fiPrev").onclick=()=>abrirFicha(fiAtual-1);document.getElementById("fiNext").onclick=()=>abrirFicha(fiAtual+1);
+document.getElementById("fiClose").onclick=()=>fi.close();
+fi.addEventListener("click",e=>{if(e.target===fi)fi.close()});
+fi.addEventListener("keydown",e=>{if(e.key==="ArrowRight")abrirFicha(fiAtual+1);if(e.key==="ArrowLeft")abrirFicha(fiAtual-1)});
+fi.addEventListener("close",()=>{const b=document.querySelector(`.card[data-id="${visiveis[fiAtual]?.id}"]`);if(b)b.focus({preventScroll:true})});
 
 /* círculos: [numeral, senhor, nível, imagem]; nome, pecado, elemento e condição vêm de T.circulos */
 const CI=[["I",9,"region_limbo"],["II",17,"region_desires"],["III",26,"region_gluttony"],["IV",35,"region_greed"],["V",44,"region_wrath"],["VI",53,"region_heresy"],["VII",62,"region_blood_river"],["VIII",71,"region_fraud"],["IX",80,"region_traitor_lake"]];

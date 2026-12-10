@@ -1,0 +1,1083 @@
+{
+ "_aviso": "Traducao do site (sem revisao nativa) das habilidades, feita a partir do ingles do jogo. Cada item: [nome, texto, marca]. A marca e um resumo do ingles de origem: se o jogo mudar o texto, o gerar.mjs avisa que a traducao ficou desatualizada.",
+ "criaturas": {
+  "agua_viva_errante": [
+   [
+    "Filament",
+    "12 + 45 % de la Puissance en dégâts d'EAU et 2 POISON. Laisse la cible FLOTTANTE.",
+    "fc361977"
+   ],
+   [
+    "Corps translucide",
+    "Les ennemis empoisonnés (POISON) ont 25 % de chances de la rater.",
+    "c1382762"
+   ],
+   [
+    "Étreinte urticante",
+    "Poursuit les ennemis REPOUSSÉS : 15 + 50 % de la Puissance en dégâts d'EAU et les laisse FLOTTANTS. Si la cible a 3 POISON ou plus, aussi SILENCE pendant 1 cycle.",
+    "87fb6dfa"
+   ],
+   [
+    "Floraison toxique",
+    "3 POISON sur tous les ennemis. Ceux qui avaient déjà 5 POISON ou plus subissent SILENCE pendant 2 cycles.",
+    "d1638198"
+   ]
+  ],
+  "aranha_tecela": [
+   [
+    "Croc toxique",
+    "Applique 3 cumuls de POISON à la cible.",
+    "778e70a7"
+   ],
+   [
+    "Toile pestilentielle",
+    "Le POISON de l'Araignée inflige 50 % de dégâts en plus aux ennemis avec MARQUE.",
+    "1cb8ff73"
+   ],
+   [
+    "Toile ascendante",
+    "Poursuit les ennemis EN VOL : 15 + 50 % de la Puissance en dégâts de TÉNÈBRES et les maintient en l'air, FLOTTANTS.",
+    "624b9292"
+   ],
+   [
+    "Nid corrompu",
+    "Applique 3 cumuls de POISON à TOUS les ennemis.",
+    "4ae0f726"
+   ]
+  ],
+  "baiacu_inflavel": [
+   [
+    "Épine",
+    "17 + 63 % de la Puissance en dégâts d'EAU et 1 POISON. Laisse la cible REPOUSSÉE.",
+    "cd8aa482"
+   ],
+   [
+    "Gonflement",
+    "Quand il est touché, 30 % de chances que l'attaquant reçoive 2 POISON.",
+    "628db51c"
+   ],
+   [
+    "Coup gonflé",
+    "Poursuit les ennemis EN VOL : 21 + 70 % de la Puissance en dégâts d'EAU et les laisse REPOUSSÉS.",
+    "a77779b6"
+   ],
+   [
+    "Éclatement",
+    "94 + 238 % de la Puissance en dégâts d'EAU à tous les ennemis et 3 POISON. Le Poisson-globe perd 15 % de ses PV. La cible principale est REPOUSSÉE.",
+    "6f23281c"
+   ]
+  ],
+  "beija_flor_fulgurante": [
+   [
+    "Bec éclair",
+    "Un coup de bec rapide : 17 + 91 % de la Puissance en dégâts de LUMIÈRE, avec +20 % de chances de CRITIQUE. Laisse la cible REPOUSSÉE.",
+    "076ba062"
+   ],
+   [
+    "Cadence parfaite",
+    "Chaque Attaque de base sur le même ennemi que la précédente ajoute 1 RYTHME (la première sur une nouvelle cible compte déjà). À 3 RYTHME, l'Attaque de base suivante est un CRITIQUE garanti et les dépense tous. Changer de cible relance le compte ; utiliser l'Ultime le remet à zéro.",
+    "d9d623e6"
+   ],
+   [
+    "Estoc scintillant",
+    "Poursuit les ennemis AU SOL : 21 + 84 % de la Puissance en dégâts de LUMIÈRE et les repousse, REPOUSSÉS.",
+    "47a73861"
+   ],
+   [
+    "Hyperactivité ailée",
+    "Le Colibri libère toute son énergie : +60 % de Vitesse pendant 3 cycles.",
+    "522bf2f2"
+   ]
+  ],
+  "bisao_brasado": [
+   [
+    "Corne fumante",
+    "18 + 55 % de la Puissance en dégâts de FEU et BRÛLURE. Laisse la cible REPOUSSÉE.",
+    "4a3f4e24"
+   ],
+   [
+    "Fournaise intérieure",
+    "+3 % de Défense par ennemi avec BRÛLURE (jusqu'à 4).",
+    "ad2b743d"
+   ],
+   [
+    "Piétinement",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts de FEU et les laisse REPOUSSÉS.",
+    "c8cb49a8"
+   ],
+   [
+    "Ruée écarlate",
+    "Piétine toute la rangée de la cible : 47 + 140 % de la Puissance en dégâts de FEU et BRÛLURE sur tous ; ceux qui brûlaient déjà reçoivent ÉPUISEMENT. La cible principale est REPOUSSÉE.",
+    "605ef271"
+   ]
+  ],
+  "bode_do_farol": [
+   [
+    "Coup de tête lumineux",
+    "16 + 50 % de la Puissance en dégâts de LUMIÈRE, et l'allié au plus faible pourcentage de PV reçoit un BOUCLIER de 5 % de ses PV max pendant 2 cycles. Laisse la cible EN VOL.",
+    "82303fe9"
+   ],
+   [
+    "Gardien du troupeau",
+    "Au début du combat, TOUS les alliés (le Bouc compris) reçoivent un BOUCLIER de 30 % de leurs PV max qui dure jusqu'à épuisement.",
+    "be6badd9"
+   ],
+   [
+    "Saut de la falaise",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts de LUMIÈRE et les projette du haut de la falaise, EN VOL.",
+    "8a7dd841"
+   ],
+   [
+    "Troupeau abrité",
+    "Le Bouc lève le faisceau du phare : TOUS les alliés reçoivent un BOUCLIER de 21 % de leurs PV max pendant 2 cycles.",
+    "bb9f8836"
+   ]
+  ],
+  "camaleao_prismatico": [
+   [
+    "Rafale prismatique",
+    "Un orbe d'énergie : 20 + 98 % de la Puissance en dégâts, répartis à parts égales entre FEU, EAU, TERRE, AIR, LUMIÈRE et TÉNÈBRES (chaque part tient compte de l'avantage et de la résistance de la cible à cet élément).",
+    "7f770677"
+   ],
+   [
+    "Mosaïque élémentaire",
+    "Chaque fois qu'un allié frappe un ennemi avec un élément pas encore enregistré, le Caméléon garde cet élément comme COULEUR (jusqu'à 3 COULEURS différentes). Chaque COULEUR donne +5 % de dégâts infligés. L'Ultime du Caméléon dépense toutes les COULEURS.",
+    "c719e280"
+   ],
+   [
+    "Bond kaléidoscope",
+    "Poursuit les ennemis FLOTTANTS : 21 + 84 % de la Puissance en dégâts répartis entre les six éléments, et la cible est mise AU SOL.",
+    "16ef5189"
+   ],
+   [
+    "Cataclysme prismatique",
+    "Tous les éléments en une seule explosion : 87 + 245 % de la Puissance en dégâts à TOUS les ennemis, répartis entre les six éléments, +10 % par COULEUR gardée. Dépense les COULEURS. La cible principale est mise AU SOL.",
+    "2d0bc983"
+   ]
+  ],
+  "capivara_herbalista": [
+   [
+    "Feuille revigorante",
+    "Pose une FEUILLE REVIGORANTE sur l'allié le plus blessé (jusqu'à 3 par allié) : chaque feuille soigne 1,5 % des PV max par seconde, pendant 10 secondes renouvelées à chaque nouvelle feuille.",
+    "e0c7a56c"
+   ],
+   [
+    "Herbes partagées",
+    "Tant que le Capybara est debout, tous les soutiens de l'équipe (lui compris) gagnent +25 % de Puissance de soin.",
+    "f7569738"
+   ],
+   [
+    "Racine bondissante",
+    "Poursuit les ennemis AU SOL : 21 + 70 % de la Puissance en dégâts de TERRE et les projette en haut, EN VOL.",
+    "9478e729"
+   ],
+   [
+    "Explosion naturelle",
+    "Fait éclater toutes les FEUILLES REVIGORANTES de l'allié choisi : soigne 210 par feuille (210, 420 ou 630).",
+    "50fb1ac7"
+   ]
+  ],
+  "caranguejo_ermitao": [
+   [
+    "Pince",
+    "16 + 55 % de la Puissance en dégâts d'EAU. Laisse la cible FLOTTANTE.",
+    "c96ba432"
+   ],
+   [
+    "Coquille échangée",
+    "Commence le combat avec un BOUCLIER de 20 % des PV. Quand le bouclier se brise, l'attaquant est REPOUSSÉ (ouvre un combo).",
+    "972f4200"
+   ],
+   [
+    "Pince dans le courant",
+    "Poursuit les ennemis EN VOL : 15 + 50 % de la Puissance en dégâts d'EAU et les laisse FLOTTANTS.",
+    "943d87ae"
+   ],
+   [
+    "Nouvelle maison",
+    "Reconstitue le BOUCLIER de 13 % des PV et gagne +20 % de Défense pendant 2 cycles.",
+    "6d296791"
+   ]
+  ],
+  "carneiro_montes": [
+   [
+    "Coup de boule",
+    "25 + 77 % de la Puissance en dégâts d'AIR et REPOUSSÉ.",
+    "b4192ef0"
+   ],
+   [
+    "Laine épaisse",
+    "Chaque REPOUSSÉ appliqué par le Bélier lui donne un BOUCLIER de 6 % des PV (jusqu'à 3 par cycle).",
+    "f4f873f6"
+   ],
+   [
+    "Charge des montagnes",
+    "Poursuit les ennemis EN VOL : 21 + 70 % de la Puissance en dégâts d'AIR et les laisse REPOUSSÉS.",
+    "2873036d"
+   ],
+   [
+    "Avalanche de cornes",
+    "La cible et tous ceux de sa rangée subissent 38 + 105 % de la Puissance en dégâts d'AIR et sont mis AU SOL.",
+    "aa77da21"
+   ]
+  ],
+  "cervo_pactuado": [
+   [
+    "Chasse commune",
+    "Le Cerf frappe avec ses bois (10 + 40 % de la Puissance en dégâts de TERRE) et, si le LOUP est en vie, le Loup achève d'une morsure la même cible (12 + 55 % de la Puissance). Sans le Loup, seulement les bois.",
+    "ff1e9278"
+   ],
+   [
+    "Pacte de la meute",
+    "Le Cerf commence le combat avec le LOUP, son compagnon, sur la case devant lui (ou la plus proche libre). Le Loup a ses propres PV (50 % des PV max du Cerf), n'a pas de tour et attaque avec le Cerf ; comme il occupe la case, il protège ceux qui sont derrière lui dans la rangée. Il disparaît quand ses PV tombent à zéro.",
+    "ba71c509"
+   ],
+   [
+    "Assaut coordonné",
+    "Poursuit les ennemis FLOTTANTS : le Cerf frappe avec ses bois (10 + 35 % de la Puissance en dégâts de TERRE), le LOUP mord s'il est en vie (8 + 35 % de la Puissance) et la cible est mise AU SOL.",
+    "0c6cf5de"
+   ],
+   [
+    "Appel du pacte",
+    "Sans LOUP sur le terrain, invoque de nouveau le compagnon (PV pleins) sur la case devant le Cerf ou la plus proche libre. Avec le Loup sur le terrain, les deux frappent ensemble l'ennemi choisi : 26 + 70 % de la Puissance en dégâts de TERRE du Cerf plus 26 + 70 % du Loup. Laisse la cible AU SOL.",
+    "3065ade4"
+   ]
+  ],
+  "coruja_acolita": [
+   [
+    "Plume réparatrice",
+    "Soigne l'allié au plus faible pourcentage de PV de 35 + 40 % de la Puissance de soin.",
+    "a1e65a41"
+   ],
+   [
+    "Sagesse ancestrale",
+    "Un soin sur trois de la Chouette est 50 % plus fort.",
+    "444e0502"
+   ],
+   [
+    "Piqué céleste",
+    "Poursuit les ennemis REPOUSSÉS : 15 + 50 % de la Puissance en dégâts de LUMIÈRE et les soulève dans les airs, EN VOL.",
+    "e642eb4e"
+   ],
+   [
+    "Bénédiction lunaire",
+    "Retire TOUS les debuffs de l'allié choisi.",
+    "f610896e"
+   ]
+  ],
+  "coruja_bibliotecaria": [
+   [
+    "Prendre le savoir",
+    "14 + 50 % de la Puissance en dégâts d'AIR et vole 20 de mana à l'équipe ennemie pour la vôtre. Laisse la cible EN VOL.",
+    "9a97d45a"
+   ],
+   [
+    "Lignée",
+    "L'équipe commence le combat avec +30 de mana.",
+    "2fd30ac6"
+   ],
+   [
+    "Coup de bec",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts d'AIR et les projette en haut, EN VOL.",
+    "60bdf791"
+   ],
+   [
+    "Savoir ancestral",
+    "L'Ultime de l'allié choisi est prête aussitôt : sa recharge est remise à zéro (le mana reste nécessaire).",
+    "7ae27fb6"
+   ]
+  ],
+  "doninha_incendiaria": [
+   [
+    "Morsure brûlante",
+    "20 + 70 % de la Puissance en dégâts de FEU et BRÛLURE. Laisse la cible EN VOL.",
+    "ae241743"
+   ],
+   [
+    "Étincelle bondissante",
+    "Quand une BRÛLURE de la Belette prend fin, elle saute sur un autre ennemi.",
+    "34dbe620"
+   ],
+   [
+    "Bond de braise",
+    "Poursuit les ennemis REPOUSSÉS : 21 + 70 % de la Puissance en dégâts de FEU et les laisse EN VOL.",
+    "55405160"
+   ],
+   [
+    "Traînée de braises",
+    "BRÛLURE sur la colonne avant ennemie ; ceux qui brûlaient déjà sont IMMOBILISÉS pendant 1 cycle.",
+    "4251c26e"
+   ]
+  ],
+  "dragao_de_komodo": [
+   [
+    "Morsure septique",
+    "16 + 50 % de la Puissance en dégâts de TERRE et 2 POISON. Laisse la cible AU SOL.",
+    "8e60888d"
+   ],
+   [
+    "Salive fétide",
+    "Les ennemis avec POISON infligent 10 % de dégâts en moins au Komodo.",
+    "28cd59ef"
+   ],
+   [
+    "Coup bas",
+    "Poursuit les ennemis FLOTTANTS : 15 + 50 % de la Puissance en dégâts de TERRE et les laisse AU SOL.",
+    "e18bab68"
+   ],
+   [
+    "Frappe patiente",
+    "84 + 225 % de la Puissance en dégâts de TERRE et 3 POISON. Le Komodo se soigne de 3 % de ses PV max par charge de POISON sur la cible. Laisse la cible AU SOL.",
+    "74a77b57"
+   ]
+  ],
+  "escorpiao_necrosante": [
+   [
+    "Dard injecteur",
+    "Injecte 2 cumuls de POISON à l'ennemi, sans dégâts directs.",
+    "45a43213"
+   ],
+   [
+    "Toxine concentrée",
+    "Quand le Scorpion applique du POISON à un ennemi déjà empoisonné, 1 cumul supplémentaire s'ajoute (une fois par compétence et par cible).",
+    "c3181009"
+   ],
+   [
+    "Queue perforante",
+    "Poursuit les ennemis AU SOL : applique 2 cumuls de POISON et les écarte d'un coup de queue, REPOUSSÉS.",
+    "95063628"
+   ],
+   [
+    "Détonation toxique",
+    "Fait détoner le POISON de TOUS les ennemis : chaque cumul inflige tout de suite les dégâts d'un cycle complet de poison (3 secondes) et est consommé. Aucun dégât direct. La cible principale est REPOUSSÉE.",
+    "91da7733"
+   ]
+  ],
+  "esquilo_estoquista": [
+   [
+    "Noix lancée",
+    "12 + 40 % de la Puissance en dégâts de TERRE ; l'équipe gagne 3 de mana. Laisse la cible AU SOL.",
+    "47b16acd"
+   ],
+   [
+    "Garde-manger",
+    "Le mana qui dépasserait le maximum devient des NOIX (jusqu'à 30), qui reviennent d'elles-mêmes quand le mana passe sous 30 %.",
+    "2f1279b5"
+   ],
+   [
+    "Saut de branche",
+    "Poursuit les ennemis REPOUSSÉS : 15 + 50 % de la Puissance en dégâts de TERRE et les laisse AU SOL.",
+    "0c8415b6"
+   ],
+   [
+    "Festin d'hiver",
+    "Dépense les NOIX : soigne l'équipe de 2 % des PV par NOIX et en rend la moitié en mana.",
+    "e380bfa7"
+   ]
+  ],
+  "fenix_cinerea": [
+   [
+    "Plume de braise",
+    "14 + 85 % de la Puissance en dégâts de FEU. Le Phénix paie 2 % de ses PV max, qui deviennent BRAISE GARDÉE. Laisse la cible EN VOL.",
+    "7a3aabea"
+   ],
+   [
+    "Renaître des cendres",
+    "Une fois par vague, en tombant, le Phénix devient un ŒUF DE CENDRES sur la même case : 20 % des PV max, Défense doublée, immunisé aux conditions et aux debuffs. À la 3e activation de l'œuf, il renaît avec 30 % des PV et la jauge pleine. Si l'œuf se brise, il tombe pour de bon.",
+    "d3ab7386"
+   ],
+   [
+    "Rase-mottes à deux faces",
+    "Poursuit les ennemis AU SOL et aussi EN VOL, une fois chacun par combo (peut s'enchaîner sur lui-même). Contre AU SOL : 15 + 60 % de la Puissance en dégâts de FEU et projette la cible, EN VOL. Contre EN VOL : les mêmes dégâts et abat la cible, AU SOL.",
+    "84ada5d9"
+   ],
+   [
+    "Huitième envol",
+    "Choisit N'IMPORTE QUEL ennemi (traverse la première ligne). Le Phénix consomme tous ses PV au-dessus de 1, qui deviennent BRAISE GARDÉE, et inflige 132 + 475 % de la Puissance + 2,5x la BRAISE GARDÉE en dégâts de FEU (contre un Boss, la braise compte à moitié). Ensuite, il reste à 1 PV avec CENDRE VIVE pendant 2 cycles : ni soin ni bouclier. Laisse la cible EN VOL.",
+    "fa9515e2"
+   ]
+  ],
+  "formiga_rainha": [
+   [
+    "Ordre de la colonie",
+    "18 + 55 % de la Puissance en dégâts de TÉNÈBRES. Toutes les 3 Attaques de base, une OUVRIÈRE éclôt sur une case vide, de préférence à l'avant d'une rangée sans défenseur (3 vivantes au plus). Laisse la cible AU SOL.",
+    "4a774cf3"
+   ],
+   [
+    "Colonie",
+    "La Reine commence chaque vague avec 2 OUVRIÈRES sur les rangées les plus exposées. Ouvrière : 25 % des PV de la Reine, sa Défense, 80 % de sa Vitesse ; attaque et poursuit seule et bloque la rangée. Quand une Ouvrière tombe, la Reine récupère 4 % de ses PV max.",
+    "7b1d93d2"
+   ],
+   [
+    "Essaim grouillant",
+    "La Reine poursuit les ennemis REPOUSSÉS : 15 + 50 % de la Puissance en dégâts de TÉNÈBRES et les abat, AU SOL. Chaque OUVRIÈRE poursuit les ennemis AU SOL (6 + 25 % de la Puissance de la Reine) et les laisse REPOUSSÉS, une fois chacune par combo.",
+    "c3910cb6"
+   ],
+   [
+    "Pont vivant",
+    "Remplit la Colonie jusqu'à 3 OUVRIÈRES. Pendant 3 cycles (PONT VIVANT), chaque coup qu'un allié subirait est réparti à parts égales entre la Reine et les Ouvrières vivantes, et la Reine gagne +30 % de Défense.",
+    "f68f5475"
+   ]
+  ],
+  "galo_pugilista": [
+   [
+    "Jab provocateur",
+    "22 + 77 % de la Puissance en dégâts d'AIR et le Coq gagne 1 cumul de RAGE. Laisse la cible REPOUSSÉE.",
+    "11e599e2"
+   ],
+   [
+    "Sang de coq",
+    "Chaque fois qu'il subit des dégâts directs d'un ennemi, gagne 1 cumul de RAGE : +5 % de Puissance et +5 % de Défense par cumul, jusqu'à 5 cumuls (+25 %).",
+    "a6f6e854"
+   ],
+   [
+    "Contre",
+    "Poursuit les ennemis AU SOL : 21 + 70 % de la Puissance en dégâts d'AIR, +10 % de dégâts par cumul de RAGE, et laisse la cible REPOUSSÉE.",
+    "d34d4e71"
+   ],
+   [
+    "K.-O. !",
+    "Un puissant coup de poing sur l'ennemi choisi : 122 + 364 % de la Puissance en dégâts d'AIR, +20 % de dégâts par cumul de RAGE (jusqu'à +100 %). Consomme toute la RAGE. Laisse la cible REPOUSSÉE.",
+    "003293ca"
+   ]
+  ],
+  "gamba_fedorento": [
+   [
+    "Nuage fétide",
+    "12 + 45 % de la Puissance en dégâts de TÉNÈBRES et PUANTEUR : la cible a 10 % de chances de rater. Laisse la cible FLOTTANTE.",
+    "b8b6d702"
+   ],
+   [
+    "Odeur tenace",
+    "Un ennemi avec PUANTEUR qui utilise son Ultime subit SILENCE pendant 1 cycle (une fois par ennemi).",
+    "5ae9ba18"
+   ],
+   [
+    "Queue puante",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts de TÉNÈBRES et les laisse FLOTTANTS.",
+    "48f3ca8a"
+   ],
+   [
+    "Boule puante",
+    "SILENCE pendant 2 cycles sur la colonne avant ennemie.",
+    "19437780"
+   ]
+  ],
+  "garca_do_santuario": [
+   [
+    "Goutte de lotus",
+    "Soigne l'allié au plus faible % de PV de 30 + 40 % de la Puissance de soin. Dans son Sanctuaire, retire aussi 1 debuff.",
+    "8f6f42f1"
+   ],
+   [
+    "Posture sur une patte",
+    "Si elle n'a pas été touchée depuis sa dernière activation, son prochain soin rend +25 %.",
+    "bd5ff08d"
+   ],
+   [
+    "Coup de bec serein",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts d'EAU et les laisse FLOTTANTS.",
+    "ad2fa361"
+   ],
+   [
+    "Expansion : Sanctuaire du lotus",
+    "PLAN. Tant qu'il dure : COUP ASSURÉ pour les alliés (les coups ne ratent jamais et les états ignorent la Résistance), les alliés régénèrent 1 % des PV par seconde et les ennemis ont −20 % de Vitesse. L'utiliser à nouveau le termine en FLORAISON FINALE (soigne l'équipe de 100 + 80 % de la Puissance de soin et inflige 20 + 60 % en dégâts d'EAU à tous les ennemis, +10 % par cycle, jusqu'à +50 % ; le premier ennemi touché est FLOTTANT). Avec un autre Plan actif, il entre en CHOC DES PLANS.",
+    "c5ba150b"
+   ]
+  ],
+  "gaviao_mergulhador": [
+   [
+    "Bec précis",
+    "Ignore la première ligne : 10 + 90 % de la Puissance en dégâts d'AIR et MARQUE pendant 2 cycles (la cible subit 10 % de dégâts en plus de tout attaquant).",
+    "e81a26af"
+   ],
+   [
+    "Regard de prédateur",
+    "Chaque coup du Faucon inflige +25 % de dégâts aux ennemis avec MARQUE.",
+    "be90f8d3"
+   ],
+   [
+    "Rase-mottes brutal",
+    "Poursuit les ennemis FLOTTANTS : 15 + 70 % de la Puissance en dégâts d'AIR et les abat, AU SOL.",
+    "18234dad"
+   ],
+   [
+    "Plongeon mortel",
+    "Plonge sur l'ennemi choisi (n'importe lequel, même derrière la première ligne) : 168 + 615 % de la Puissance en dégâts d'AIR. Laisse la cible AU SOL.",
+    "2a10c95a"
+   ]
+  ],
+  "golfinho_brincalhao": [
+   [
+    "Jet sous pression",
+    "Tire un jet d'eau à haute pression : 20 + 98 % de la Puissance en dégâts d'EAU.",
+    "81d8e529"
+   ],
+   [
+    "Pêche et relâche",
+    "Le Dauphin inflige 40 % de dégâts en plus, mais ses coups ne font jamais descendre un ennemi sous 1 PV : le reste de l'équipe achève.",
+    "107fd8d9"
+   ],
+   [
+    "Bond de marée",
+    "Poursuit les ennemis FLOTTANTS : 21 + 84 % de la Puissance en dégâts d'EAU et les abat, AU SOL.",
+    "303e35de"
+   ],
+   [
+    "Plan : Océan privé",
+    "Transforme l'arène en océan suspendu. Tant que le Plan dure, les alliés d'EAU gagnent +40 % de Puissance et +15 points d'ESQUIVE. L'utiliser à nouveau termine le Plan en EXPLOSION OCÉANIQUE (dégâts à 4 ennemis au plus ; celui choisi est FLOTTANT). Avec un autre Plan actif, il entre en CHOC DES PLANS : après 3 secondes, le Plan dont le propriétaire a le plus de % de PV reste et l'autre se dissout sans exploser ; le Plan prend fin si le Dauphin tombe.",
+    "a74554c2"
+   ]
+  ],
+  "gralha_imitadora": [
+   [
+    "Croassement copié",
+    "14 + 50 % de la Puissance en dégâts d'AIR. La cible devient un MODÈLE (la Corneille en garde jusqu'à 2 ; le plus ancien part). Laisse la cible FLOTTANTE.",
+    "e2deb042"
+   ],
+   [
+    "Répertoire",
+    "Au début du combat, l'allié devant la Corneille devient un MODÈLE.",
+    "1fe7cff8"
+   ],
+   [
+    "Piqué imité",
+    "Poursuit les ennemis EN VOL : 15 + 50 % de la Puissance en dégâts d'AIR et les laisse FLOTTANTS.",
+    "f0012239"
+   ],
+   [
+    "Revêtir la peau",
+    "Pendant 3 cycles, la Corneille devient le MODÈLE le plus récent, allié ou ennemi : son élément, son Attaque de base, sa Poursuite et son Ultime, avec 80 % de sa Puissance. Les PV et la Défense restent les siens. L'Ultime copiée se déclenche une fois sans coût ; ensuite la Corneille redevient normale. Ne peut copier ni un Légendaire ni un Boss.",
+    "26c02229"
+   ]
+  ],
+  "grilo_bardo": [
+   [
+    "Note stridente",
+    "14 + 50 % de la Puissance en dégâts d'AIR et donne +8 % de Vitesse, jusqu'à la fin du combat, à un allié qui ne l'a pas encore reçue (chaque allié la reçoit une fois). Laisse la cible FLOTTANTE.",
+    "eb9acc02"
+   ],
+   [
+    "Rythme contagieux",
+    "Commence le combat avec RYTHME CONTAGIEUX : +30 % de Vitesse pendant les 3 premiers cycles.",
+    "5786a131"
+   ],
+   [
+    "Bond harmonique",
+    "Poursuit les ennemis REPOUSSÉS : 15 + 50 % de la Puissance en dégâts d'AIR et les laisse FLOTTANTS.",
+    "b94a77e5"
+   ],
+   [
+    "Symphonie de bourrasque",
+    "Tous les alliés gagnent +25 % de Vitesse pendant 3 cycles.",
+    "31b72053"
+   ]
+  ],
+  "javali_ferrabras": [
+   [
+    "Défense dentelée",
+    "18 + 60 % de la Puissance en dégâts de TERRE et applique MARQUE pendant 2 cycles : la cible subit 10 % de dégâts en plus de tout attaquant. Laisse la cible AU SOL.",
+    "7a07138a"
+   ],
+   [
+    "Tête dure",
+    "Chaque fois qu'il subit des dégâts d'une attaque ennemie, gagne TÊTE DURE : +6 % de Défense par cumul, jusqu'à 5 cumuls (+30 %), jusqu'à la fin du combat.",
+    "40c2ee66"
+   ],
+   [
+    "Charge sauvage",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts de TERRE et les repousse, REPOUSSÉS.",
+    "68c744ed"
+   ],
+   [
+    "Explosion de fureur",
+    "47 + 130 % de la Puissance en dégâts de TERRE à l'ennemi choisi et le provoque pendant 3 cycles (PROVOQUÉ) : tant que le Sanglier est debout, tous ses coups à cible unique vont sur le Sanglier. Laisse la cible AU SOL.",
+    "dc5a5e39"
+   ]
+  ],
+  "lemure_sonambulo": [
+   [
+    "Comptine",
+    "N'inflige aucun dégât : soigne l'allié le plus blessé de 25 + 35 % de la Puissance de soin.",
+    "65b23338"
+   ],
+   [
+    "Yeux de lune",
+    "Quand un ennemi commence à lancer son Ultime, l'équipe gagne 8 de mana.",
+    "17d34bcd"
+   ],
+   [
+    "Bond nocturne",
+    "Poursuit les ennemis EN VOL : 15 + 50 % de la Puissance en dégâts de TÉNÈBRES et les laisse AU SOL.",
+    "2808ef65"
+   ],
+   [
+    "Murmure de berceuse",
+    "INTERRUPTION sur l'ennemi choisi, avec une incantation courte. S'il lance son Ultime : la coupe, SILENCE pendant 2 cycles, et la moitié du mana dépensé va à l'équipe du Lémurien. Sinon : seulement 16 + 50 % de la Puissance en dégâts de TÉNÈBRES. Laisse la cible AU SOL.",
+    "73dafe91"
+   ]
+  ],
+  "lince_das_brasas": [
+   [
+    "Griffe enflammée",
+    "14 + 80 % de la Puissance en dégâts de FEU et BRÛLURE.",
+    "890c9ac9"
+   ],
+   [
+    "Chasseur de fumée",
+    "+6 % de dégâts infligés par ennemi avec BRÛLURE (jusqu'à 4).",
+    "5031e222"
+   ],
+   [
+    "Bond félin",
+    "Poursuit les ennemis FLOTTANTS : 15 + 50 % de la Puissance en dégâts de FEU et les laisse REPOUSSÉS.",
+    "9b28f597"
+   ],
+   [
+    "Bond incendiaire",
+    "Bondit sur n'importe quel ennemi (traverse la ligne) : 45 + 125 % de la Puissance en dégâts de FEU et BRÛLURE. S'il abat la cible, il bondit une fois de plus sur l'ennemi au moins de PV. Laisse la cible REPOUSSÉE.",
+    "ab964f88"
+   ]
+  ],
+  "louva_a_deus_ceifador": [
+   [
+    "Faux patiente",
+    "12 + 80 % de la Puissance en dégâts d'AIR. Contre un ennemi en incantation : +50 % de dégâts.",
+    "161e6bf4"
+   ],
+   [
+    "Yeux composés",
+    "Quand un ennemi commence à lancer une Ultime, la Mante gagne +30 % de Vitesse jusqu'à ce qu'elle parte ou soit coupée.",
+    "05c1c920"
+   ],
+   [
+    "Frappe repliée",
+    "Poursuit les ennemis FLOTTANTS : 15 + 60 % de la Puissance en dégâts d'AIR et les laisse AU SOL.",
+    "8951d9b0"
+   ],
+   [
+    "Coupe préventive",
+    "INTERRUPTION sur n'importe quel ennemi (traverse la ligne), avec une incantation courte. Si la cible lance son Ultime : coupe l'incantation (son mana n'est pas rendu), inflige le double de dégâts et SILENCE pendant 1 cycle. Sinon : seulement 39 + 125 % de la Puissance en dégâts d'AIR. Laisse la cible AU SOL.",
+    "c215ce48"
+   ]
+  ],
+  "mariposa_noturna": [
+   [
+    "Poussière d'aile",
+    "Soigne l'allié le plus blessé de 20 + 30 % de la Puissance de soin et lui donne +10 d'ESQUIVE pendant 1 cycle.",
+    "2e454100"
+   ],
+   [
+    "Ailes à ocelles",
+    "Les alliés gagnent +8 d'ESQUIVE.",
+    "fd9c80be"
+   ],
+   [
+    "Vol erratique",
+    "Poursuit les ennemis EN VOL : 15 + 50 % de la Puissance en dégâts de TÉNÈBRES et les laisse FLOTTANTS.",
+    "ab860f63"
+   ],
+   [
+    "Poussière soporifique",
+    "SILENCE pendant 2 cycles sur l'ennemi le plus rapide et +15 d'ESQUIVE à tous les alliés pendant 2 cycles.",
+    "592bd190"
+   ]
+  ],
+  "morcego_abafador": [
+   [
+    "Écho perturbateur",
+    "14 + 50 % de la Puissance en dégâts d'AIR et réduit la Vitesse de la cible de 10 % pendant 2 cycles. Laisse la cible AU SOL.",
+    "46a27d8b"
+   ],
+   [
+    "Fréquence interrompue",
+    "Chaque fois qu'un ennemi utilise son Ultime, 30 % de chances de lui infliger SILENCE pendant 2 cycles.",
+    "c00ddf8e"
+   ],
+   [
+    "Rase-mottes nocturne",
+    "Poursuit les ennemis EN VOL : 15 + 50 % de la Puissance en dégâts d'AIR et les abat, AU SOL.",
+    "f883692d"
+   ],
+   [
+    "Zone de silence",
+    "Émet une fréquence qui inflige SILENCE à TOUS les ennemis pendant 2 cycles.",
+    "f4be112d"
+   ]
+  ],
+  "ourico_abissal": [
+   [
+    "Piquant détaché",
+    "16 + 55 % de la Puissance en dégâts de TÉNÈBRES et PIQUANT : le prochain coup de la cible inflige 15 % de moins. Laisse la cible AU SOL.",
+    "e7042f71"
+   ],
+   [
+    "Armure hérissée",
+    "Sous 50 % de PV, subit 40 % de dégâts en moins des Ultimes.",
+    "0bc2e7ea"
+   ],
+   [
+    "Roulade épineuse",
+    "Poursuit les ennemis EN VOL : 15 + 50 % de la Puissance en dégâts de TÉNÈBRES et les laisse AU SOL.",
+    "ee3b0faf"
+   ],
+   [
+    "Boule de piquants",
+    "INTERRUPTION sur l'ennemi choisi, avec une incantation courte. S'il lance son Ultime : coupe l'incantation et SILENCE pendant 2 cycles. Sinon : seulement 28 + 70 % de la Puissance en dégâts de TÉNÈBRES. Laisse la cible AU SOL.",
+    "42a4ba26"
+   ]
+  ],
+  "pangolim_inviolavel": [
+   [
+    "Roulade d'écailles",
+    "18 + 55 % de la Puissance en dégâts de LUMIÈRE, +8 % de dégâts par ÉCAILLE. Laisse la cible EN VOL.",
+    "d6351a73"
+   ],
+   [
+    "Écailles sacrées",
+    "Immunisé à tous les debuffs (Poison, Brûlure, Saignement, Silence, Immobilisé, Épuisement, Fardeau, Marque, Provoqué, Confus...). Chaque debuff bloqué devient 1 ÉCAILLE (jusqu'à 5). Contrepartie : reçoit 25 % de soins en moins.",
+    "cf870b25"
+   ],
+   [
+    "Roulade céleste",
+    "Poursuit les ennemis REPOUSSÉS : 15 + 50 % de la Puissance en dégâts de LUMIÈRE et les laisse EN VOL.",
+    "7b47e9c7"
+   ],
+   [
+    "Mur d'écailles",
+    "Consomme les ÉCAILLES. Les alliés de la même rangée deviennent immunisés aux debuffs pendant 1 cycle + 1 par ÉCAILLE (jusqu'à 3), et le Pangolin gagne un BOUCLIER de 6 % des PV par ÉCAILLE.",
+    "ce30f168"
+   ]
+  ],
+  "pavao_ilusionista": [
+   [
+    "Plume miroir",
+    "31 + 119 % de la Puissance en dégâts de LUMIÈRE et crée un REFLET sur une case vide de sa propre grille (1 au plus via la Plume). Les Attaques de base ennemies peuvent frapper le REFLET, qui disparaît sans dégâts. Laisse la cible EN VOL.",
+    "d8990a67"
+   ],
+   [
+    "Faux yeux",
+    "Tant que le Paon vit, les REFLETS attirent aussi les poursuites ennemies et les Ultimes à cible unique, pas seulement les Attaques de base.",
+    "8c5314bd"
+   ],
+   [
+    "Coup de bec choral",
+    "Poursuit les ennemis AU SOL : 21 + 70 % de la Puissance en dégâts de LUMIÈRE et les projette en haut, EN VOL.",
+    "661c4ea3"
+   ],
+   [
+    "Parade des miroirs",
+    "Crée 2 REFLETS sur des cases vides de sa propre grille. Ils restent jusqu'à recevoir un coup.",
+    "9525c16d"
+   ]
+  ],
+  "pinguim_enfermeiro": [
+   [
+    "Compresse froide",
+    "Soigne l'allié le plus blessé de 40 + 55 % de la Puissance de soin.",
+    "851b0602"
+   ],
+   [
+    "Glissade",
+    "Soigner un allié sous 30 % de PV lui donne un BOUCLIER de 5 % des PV.",
+    "3ab9c65e"
+   ],
+   [
+    "Glissade sur le ventre",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts d'EAU et les laisse EN VOL.",
+    "e58f2f72"
+   ],
+   [
+    "Igloo",
+    "BOUCLIER de 15 % des PV sur les alliés de la rangée du Manchot pendant 2 cycles et retire leur BRÛLURE.",
+    "33d66a5a"
+   ]
+  ],
+  "polvo_relojoeiro": [
+   [
+    "Tic-tac",
+    "14 + 50 % de la Puissance en dégâts d'EAU. La cible reçoit un ÉCHO : 3 secondes plus tard, le coup se répète seul pour 50 % des dégâts. Laisse la cible REPOUSSÉE.",
+    "b64df6b5"
+   ],
+   [
+    "Seconde volée",
+    "Une fois par combat, quand un allié allait subir un coup fatal, son temps recule de 3 secondes : PV, bouclier, debuffs et jauge d'action reviennent à leur état d'il y a 3 s.",
+    "1f3741b8"
+   ],
+   [
+    "Aiguille rétrograde",
+    "Poursuit les ennemis FLOTTANTS : 15 + 50 % de la Puissance en dégâts d'EAU et les laisse REPOUSSÉS. Le dernier allié à avoir poursuivi dans ce combo peut poursuivre à nouveau (une fois par combo).",
+    "e20100fc"
+   ],
+   [
+    "Heure morte",
+    "Arrête le temps de l'équipe ennemie pendant 4 secondes (2,5 s contre un Boss) : jauge d'action, dégâts sur la durée, durée des états, mana et interruption se figent (TEMPS ARRÊTÉ). Les dégâts qu'ils subissent sont stockés et tombent d'un coup, +20 %, quand le temps reprend. Personne ne tombe pendant l'Heure morte.",
+    "2ba747c3"
+   ]
+  ],
+  "raposa_nove_planos": [
+   [
+    "Appât lumineux",
+    "12 + 45 % de la Puissance en dégâts de LUMIÈRE et APPÂT pendant 2 cycles : le premier allié qui frappe la cible récupère 5 % de ses PV max. Laisse la cible AU SOL.",
+    "9dfda15d"
+   ],
+   [
+    "Tout se passe comme prévu",
+    "Au début du combat, la Renarde trace une MANIGANCE en 3 étapes : chaque étape est un objectif (un combo avec 2 poursuites, vaincre un ennemi, 3 coups avec avantage élémentaire...). Étape 1 : +20 de mana. Étape 2 : BOUCLIER de 15 % et retire 1 debuff de chaque allié. Étape 3 : tous les alliés agissent aussitôt et la prochaine Ultime de chacun ne coûte pas de mana. Puis une nouvelle Manigance, plus difficile, commence.",
+    "3f7dc688"
+   ],
+   [
+    "Piège prévu",
+    "Poursuit les ennemis AU SOL ou REPOUSSÉS : 15 + 50 % de la Puissance en dégâts de LUMIÈRE et applique la condition qui ouvre le PLUS de poursuites aux alliés qui n'ont pas encore poursuivi dans ce combo (égalité : celle de l'allié avec le plus de Puissance).",
+    "ef44a040"
+   ],
+   [
+    "Plan farfelu",
+    "Termine aussitôt l'étape en cours de la MANIGANCE, avec sa récompense. L'étape suivante est choisie parmi 3 objectifs : le plus susceptible de réussir.",
+    "2f4597c0"
+   ]
+  ],
+  "rinoceronte_implacavel": [
+   [
+    "Ruée cornue",
+    "Charge à travers toute la rangée : 14 + 45 % de la Puissance en dégâts de TERRE à TOUS les ennemis de la rangée, de l'avant vers l'arrière.",
+    "4960125a"
+   ],
+   [
+    "Cuir impénétrable",
+    "Immunisé aux poursuites : jamais AU SOL, EN VOL, FLOTTANT ni REPOUSSÉ, donc aucun combo ne l'atteint.",
+    "9cae5894"
+   ],
+   [
+    "Coup de marteau",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts de TERRE et les maintient au sol, AU SOL.",
+    "eeed040a"
+   ],
+   [
+    "Piétinement étourdissant",
+    "28 + 70 % de la Puissance en dégâts de TERRE à l'ennemi choisi, qui est mis AU SOL et IMMOBILISÉ pendant 1 cycle.",
+    "bc8a0309"
+   ]
+  ],
+  "salamandra_incendiaria": [
+   [
+    "Langue enflammée",
+    "Un fouet de feu : 10 + 90 % de la Puissance en dégâts de FEU et BRÛLURE.",
+    "6a3d98e5"
+   ],
+   [
+    "Sang volcanique",
+    "Chaque coup de la Salamandre inflige +25 % de dégâts aux ennemis qui BRÛLENT.",
+    "bfa23946"
+   ],
+   [
+    "Bond de braise",
+    "Poursuit les ennemis AU SOL : 15 + 70 % de la Puissance en dégâts de FEU et les projette au loin, REPOUSSÉS.",
+    "079e03a7"
+   ],
+   [
+    "Éruption ardente",
+    "Le sol entre en éruption sous TOUS les ennemis : 119 + 330 % de la Puissance en dégâts de FEU et BRÛLURE. La cible principale est REPOUSSÉE.",
+    "756f7f14"
+   ]
+  ],
+  "sapo_pestilento": [
+   [
+    "Langue collante",
+    "20 + 70 % de la Puissance en dégâts de TÉNÈBRES et 2 MOUCHES.",
+    "1a45fcb9"
+   ],
+   [
+    "Fléau croissant",
+    "MOUCHES sur les ennemis : avec 1, rien de plus. De 2 à 4, la cible a −15 % de Défense. Avec 5, elle reçoit aussi ÉPUISEMENT.",
+    "47dee1eb"
+   ],
+   [
+    "Bond pestilentiel",
+    "Poursuit les ennemis AU SOL : 21 + 70 % de la Puissance en dégâts de TÉNÈBRES et les laisse EN VOL. Ajoute aussi 1 MOUCHE.",
+    "a4597676"
+   ],
+   [
+    "Dévorer l'essaim",
+    "Consomme les MOUCHES de la cible : 31 + 40 % de la Puissance en dégâts de TÉNÈBRES par MOUCHE (jusqu'à 5). Utilisable seulement s'il y a une MOUCHE sur un ennemi ; vise l'ennemi avec le plus de MOUCHES. Laisse la cible EN VOL.",
+    "56d26825"
+   ]
+  ],
+  "tartaruga_guardia": [
+   [
+    "Coup de carapace",
+    "14 + 60 % de la Puissance en dégâts d'EAU et projette la cible en haut : EN VOL.",
+    "aec3e7b5"
+   ],
+   [
+    "Sous ma carapace",
+    "Chaque fois qu'un allié subit un coup direct, la Tortue prend 20 % de ces dégâts pour elle.",
+    "210b1c79"
+   ],
+   [
+    "Charge blindée",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts d'EAU et les repousse, REPOUSSÉS.",
+    "a3964ee9"
+   ],
+   [
+    "Abri ancestral",
+    "Se retire dans sa carapace pendant 2 cycles (ABRI ANCESTRAL) : Défense doublée (+100 %) et soigne 2 % des PV max par seconde.",
+    "a4299f0e"
+   ]
+  ],
+  "tatu_escudeiro": [
+   [
+    "Coup de carapace",
+    "18 + 60 % de la Puissance en dégâts de TERRE, et le Tatou gagne un BOUCLIER de 6 % de ses propres PV pendant 2 cycles. Laisse la cible REPOUSSÉE.",
+    "5dc612ed"
+   ],
+   [
+    "Carapace renforcée",
+    "Tant qu'il est au-dessus de 50 % de PV, la Défense du Tatou double (+100 %).",
+    "bdacd0d8"
+   ],
+   [
+    "Charge rocheuse",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts de TERRE et les repousse, REPOUSSÉS.",
+    "42da27c4"
+   ],
+   [
+    "Provocation du terrier",
+    "Provoque TOUS les ennemis pendant 2 cycles (PROVOQUÉ) : tant que le Tatou est debout, tous leurs coups à cible unique vont sur lui.",
+    "edd05f11"
+   ]
+  ],
+  "texugo_do_mel": [
+   [
+    "Griffe fouisseuse",
+    "16 + 75 % de la Puissance en dégâts de TERRE.",
+    "68087107"
+   ],
+   [
+    "Têtu",
+    "+5 % de dégâts infligés par debuff sur le Ratel (jusqu'à 5).",
+    "548d6983"
+   ],
+   [
+    "Creuser",
+    "Poursuit les ennemis REPOUSSÉS : 15 + 50 % de la Puissance en dégâts de TERRE et les laisse AU SOL.",
+    "df6dfdfd"
+   ],
+   [
+    "Fureur intrépide",
+    "Retire tous les debuffs du Ratel et inflige 61 + 185 % de la Puissance en dégâts de TERRE, +20 % par debuff retiré. Laisse la cible AU SOL.",
+    "e6dad771"
+   ]
+  ],
+  "toupeira_escavadora": [
+   [
+    "Pelle d'embuscade",
+    "22 + 77 % de la Puissance en dégâts de TERRE et pousse la cible vers une case voisine vide, de préférence dans une autre colonne. Laisse la cible EN VOL.",
+    "e1791e8f"
+   ],
+   [
+    "Sol instable",
+    "Les ennemis déplacés de leur case par les compétences de la Taupe perdent leur bonus de colonne jusqu'à la fin du combat.",
+    "91c5f864"
+   ],
+   [
+    "Émergence souterraine",
+    "Poursuit les ennemis AU SOL : 21 + 70 % de la Puissance en dégâts de TERRE et les projette en haut, EN VOL.",
+    "d724a79a"
+   ],
+   [
+    "Renverser le plateau",
+    "42 + 126 % de la Puissance en dégâts de TERRE à l'ennemi choisi, qui échange de case avec son allié le plus en arrière (s'il est déjà le plus en arrière, avec le plus en avant). Laisse la cible EN VOL.",
+    "0e7c0a3d"
+   ]
+  ],
+  "tubarao_abissal": [
+   [
+    "Morsure profonde",
+    "Une morsure profonde : 10 + 90 % de la Puissance en dégâts d'EAU et SAIGNEMENT.",
+    "cbb9171a"
+   ],
+   [
+    "Odeur du sang",
+    "Chaque coup du Requin inflige +25 % de dégâts aux ennemis qui SAIGNENT.",
+    "571fc27a"
+   ],
+   [
+    "Morsure ascendante",
+    "Poursuit les ennemis AU SOL : 15 + 70 % de la Puissance en dégâts d'EAU et les projette vers le haut, EN VOL.",
+    "448eee0d"
+   ],
+   [
+    "Frénésie abyssale",
+    "Trois morsures sur l'ennemi choisi, chacune infligeant 36 + 105 % de la Puissance en dégâts d'EAU. S'il SAIGNE, tous les dégâts que le SAIGNEMENT infligerait encore tombent d'un coup, et le SAIGNEMENT prend fin. Laisse la cible EN VOL.",
+    "8b87e7dd"
+   ]
+  ],
+  "vaca_cozinheira": [
+   [
+    "Fournée fraîche",
+    "Lance des PAINS AU FROMAGE à 3 alliés différents, de saveur aléatoire : +10 % de dégâts d'Ultime, d'Attaque de base ou de poursuite, jusqu'à la fin du combat (cumulable).",
+    "5b6e2ee1"
+   ],
+   [
+    "Lait bouillant",
+    "Avant chaque action de la Vache, un ennemi aléatoire reçoit BRÛLURE.",
+    "0d427319"
+   ],
+   [
+    "Coup de poêle",
+    "Poursuit les ennemis AU SOL : 21 + 70 % de la Puissance en dégâts de FEU et les lance en l'air, FLOTTANTS.",
+    "03d2fc03"
+   ],
+   [
+    "Autocuiseur",
+    "Jet de vapeur sur l'ennemi choisi : 49 + 140 % de la Puissance en dégâts de FEU, retire 40 % de sa jauge d'action et réduit sa Vitesse de 20 % pendant 2 cycles. Laisse la cible AU SOL.",
+    "3df0df42"
+   ]
+  ],
+  "vaga_lume_lanterneiro": [
+   [
+    "Douce étincelle",
+    "10 + 40 % de la Puissance en dégâts de FEU et BRÛLURE. L'allié avec le moins de PV récupère 15 + 20 % de la Puissance de soin. Laisse la cible REPOUSSÉE.",
+    "2ac8beb7"
+   ],
+   [
+    "Lumière réconfortante",
+    "+5 % de soins d'équipe par ennemi avec BRÛLURE (jusqu'à 4).",
+    "5c6f1813"
+   ],
+   [
+    "Vol rasant",
+    "Poursuit les ennemis FLOTTANTS : 15 + 50 % de la Puissance en dégâts de FEU et les laisse REPOUSSÉS.",
+    "d3c7c383"
+   ],
+   [
+    "Nuit des lanternes",
+    "Consomme la BRÛLURE de chaque ennemi ; chacune soigne tous les alliés de 112 + 85 % de la Puissance de soin.",
+    "7cb98024"
+   ]
+  ],
+  "vespa_assassina": [
+   [
+    "Dard",
+    "12 + 80 % de la Puissance en dégâts d'AIR et 1 POISON.",
+    "a848d5be"
+   ],
+   [
+    "Double dard",
+    "Chaque coup critique applique +2 POISON.",
+    "d4248bb2"
+   ],
+   [
+    "Piqûre rasante",
+    "Poursuit les ennemis AU SOL : 15 + 50 % de la Puissance en dégâts d'AIR et les laisse FLOTTANTS.",
+    "93804571"
+   ],
+   [
+    "Essaim furieux",
+    "4 piqûres sur des ennemis aléatoires, chacune de 12 + 35 % de la Puissance en dégâts d'AIR et 1 POISON. La cible principale est FLOTTANTE.",
+    "b305c10d"
+   ]
+  ]
+ }
+}
