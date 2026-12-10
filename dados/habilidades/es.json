@@ -1,0 +1,1083 @@
+{
+ "_aviso": "Traducao do site (sem revisao nativa) das habilidades, feita a partir do ingles do jogo. Cada item: [nome, texto, marca]. A marca e um resumo do ingles de origem: se o jogo mudar o texto, o gerar.mjs avisa que a traducao ficou desatualizada.",
+ "criaturas": {
+  "agua_viva_errante": [
+   [
+    "Filamento",
+    "12 + 45% del Poder como daño de AGUA y 2 VENENO. Deja al objetivo FLOTANDO.",
+    "fc361977"
+   ],
+   [
+    "Cuerpo Translúcido",
+    "Los enemigos con VENENO tienen un 25% de probabilidad de fallar sus golpes contra ella.",
+    "c1382762"
+   ],
+   [
+    "Abrazo Urticante",
+    "Persigue a enemigos REPELIDOS: 15 + 50% del Poder como daño de AGUA y los deja FLOTANDO. Si el objetivo tiene 3 o más VENENO, también SILENCIO durante 1 ciclo.",
+    "87fb6dfa"
+   ],
+   [
+    "Floración Tóxica",
+    "3 VENENO a todos los enemigos. Quien ya tuviera 5 o más VENENO queda en SILENCIO durante 2 ciclos.",
+    "d1638198"
+   ]
+  ],
+  "aranha_tecela": [
+   [
+    "Colmillo Tóxico",
+    "Aplica 3 acumulaciones de VENENO al objetivo.",
+    "778e70a7"
+   ],
+   [
+    "Red Pestilente",
+    "El VENENO de la Araña causa un 50% más de daño a enemigos con MARCA.",
+    "1cb8ff73"
+   ],
+   [
+    "Red Ascendente",
+    "Persigue a enemigos VOLANDO: 15 + 50% del Poder como daño de OSCURIDAD y los sostiene en el aire, FLOTANDO.",
+    "624b9292"
+   ],
+   [
+    "Nido Corrupto",
+    "Aplica 3 acumulaciones de VENENO a TODOS los enemigos.",
+    "4ae0f726"
+   ]
+  ],
+  "baiacu_inflavel": [
+   [
+    "Púa",
+    "17 + 63% del Poder como daño de AGUA y 1 VENENO. Deja al objetivo REPELIDO.",
+    "cd8aa482"
+   ],
+   [
+    "Inflarse",
+    "Al recibir un golpe, 30% de probabilidad de que el atacante reciba 2 VENENO.",
+    "628db51c"
+   ],
+   [
+    "Golpe Hinchado",
+    "Persigue a enemigos VOLANDO: 21 + 70% del Poder como daño de AGUA y los deja REPELIDOS.",
+    "a77779b6"
+   ],
+   [
+    "Estallido",
+    "94 + 238% del Poder como daño de AGUA a todos los enemigos y 3 VENENO. El Pez Globo pierde el 15% de su vida. El objetivo principal queda REPELIDO.",
+    "6f23281c"
+   ]
+  ],
+  "beija_flor_fulgurante": [
+   [
+    "Pico Relámpago",
+    "Un picotazo veloz: 17 + 91% del Poder como daño de LUZ, con +20% de probabilidad de CRÍTICO. Deja al objetivo REPELIDO.",
+    "076ba062"
+   ],
+   [
+    "Cadencia Perfecta",
+    "Cada Ataque Básico al mismo enemigo que el Básico anterior suma 1 RITMO (el primero contra un objetivo nuevo ya cuenta). Con 3 RITMO, el siguiente Básico es CRÍTICO garantizado y los gasta todos. Cambiar de objetivo reinicia la cuenta; usar la Ultimate la reinicia.",
+    "d9d623e6"
+   ],
+   [
+    "Estocada Centelleante",
+    "Persigue a enemigos CAÍDOS: 21 + 84% del Poder como daño de LUZ y los empuja hacia atrás, REPELIDOS.",
+    "47a73861"
+   ],
+   [
+    "Hiperactividad Alada",
+    "El Colibrí desata toda su energía: +60% de Velocidad durante 3 ciclos.",
+    "522bf2f2"
+   ]
+  ],
+  "bisao_brasado": [
+   [
+    "Cuerno Humeante",
+    "18 + 55% del Poder como daño de FUEGO y QUEMADURA. Deja al objetivo REPELIDO.",
+    "4a3f4e24"
+   ],
+   [
+    "Horno Interior",
+    "+3% de Defensa por cada enemigo con QUEMADURA (hasta 4).",
+    "ad2b743d"
+   ],
+   [
+    "Pisotón",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de FUEGO y los deja REPELIDOS.",
+    "c8cb49a8"
+   ],
+   [
+    "Estampida Carmesí",
+    "Arrolla toda la fila del objetivo: 47 + 140% del Poder como daño de FUEGO y QUEMADURA a todos; quien ya ardía recibe AGOTAMIENTO. El objetivo principal queda REPELIDO.",
+    "605ef271"
+   ]
+  ],
+  "bode_do_farol": [
+   [
+    "Cabezazo Luminoso",
+    "16 + 50% del Poder como daño de LUZ, y el aliado con menor porcentaje de vida recibe un ESCUDO del 5% de su vida máxima durante 2 ciclos. Deja al objetivo VOLANDO.",
+    "82303fe9"
+   ],
+   [
+    "Guardián del Rebaño",
+    "Al empezar la batalla, TODOS los aliados (el Cabro incluido) reciben un ESCUDO del 30% de su vida máxima que dura hasta agotarse.",
+    "be6badd9"
+   ],
+   [
+    "Salto del Acantilado",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de LUZ y los lanza por el acantilado, VOLANDO.",
+    "8a7dd841"
+   ],
+   [
+    "Rebaño Resguardado",
+    "El Cabro alza el haz del faro: TODOS los aliados reciben un ESCUDO del 21% de su vida máxima durante 2 ciclos.",
+    "bb9f8836"
+   ]
+  ],
+  "camaleao_prismatico": [
+   [
+    "Ráfaga Prismática",
+    "Un orbe de energía: 20 + 98% del Poder como daño, repartido a partes iguales entre FUEGO, AGUA, TIERRA, AIRE, LUZ y OSCURIDAD (cada parte tiene en cuenta la ventaja y la resistencia del objetivo a ese elemento).",
+    "7f770677"
+   ],
+   [
+    "Mosaico Elemental",
+    "Cada vez que un aliado golpea a un enemigo con un elemento aún no registrado, el Camaleón guarda ese elemento como COLOR (hasta 3 COLORES distintos). Cada COLOR da +5% de daño causado. La Ultimate del Camaleón gasta todos los COLORES.",
+    "c719e280"
+   ],
+   [
+    "Salto Caleidoscopio",
+    "Persigue a enemigos FLOTANDO: 21 + 84% del Poder como daño repartido entre los seis elementos, y el objetivo queda CAÍDO.",
+    "16ef5189"
+   ],
+   [
+    "Cataclismo Prismático",
+    "Todos los elementos en una sola explosión: 87 + 245% del Poder como daño a TODOS los enemigos, repartido entre los seis elementos, +10% por cada COLOR guardado. Gasta los COLORES. El objetivo principal queda CAÍDO.",
+    "2d0bc983"
+   ]
+  ],
+  "capivara_herbalista": [
+   [
+    "Hoja Vigorizante",
+    "Coloca una HOJA VIGORIZANTE en el aliado con menos vida (hasta 3 por aliado): cada hoja cura el 1,5% de la vida máxima por segundo, durante 10 segundos que se renuevan con cada hoja nueva.",
+    "e0c7a56c"
+   ],
+   [
+    "Hierbas Compartidas",
+    "Mientras la Capibara esté en pie, todos los apoyos del equipo (ella incluida) reciben +25% de Poder de curación.",
+    "f7569738"
+   ],
+   [
+    "Raíz Saltarina",
+    "Persigue a enemigos CAÍDOS: 21 + 70% del Poder como daño de TIERRA y los lanza hacia arriba, VOLANDO.",
+    "9478e729"
+   ],
+   [
+    "Estallido Natural",
+    "Detona todas las HOJAS VIGORIZANTES del aliado elegido: cura 210 por hoja (210, 420 o 630).",
+    "50fb1ac7"
+   ]
+  ],
+  "caranguejo_ermitao": [
+   [
+    "Pinza",
+    "16 + 55% del Poder como daño de AGUA. Deja al objetivo FLOTANDO.",
+    "c96ba432"
+   ],
+   [
+    "Concha Cambiada",
+    "Empieza la batalla con un ESCUDO del 20% de la vida. Cuando el escudo se rompe, el atacante queda REPELIDO (abre un combo).",
+    "972f4200"
+   ],
+   [
+    "Garra en la Corriente",
+    "Persigue a enemigos VOLANDO: 15 + 50% del Poder como daño de AGUA y los deja FLOTANDO.",
+    "943d87ae"
+   ],
+   [
+    "Nuevo Hogar",
+    "Rehace el ESCUDO del 13% de la vida y gana +20% de Defensa durante 2 ciclos.",
+    "6d296791"
+   ]
+  ],
+  "carneiro_montes": [
+   [
+    "Topetazo",
+    "25 + 77% del Poder como daño de AIRE y REPELIDO.",
+    "b4192ef0"
+   ],
+   [
+    "Lana Gruesa",
+    "Cada REPELIDO que aplica el Carnero le da un ESCUDO del 6% de la vida (hasta 3 por ciclo).",
+    "f4f873f6"
+   ],
+   [
+    "Carga de Montaña",
+    "Persigue a enemigos VOLANDO: 21 + 70% del Poder como daño de AIRE y los deja REPELIDOS.",
+    "2873036d"
+   ],
+   [
+    "Avalancha de Cuernos",
+    "El objetivo y todos los de su fila reciben 38 + 105% del Poder como daño de AIRE y quedan CAÍDOS.",
+    "aa77da21"
+   ]
+  ],
+  "cervo_pactuado": [
+   [
+    "Caza Conjunta",
+    "El Ciervo golpea con la cornamenta (10 + 40% del Poder como daño de TIERRA) y, con el LOBO vivo, el Lobo remata con un mordisco al mismo objetivo (12 + 55% del Poder). Sin el Lobo, solo la cornamenta.",
+    "ff1e9278"
+   ],
+   [
+    "Pacto de la Manada",
+    "El Ciervo empieza la batalla con el LOBO, su compañero, en la casilla de delante (o la libre más cercana). El Lobo tiene Vida propia (50% de la Vida máxima del Ciervo), no tiene turno y ataca junto al Ciervo; como ocupa la casilla, protege a quien está detrás en la fila. Desaparece cuando su Vida llega a cero.",
+    "ba71c509"
+   ],
+   [
+    "Embestida Coordinada",
+    "Persigue a enemigos FLOTANDO: el Ciervo golpea con la cornamenta (10 + 35% del Poder como daño de TIERRA), el LOBO muerde si está vivo (8 + 35% del Poder) y el objetivo queda CAÍDO.",
+    "0c6cf5de"
+   ],
+   [
+    "Llamada del Pacto",
+    "Sin LOBO en el campo, vuelve a invocar al compañero (con la Vida llena) en la casilla de delante del Ciervo o en la libre más cercana. Con el Lobo en el campo, ambos golpean juntos al enemigo elegido: 26 + 70% del Poder como daño de TIERRA del Ciervo más 26 + 70% del Lobo. Deja al objetivo CAÍDO.",
+    "3065ade4"
+   ]
+  ],
+  "coruja_acolita": [
+   [
+    "Pluma Restauradora",
+    "Cura al aliado con menor porcentaje de vida 35 + 40% del Poder de curación.",
+    "a1e65a41"
+   ],
+   [
+    "Sabiduría Ancestral",
+    "Cada tercera curación de la Lechuza es un 50% más fuerte.",
+    "444e0502"
+   ],
+   [
+    "Picado Celestial",
+    "Persigue a enemigos REPELIDOS: 15 + 50% del Poder como daño de LUZ y los eleva por el aire, VOLANDO.",
+    "e642eb4e"
+   ],
+   [
+    "Bendición Lunar",
+    "Elimina TODOS los debuffs del aliado elegido.",
+    "f610896e"
+   ]
+  ],
+  "coruja_bibliotecaria": [
+   [
+    "Tomar Conocimiento",
+    "14 + 50% del Poder como daño de AIRE y roba 20 de maná al equipo enemigo para el tuyo. Deja al objetivo VOLANDO.",
+    "9a97d45a"
+   ],
+   [
+    "Linaje",
+    "El equipo empieza la batalla con +30 de maná.",
+    "2fd30ac6"
+   ],
+   [
+    "Picotazo",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de AIRE y los lanza hacia arriba, VOLANDO.",
+    "60bdf791"
+   ],
+   [
+    "Saber Ancestral",
+    "La Ultimate del aliado elegido queda lista al instante: su recarga se reinicia (el maná sigue siendo necesario).",
+    "7ae27fb6"
+   ]
+  ],
+  "doninha_incendiaria": [
+   [
+    "Mordisco Ardiente",
+    "20 + 70% del Poder como daño de FUEGO y QUEMADURA. Deja al objetivo VOLANDO.",
+    "ae241743"
+   ],
+   [
+    "Chispa Saltarina",
+    "Cuando una QUEMADURA de la Comadreja termina, salta a otro enemigo.",
+    "34dbe620"
+   ],
+   [
+    "Salto de Brasa",
+    "Persigue a enemigos REPELIDOS: 21 + 70% del Poder como daño de FUEGO y los deja VOLANDO.",
+    "55405160"
+   ],
+   [
+    "Rastro de Brasas",
+    "QUEMADURA en la columna delantera enemiga; quien ya ardía queda INMOVILIZADO durante 1 ciclo.",
+    "4251c26e"
+   ]
+  ],
+  "dragao_de_komodo": [
+   [
+    "Mordida Séptica",
+    "16 + 50% del Poder como daño de TIERRA y 2 VENENO. Deja al objetivo CAÍDO.",
+    "8e60888d"
+   ],
+   [
+    "Saliva Fétida",
+    "Los enemigos con VENENO causan un 10% menos de daño al Komodo.",
+    "28cd59ef"
+   ],
+   [
+    "Golpe Bajo",
+    "Persigue a enemigos FLOTANDO: 15 + 50% del Poder como daño de TIERRA y los deja CAÍDOS.",
+    "e18bab68"
+   ],
+   [
+    "Golpe Paciente",
+    "84 + 225% del Poder como daño de TIERRA y 3 VENENO. El Komodo se cura un 3% de la vida máxima por cada carga de VENENO del objetivo. Deja al objetivo CAÍDO.",
+    "74a77b57"
+   ]
+  ],
+  "escorpiao_necrosante": [
+   [
+    "Aguijón Inyector",
+    "Inyecta 2 acumulaciones de VENENO al enemigo, sin daño directo.",
+    "45a43213"
+   ],
+   [
+    "Toxina Concentrada",
+    "Cuando el Escorpión aplica VENENO a un enemigo ya envenenado, entra 1 acumulación extra (una vez por habilidad en cada objetivo).",
+    "c3181009"
+   ],
+   [
+    "Cola Perforante",
+    "Persigue a enemigos CAÍDOS: aplica 2 acumulaciones de VENENO y los aparta con la cola, REPELIDOS.",
+    "95063628"
+   ],
+   [
+    "Detonación Tóxica",
+    "Detona el VENENO de TODOS los enemigos: cada acumulación causa ahora mismo el daño de un ciclo completo de veneno (3 segundos) y se consume. Sin daño directo. El objetivo principal queda REPELIDO.",
+    "91da7733"
+   ]
+  ],
+  "esquilo_estoquista": [
+   [
+    "Nuez Lanzada",
+    "12 + 40% del Poder como daño de TIERRA; el equipo gana 3 de maná. Deja al objetivo CAÍDO.",
+    "47b16acd"
+   ],
+   [
+    "Despensa",
+    "El maná que pasaría del máximo se convierte en NUECES (hasta 30), que vuelven solas cuando el maná baja del 30%.",
+    "2f1279b5"
+   ],
+   [
+    "Salto de Rama",
+    "Persigue a enemigos REPELIDOS: 15 + 50% del Poder como daño de TIERRA y los deja CAÍDOS.",
+    "0c8415b6"
+   ],
+   [
+    "Banquete de Invierno",
+    "Gasta las NUECES: cura al equipo un 2% de la vida por cada NUEZ y devuelve la mitad como maná.",
+    "e380bfa7"
+   ]
+  ],
+  "fenix_cinerea": [
+   [
+    "Pluma en Brasa",
+    "14 + 85% del Poder como daño de FUEGO. La Fénix paga el 2% de su vida máxima, que se convierte en BRASA GUARDADA. Deja al objetivo VOLANDO.",
+    "7a3aabea"
+   ],
+   [
+    "Renacer de las Cenizas",
+    "Una vez por oleada, al caer, la Fénix se convierte en un HUEVO DE CENIZAS en la misma casilla: 20% de la vida máxima, Defensa duplicada, inmune a condiciones y debuffs. En la 3.ª activación del huevo, renace con el 30% de la vida y la barra llena. Si el huevo se rompe, cae definitivamente.",
+    "d3ab7386"
+   ],
+   [
+    "Rasante Bifronte",
+    "Persigue a enemigos CAÍDOS y también VOLANDO, una vez cada uno por combo (puede encadenarse consigo misma). Contra CAÍDO: 15 + 60% del Poder como daño de FUEGO y lanza al objetivo, VOLANDO. Contra VOLANDO: el mismo daño y derriba al objetivo, CAÍDO.",
+    "84ada5d9"
+   ],
+   [
+    "Octavo Vuelo",
+    "Elige a CUALQUIER enemigo (atraviesa la primera línea). La Fénix consume toda la vida por encima de 1, que se convierte en BRASA GUARDADA, y causa 132 + 475% del Poder + 2,5x la BRASA GUARDADA como daño de FUEGO (contra un Jefe, la brasa vale la mitad). Después queda con 1 de vida y CENIZA VIVA durante 2 ciclos: no recibe curación ni escudo. Deja al objetivo VOLANDO.",
+    "fa9515e2"
+   ]
+  ],
+  "formiga_rainha": [
+   [
+    "Orden de la Colonia",
+    "18 + 55% del Poder como daño de OSCURIDAD. Cada 3.er Ataque Básico nace una OBRERA en una casilla vacía, de preferencia en el Frente de una fila sin defensor (máximo 3 vivas). Deja al objetivo CAÍDO.",
+    "4a774cf3"
+   ],
+   [
+    "Colonia",
+    "La Reina empieza cada oleada con 2 OBRERAS en las filas más expuestas. Obrera: 25% de la vida de la Reina, su Defensa, 80% de su Velocidad; ataca y persigue por su cuenta y bloquea la fila. Cuando cae una Obrera, la Reina recupera el 4% de su vida máxima.",
+    "7b1d93d2"
+   ],
+   [
+    "Enjambre Revuelto",
+    "La Reina persigue a enemigos REPELIDOS: 15 + 50% del Poder como daño de OSCURIDAD y los derriba, CAÍDOS. Cada OBRERA persigue a los CAÍDOS (6 + 25% del Poder de la Reina) y los deja REPELIDOS, una vez cada una por combo.",
+    "c3910cb6"
+   ],
+   [
+    "Puente Vivo",
+    "Llena la Colonia hasta 3 OBRERAS. Durante 3 ciclos (PUENTE VIVO), cada golpe que recibiría un aliado se reparte a partes iguales entre la Reina y las Obreras vivas, y la Reina gana +30% de Defensa.",
+    "f68f5475"
+   ]
+  ],
+  "galo_pugilista": [
+   [
+    "Jab Provocador",
+    "22 + 77% del Poder como daño de AIRE y el Gallo gana 1 acumulación de FURIA. Deja al objetivo REPELIDO.",
+    "11e599e2"
+   ],
+   [
+    "Sangre de Gallo",
+    "Cada vez que recibe daño directo de un enemigo, gana 1 acumulación de FURIA: +5% de Poder y +5% de Defensa por acumulación, hasta 5 (+25%).",
+    "a6f6e854"
+   ],
+   [
+    "Contragolpe",
+    "Persigue a enemigos CAÍDOS: 21 + 70% del Poder como daño de AIRE, +10% de daño por acumulación de FURIA, y deja al objetivo REPELIDO.",
+    "d34d4e71"
+   ],
+   [
+    "¡Nocaut!",
+    "Un puñetazo potente al enemigo elegido: 122 + 364% del Poder como daño de AIRE, +20% de daño por acumulación de FURIA (hasta +100%). Consume toda la FURIA. Deja al objetivo REPELIDO.",
+    "003293ca"
+   ]
+  ],
+  "gamba_fedorento": [
+   [
+    "Nube Fétida",
+    "12 + 45% del Poder como daño de OSCURIDAD y HEDOR: el objetivo tiene un 10% de probabilidad de fallar. Deja al objetivo FLOTANDO.",
+    "b8b6d702"
+   ],
+   [
+    "Olor Persistente",
+    "Un enemigo con HEDOR que usa su Ultimate queda en SILENCIO durante 1 ciclo (una vez por enemigo).",
+    "5ae9ba18"
+   ],
+   [
+    "Cola Apestosa",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de OSCURIDAD y los deja FLOTANDO.",
+    "48f3ca8a"
+   ],
+   [
+    "Bomba Fétida",
+    "SILENCIO durante 2 ciclos en la columna delantera enemiga.",
+    "19437780"
+   ]
+  ],
+  "garca_do_santuario": [
+   [
+    "Gota de Loto",
+    "Cura al aliado con menor % de vida 30 + 40% del Poder de curación. Dentro de su Santuario, también limpia 1 debuff.",
+    "8f6f42f1"
+   ],
+   [
+    "Postura de una Pata",
+    "Si no ha recibido golpes desde su última activación, su siguiente curación rinde +25%.",
+    "bd5ff08d"
+   ],
+   [
+    "Picotazo Sereno",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de AGUA y los deja FLOTANDO.",
+    "ad2fa361"
+   ],
+   [
+    "Expansión: Santuario del Loto",
+    "PLANO. Mientras dura: ACIERTO GARANTIZADO para los aliados (los golpes no fallan y los estados ignoran la Resistencia), los aliados regeneran el 1% de la vida por segundo y los enemigos tienen −20% de Velocidad. Usarla de nuevo lo termina en la FLORACIÓN FINAL (cura al equipo 100 + 80% del Poder de curación y causa 20 + 60% como daño de AGUA a todos los enemigos, +10% por ciclo, hasta +50%; el primer enemigo golpeado queda FLOTANDO). Con otro Plano activo, entra en un CHOQUE DE PLANOS.",
+    "c5ba150b"
+   ]
+  ],
+  "gaviao_mergulhador": [
+   [
+    "Pico Preciso",
+    "Ignora la primera línea: 10 + 90% del Poder como daño de AIRE y MARCA durante 2 ciclos (el objetivo recibe un 10% más de daño de cualquier atacante).",
+    "e81a26af"
+   ],
+   [
+    "Vista Depredadora",
+    "Cada golpe del Halcón causa +25% de daño a enemigos con MARCA.",
+    "be90f8d3"
+   ],
+   [
+    "Rasante Brutal",
+    "Persigue a enemigos FLOTANDO: 15 + 70% del Poder como daño de AIRE y los derriba, CAÍDOS.",
+    "18234dad"
+   ],
+   [
+    "Picado Mortal",
+    "Se lanza sobre el enemigo elegido (cualquiera, incluso detrás de la primera línea): 168 + 615% del Poder como daño de AIRE. Deja al objetivo CAÍDO.",
+    "2a10c95a"
+   ]
+  ],
+  "golfinho_brincalhao": [
+   [
+    "Chorro a Presión",
+    "Dispara un chorro de agua a alta presión: 20 + 98% del Poder como daño de AGUA.",
+    "81d8e529"
+   ],
+   [
+    "Pesca y Suelta",
+    "El Delfín causa un 40% más de daño, pero sus golpes nunca dejan a un enemigo por debajo de 1 de Vida: el resto del equipo remata.",
+    "107fd8d9"
+   ],
+   [
+    "Salto de Marea",
+    "Persigue a enemigos FLOTANDO: 21 + 84% del Poder como daño de AGUA y los derriba, CAÍDOS.",
+    "303e35de"
+   ],
+   [
+    "Plano: Océano Privado",
+    "Convierte la arena en un océano suspendido. Mientras dura el Plano, los aliados de AGUA ganan +40% de Poder y +15 puntos de ESQUIVA. Usarlo de nuevo termina el Plano en una EXPLOSIÓN OCEÁNICA (daño a hasta 4 enemigos; el elegido queda FLOTANDO). Con otro Plano activo, entra en un CHOQUE DE PLANOS: tras 3 segundos, se queda el Plano cuyo dueño tenga más % de vida y el otro se disuelve sin explotar; el Plano termina si el Delfín cae.",
+    "a74554c2"
+   ]
+  ],
+  "gralha_imitadora": [
+   [
+    "Graznido Copiado",
+    "14 + 50% del Poder como daño de AIRE. El objetivo se convierte en un MOLDE (la Urraca guarda hasta 2; sale el más antiguo). Deja al objetivo FLOTANDO.",
+    "e2deb042"
+   ],
+   [
+    "Repertorio",
+    "Al empezar la batalla, el aliado delante de la Urraca se convierte en un MOLDE.",
+    "1fe7cff8"
+   ],
+   [
+    "Picado Imitado",
+    "Persigue a enemigos VOLANDO: 15 + 50% del Poder como daño de AIRE y los deja FLOTANDO.",
+    "f0012239"
+   ],
+   [
+    "Vestir la Piel",
+    "Durante 3 ciclos, la Urraca se convierte en el MOLDE más reciente, aliado o enemigo: su elemento, Básico, Persecución y Ultimate, con el 80% de su Poder. La Vida y la Defensa siguen siendo suyas. La Ultimate copiada se lanza una vez sin coste; después la Urraca vuelve a la normalidad. No puede copiar a un Legendario ni a un Jefe.",
+    "26c02229"
+   ]
+  ],
+  "grilo_bardo": [
+   [
+    "Nota Estridente",
+    "14 + 50% del Poder como daño de AIRE y da +8% de Velocidad, hasta el final de la batalla, a un aliado que aún no la haya recibido (cada aliado la recibe una vez). Deja al objetivo FLOTANDO.",
+    "eb9acc02"
+   ],
+   [
+    "Ritmo Contagioso",
+    "Empieza la batalla con RITMO CONTAGIOSO: +30% de Velocidad durante los primeros 3 ciclos.",
+    "5786a131"
+   ],
+   [
+    "Salto Armónico",
+    "Persigue a enemigos REPELIDOS: 15 + 50% del Poder como daño de AIRE y los deja FLOTANDO.",
+    "b94a77e5"
+   ],
+   [
+    "Sinfonía de Vendaval",
+    "Todos los aliados ganan +25% de Velocidad durante 3 ciclos.",
+    "31b72053"
+   ]
+  ],
+  "javali_ferrabras": [
+   [
+    "Colmillo Serrado",
+    "18 + 60% del Poder como daño de TIERRA y aplica MARCA durante 2 ciclos: el objetivo recibe un 10% más de daño de cualquier atacante. Deja al objetivo CAÍDO.",
+    "7a07138a"
+   ],
+   [
+    "Cabezota",
+    "Cada vez que recibe daño de un ataque enemigo, gana CABEZOTA: +6% de Defensa por acumulación, hasta 5 (+30%), hasta el final de la batalla.",
+    "40c2ee66"
+   ],
+   [
+    "Carga Salvaje",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de TIERRA y los empuja hacia atrás, REPELIDOS.",
+    "68c744ed"
+   ],
+   [
+    "Estallido de Furia",
+    "47 + 130% del Poder como daño de TIERRA al enemigo elegido y lo provoca durante 3 ciclos (PROVOCADO): mientras el Jabalí esté en pie, todos sus golpes de objetivo único van al Jabalí. Deja al objetivo CAÍDO.",
+    "dc5a5e39"
+   ]
+  ],
+  "lemure_sonambulo": [
+   [
+    "Cancioncilla",
+    "No causa daño: cura al aliado más herido 25 + 35% del Poder de curación.",
+    "65b23338"
+   ],
+   [
+    "Ojos de Luna",
+    "Cuando un enemigo empieza a lanzar su Ultimate, el equipo gana 8 de maná.",
+    "17d34bcd"
+   ],
+   [
+    "Salto Nocturno",
+    "Persigue a enemigos VOLANDO: 15 + 50% del Poder como daño de OSCURIDAD y los deja CAÍDOS.",
+    "2808ef65"
+   ],
+   [
+    "Susurro de Cuna",
+    "INTERRUPCIÓN al enemigo elegido, con un lanzamiento corto. Si está lanzando su Ultimate: la corta, SILENCIO durante 2 ciclos y la mitad del maná que gastó va al equipo del Lémur. Si no: solo 16 + 50% del Poder como daño de OSCURIDAD. Deja al objetivo CAÍDO.",
+    "73dafe91"
+   ]
+  ],
+  "lince_das_brasas": [
+   [
+    "Garra Llameante",
+    "14 + 80% del Poder como daño de FUEGO y QUEMADURA.",
+    "890c9ac9"
+   ],
+   [
+    "Cazador de Humo",
+    "+6% de daño causado por cada enemigo con QUEMADURA (hasta 4).",
+    "5031e222"
+   ],
+   [
+    "Salto Felino",
+    "Persigue a enemigos FLOTANDO: 15 + 50% del Poder como daño de FUEGO y los deja REPELIDOS.",
+    "9b28f597"
+   ],
+   [
+    "Salto Incendiario",
+    "Salta sobre cualquier enemigo (atraviesa la línea): 45 + 125% del Poder como daño de FUEGO y QUEMADURA. Si derriba al objetivo, salta una vez más sobre el enemigo con menos vida. Deja al objetivo REPELIDO.",
+    "ab964f88"
+   ]
+  ],
+  "louva_a_deus_ceifador": [
+   [
+    "Guadaña Paciente",
+    "12 + 80% del Poder como daño de AIRE. Contra quien esté lanzando: +50% de daño.",
+    "161e6bf4"
+   ],
+   [
+    "Ojos Compuestos",
+    "Cuando un enemigo empieza a lanzar una Ultimate, la Mantis gana +30% de Velocidad hasta que se dispare o se corte.",
+    "05c1c920"
+   ],
+   [
+    "Golpe Plegado",
+    "Persigue a enemigos FLOTANDO: 15 + 60% del Poder como daño de AIRE y los deja CAÍDOS.",
+    "8951d9b0"
+   ],
+   [
+    "Corte Preventivo",
+    "INTERRUPCIÓN a cualquier enemigo (atraviesa la línea), con un lanzamiento corto. Si el objetivo está lanzando su Ultimate: corta el lanzamiento (no recupera el maná), causa el doble de daño y SILENCIO durante 1 ciclo. Si no: solo 39 + 125% del Poder como daño de AIRE. Deja al objetivo CAÍDO.",
+    "c215ce48"
+   ]
+  ],
+  "mariposa_noturna": [
+   [
+    "Polvo de Ala",
+    "Cura al aliado más herido 20 + 30% del Poder de curación y le da +10 de ESQUIVA durante 1 ciclo.",
+    "2e454100"
+   ],
+   [
+    "Alas con Ocelos",
+    "Los aliados ganan +8 de ESQUIVA.",
+    "fd9c80be"
+   ],
+   [
+    "Vuelo Errático",
+    "Persigue a enemigos VOLANDO: 15 + 50% del Poder como daño de OSCURIDAD y los deja FLOTANDO.",
+    "ab860f63"
+   ],
+   [
+    "Polvo Somnífero",
+    "SILENCIO durante 2 ciclos al enemigo más rápido y +15 de ESQUIVA a todos los aliados durante 2 ciclos.",
+    "592bd190"
+   ]
+  ],
+  "morcego_abafador": [
+   [
+    "Eco Disruptivo",
+    "14 + 50% del Poder como daño de AIRE y reduce la Velocidad del objetivo un 10% durante 2 ciclos. Deja al objetivo CAÍDO.",
+    "46a27d8b"
+   ],
+   [
+    "Frecuencia Interrumpida",
+    "Cada vez que un enemigo usa su Ultimate, 30% de probabilidad de dejarlo en SILENCIO durante 2 ciclos.",
+    "c00ddf8e"
+   ],
+   [
+    "Rasante Nocturno",
+    "Persigue a enemigos VOLANDO: 15 + 50% del Poder como daño de AIRE y los derriba, CAÍDOS.",
+    "f883692d"
+   ],
+   [
+    "Zona de Silencio",
+    "Emite una frecuencia que deja a TODOS los enemigos en SILENCIO durante 2 ciclos.",
+    "f4be112d"
+   ]
+  ],
+  "ourico_abissal": [
+   [
+    "Púa Suelta",
+    "16 + 55% del Poder como daño de OSCURIDAD y PÚA: el siguiente golpe del objetivo causa un 15% menos. Deja al objetivo CAÍDO.",
+    "e7042f71"
+   ],
+   [
+    "Armadura Erizada",
+    "Por debajo del 50% de vida, recibe un 40% menos de daño de las Ultimates.",
+    "0bc2e7ea"
+   ],
+   [
+    "Rodada Espinosa",
+    "Persigue a enemigos VOLANDO: 15 + 50% del Poder como daño de OSCURIDAD y los deja CAÍDOS.",
+    "ee3b0faf"
+   ],
+   [
+    "Bola de Púas",
+    "INTERRUPCIÓN al enemigo elegido, con un lanzamiento corto. Si está lanzando su Ultimate: corta el lanzamiento y SILENCIO durante 2 ciclos. Si no: solo 28 + 70% del Poder como daño de OSCURIDAD. Deja al objetivo CAÍDO.",
+    "42a4ba26"
+   ]
+  ],
+  "pangolim_inviolavel": [
+   [
+    "Rodada de Escamas",
+    "18 + 55% del Poder como daño de LUZ, +8% de daño por ESCAMA. Deja al objetivo VOLANDO.",
+    "d6351a73"
+   ],
+   [
+    "Escamas Sagradas",
+    "Inmune a todos los debuffs (Veneno, Quemadura, Sangrado, Silencio, Inmovilizado, Agotamiento, Carga, Marca, Provocado, Confuso...). Cada debuff bloqueado se convierte en 1 ESCAMA (hasta 5). A cambio: recibe un 25% menos de curación.",
+    "cf870b25"
+   ],
+   [
+    "Rodada Celestial",
+    "Persigue a enemigos REPELIDOS: 15 + 50% del Poder como daño de LUZ y los deja VOLANDO.",
+    "7b47e9c7"
+   ],
+   [
+    "Muralla de Escamas",
+    "Consume las ESCAMAS. Los aliados de la misma fila quedan inmunes a debuffs durante 1 ciclo + 1 por ESCAMA (hasta 3), y el Pangolín gana un ESCUDO del 6% de la vida por ESCAMA.",
+    "ce30f168"
+   ]
+  ],
+  "pavao_ilusionista": [
+   [
+    "Pluma Espejada",
+    "31 + 119% del Poder como daño de LUZ y crea un REFLEJO en una casilla vacía de su propia cuadrícula (máximo 1 por la Pluma). Los Ataques Básicos enemigos pueden golpear el REFLEJO, que desaparece sin daño. Deja al objetivo VOLANDO.",
+    "d8990a67"
+   ],
+   [
+    "Ojos Falsos",
+    "Mientras el Pavo Real viva, los REFLEJOS también atraen persecuciones enemigas y Ultimates de objetivo único, no solo Ataques Básicos.",
+    "8c5314bd"
+   ],
+   [
+    "Picotazo Coral",
+    "Persigue a enemigos CAÍDOS: 21 + 70% del Poder como daño de LUZ y los lanza hacia arriba, VOLANDO.",
+    "661c4ea3"
+   ],
+   [
+    "Desfile de Espejos",
+    "Crea 2 REFLEJOS en casillas vacías de su propia cuadrícula. Permanecen hasta recibir un golpe.",
+    "9525c16d"
+   ]
+  ],
+  "pinguim_enfermeiro": [
+   [
+    "Compresa Fría",
+    "Cura al aliado más herido 40 + 55% del Poder de curación.",
+    "851b0602"
+   ],
+   [
+    "Deslizamiento",
+    "Curar a un aliado por debajo del 30% de vida le da un ESCUDO del 5% de la vida.",
+    "3ab9c65e"
+   ],
+   [
+    "Tobogán de Barriga",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de AGUA y los deja VOLANDO.",
+    "e58f2f72"
+   ],
+   [
+    "Iglú",
+    "ESCUDO del 15% de la vida a los aliados de la fila del Pingüino durante 2 ciclos y limpia su QUEMADURA.",
+    "33d66a5a"
+   ]
+  ],
+  "polvo_relojoeiro": [
+   [
+    "Tic-Tac",
+    "14 + 50% del Poder como daño de AGUA. El objetivo recibe un ECO: 3 segundos después, el golpe se repite solo con el 50% del daño. Deja al objetivo REPELIDO.",
+    "b64df6b5"
+   ],
+   [
+    "Segundo Robado",
+    "Una vez por batalla, cuando un aliado fuera a recibir un golpe fatal, su tiempo retrocede 3 segundos: vida, escudo, debuffs y barra de acción vuelven a como estaban hace 3 s.",
+    "1f3741b8"
+   ],
+   [
+    "Manecilla Retrógrada",
+    "Persigue a enemigos FLOTANDO: 15 + 50% del Poder como daño de AGUA y los deja REPELIDOS. El último aliado que persiguió en este combo puede perseguir de nuevo (una vez por combo).",
+    "e20100fc"
+   ],
+   [
+    "Hora Muerta",
+    "Detiene el tiempo del equipo enemigo durante 4 segundos (2,5 s contra un Jefe): barra de acción, daño a lo largo del tiempo, duración de estados, maná e interrupción se congelan (TIEMPO DETENIDO). El daño que reciben se acumula y llega todo junto, +20%, cuando el tiempo vuelve. Nadie cae durante la Hora Muerta.",
+    "2ba747c3"
+   ]
+  ],
+  "raposa_nove_planos": [
+   [
+    "Cebo Luminoso",
+    "12 + 45% del Poder como daño de LUZ y CEBO durante 2 ciclos: el primer aliado que golpee al objetivo recupera el 5% de su vida máxima. Deja al objetivo CAÍDO.",
+    "9dfda15d"
+   ],
+   [
+    "Todo Según el Plan",
+    "Al empezar la batalla, la Zorra traza una ARTIMAÑA de 3 etapas: cada etapa es un objetivo (un combo con 2 persecuciones, derrotar a un enemigo, 3 golpes con ventaja elemental...). Etapa 1: +20 de maná. Etapa 2: ESCUDO del 15% y limpia 1 debuff de cada aliado. Etapa 3: todos los aliados actúan al instante y la siguiente Ultimate de cada uno no cuesta maná. Después empieza una nueva Artimaña, más difícil.",
+    "3f7dc688"
+   ],
+   [
+    "Trampa Prevista",
+    "Persigue a enemigos CAÍDOS o REPELIDOS: 15 + 50% del Poder como daño de LUZ y aplica la condición que abre MÁS persecuciones a los aliados que aún no persiguieron en este combo (empate: la del aliado con más Poder).",
+    "ef44a040"
+   ],
+   [
+    "Plan Descabellado",
+    "Completa al instante la etapa actual de la ARTIMAÑA, con su recompensa. La siguiente etapa se elige entre 3 objetivos: el de mayor probabilidad de éxito.",
+    "2f4597c0"
+   ]
+  ],
+  "rinoceronte_implacavel": [
+   [
+    "Embestida de Cuerno",
+    "Carga por toda la fila: 14 + 45% del Poder como daño de TIERRA a TODOS los enemigos de la fila, de delante hacia atrás.",
+    "4960125a"
+   ],
+   [
+    "Piel Impenetrable",
+    "Inmune a persecuciones: nunca queda CAÍDO, VOLANDO, FLOTANDO ni REPELIDO, así que ningún combo lo alcanza.",
+    "9cae5894"
+   ],
+   [
+    "Golpe de Martillo",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de TIERRA y los mantiene en el suelo, CAÍDOS.",
+    "eeed040a"
+   ],
+   [
+    "Pisotón Aturdidor",
+    "28 + 70% del Poder como daño de TIERRA al enemigo elegido, que queda CAÍDO e INMOVILIZADO durante 1 ciclo.",
+    "bc8a0309"
+   ]
+  ],
+  "salamandra_incendiaria": [
+   [
+    "Lengua Llameante",
+    "Un latigazo de fuego: 10 + 90% del Poder como daño de FUEGO y QUEMADURA.",
+    "6a3d98e5"
+   ],
+   [
+    "Sangre Volcánica",
+    "Cada golpe de la Salamandra causa +25% de daño a enemigos con QUEMADURA.",
+    "bfa23946"
+   ],
+   [
+    "Salto de Brasa",
+    "Persigue a enemigos CAÍDOS: 15 + 70% del Poder como daño de FUEGO y los lanza lejos, REPELIDOS.",
+    "079e03a7"
+   ],
+   [
+    "Erupción Ardiente",
+    "El suelo entra en erupción bajo TODOS los enemigos: 119 + 330% del Poder como daño de FUEGO y QUEMADURA. El objetivo principal queda REPELIDO.",
+    "756f7f14"
+   ]
+  ],
+  "sapo_pestilento": [
+   [
+    "Lengua Pegajosa",
+    "20 + 70% del Poder como daño de OSCURIDAD y 2 MOSCAS.",
+    "1a45fcb9"
+   ],
+   [
+    "Plaga Creciente",
+    "MOSCAS en los enemigos: con 1, nada extra. De 2 a 4, el objetivo tiene −15% de Defensa. Con 5, también recibe AGOTAMIENTO.",
+    "47dee1eb"
+   ],
+   [
+    "Salto Pestilente",
+    "Persigue a enemigos CAÍDOS: 21 + 70% del Poder como daño de OSCURIDAD y los deja VOLANDO. También 1 MOSCA.",
+    "a4597676"
+   ],
+   [
+    "Devorar el Enjambre",
+    "Consume las MOSCAS del objetivo: 31 + 40% del Poder como daño de OSCURIDAD por MOSCA (hasta 5). Solo se puede usar con una MOSCA en algún enemigo; apunta al enemigo con más MOSCAS. Deja al objetivo VOLANDO.",
+    "56d26825"
+   ]
+  ],
+  "tartaruga_guardia": [
+   [
+    "Golpe de Caparazón",
+    "14 + 60% del Poder como daño de AGUA y lanza al objetivo hacia arriba: VOLANDO.",
+    "aec3e7b5"
+   ],
+   [
+    "Bajo Mi Caparazón",
+    "Cada vez que un aliado recibe un golpe directo, la Tortuga recibe el 20% de ese daño en su lugar.",
+    "210b1c79"
+   ],
+   [
+    "Carga Blindada",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de AGUA y los empuja hacia atrás, REPELIDOS.",
+    "a3964ee9"
+   ],
+   [
+    "Refugio Ancestral",
+    "Se mete en el caparazón durante 2 ciclos (REFUGIO ANCESTRAL): Defensa duplicada (+100%) y cura el 2% de la vida máxima por segundo.",
+    "a4299f0e"
+   ]
+  ],
+  "tatu_escudeiro": [
+   [
+    "Golpe de Caparazón",
+    "18 + 60% del Poder como daño de TIERRA, y el Armadillo gana un ESCUDO del 6% de su propia vida durante 2 ciclos. Deja al objetivo REPELIDO.",
+    "5dc612ed"
+   ],
+   [
+    "Caparazón Reforzado",
+    "Mientras esté por encima del 50% de vida, la Defensa del Armadillo se duplica (+100%).",
+    "bdacd0d8"
+   ],
+   [
+    "Carga Rocosa",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de TIERRA y los empuja hacia atrás, REPELIDOS.",
+    "42da27c4"
+   ],
+   [
+    "Provocación de Madriguera",
+    "Provoca a TODOS los enemigos durante 2 ciclos (PROVOCADO): mientras el Armadillo esté en pie, todos sus golpes de objetivo único van a él.",
+    "edd05f11"
+   ]
+  ],
+  "texugo_do_mel": [
+   [
+    "Garra Excavadora",
+    "16 + 75% del Poder como daño de TIERRA.",
+    "68087107"
+   ],
+   [
+    "Testarudo",
+    "+5% de daño causado por cada debuff en el Tejón (hasta 5).",
+    "548d6983"
+   ],
+   [
+    "Excavar",
+    "Persigue a enemigos REPELIDOS: 15 + 50% del Poder como daño de TIERRA y los deja CAÍDOS.",
+    "df6dfdfd"
+   ],
+   [
+    "Furia Intrépida",
+    "Limpia todos los debuffs del Tejón y causa 61 + 185% del Poder como daño de TIERRA, +20% por cada debuff limpiado. Deja al objetivo CAÍDO.",
+    "e6dad771"
+   ]
+  ],
+  "toupeira_escavadora": [
+   [
+    "Pala de Emboscada",
+    "22 + 77% del Poder como daño de TIERRA y empuja al objetivo a una casilla vecina vacía, de preferencia en otra columna. Deja al objetivo VOLANDO.",
+    "e1791e8f"
+   ],
+   [
+    "Terreno Inestable",
+    "Los enemigos sacados de su casilla por las habilidades del Topo pierden su bonificación de columna hasta el final de la batalla.",
+    "91c5f864"
+   ],
+   [
+    "Emergencia Subterránea",
+    "Persigue a enemigos CAÍDOS: 21 + 70% del Poder como daño de TIERRA y los lanza hacia arriba, VOLANDO.",
+    "d724a79a"
+   ],
+   [
+    "Volcar el Tablero",
+    "42 + 126% del Poder como daño de TIERRA al enemigo elegido, que cambia de casilla con su aliado más atrasado (si ya es el más atrasado, con el más adelantado). Deja al objetivo VOLANDO.",
+    "0e7c0a3d"
+   ]
+  ],
+  "tubarao_abissal": [
+   [
+    "Mordida Profunda",
+    "Una mordida profunda: 10 + 90% del Poder como daño de AGUA y SANGRADO.",
+    "cbb9171a"
+   ],
+   [
+    "Olor a Sangre",
+    "Cada golpe del Tiburón causa +25% de daño a enemigos con SANGRADO.",
+    "571fc27a"
+   ],
+   [
+    "Mordida Ascendente",
+    "Persigue a enemigos CAÍDOS: 15 + 70% del Poder como daño de AGUA y los lanza hacia arriba, VOLANDO.",
+    "448eee0d"
+   ],
+   [
+    "Frenesí Abisal",
+    "Tres mordiscos al enemigo elegido, cada uno con 36 + 105% del Poder como daño de AGUA. Si tiene SANGRADO, todo el daño que el SANGRADO aún causaría llega de golpe, y el SANGRADO termina. Deja al objetivo VOLANDO.",
+    "8b87e7dd"
+   ]
+  ],
+  "vaca_cozinheira": [
+   [
+    "Hornada Fresca",
+    "Lanza PANES DE QUESO a 3 aliados distintos, de sabor aleatorio: +10% de daño de Ultimate, de Ataque Básico o de persecución, hasta el final de la batalla (se acumula).",
+    "5b6e2ee1"
+   ],
+   [
+    "Leche Hirviendo",
+    "Antes de cada acción de la Vaca, un enemigo aleatorio recibe QUEMADURA.",
+    "0d427319"
+   ],
+   [
+    "Sartenazo",
+    "Persigue a enemigos CAÍDOS: 21 + 70% del Poder como daño de FUEGO y los lanza al aire, FLOTANDO.",
+    "03d2fc03"
+   ],
+   [
+    "Olla a Presión",
+    "Chorro de vapor al enemigo elegido: 49 + 140% del Poder como daño de FUEGO, le quita el 40% de la barra de acción y reduce su Velocidad un 20% durante 2 ciclos. Deja al objetivo CAÍDO.",
+    "3df0df42"
+   ]
+  ],
+  "vaga_lume_lanterneiro": [
+   [
+    "Chispa Suave",
+    "10 + 40% del Poder como daño de FUEGO y QUEMADURA. El aliado con menos vida recupera 15 + 20% del Poder de curación. Deja al objetivo REPELIDO.",
+    "2ac8beb7"
+   ],
+   [
+    "Luz Reconfortante",
+    "+5% de curación del equipo por cada enemigo con QUEMADURA (hasta 4).",
+    "5c6f1813"
+   ],
+   [
+    "Vuelo Rasante",
+    "Persigue a enemigos FLOTANDO: 15 + 50% del Poder como daño de FUEGO y los deja REPELIDOS.",
+    "d3c7c383"
+   ],
+   [
+    "Noche de Linternas",
+    "Consume la QUEMADURA de cada enemigo; cada una cura a todos los aliados 112 + 85% del Poder de curación.",
+    "7cb98024"
+   ]
+  ],
+  "vespa_assassina": [
+   [
+    "Aguijón",
+    "12 + 80% del Poder como daño de AIRE y 1 VENENO.",
+    "a848d5be"
+   ],
+   [
+    "Doble Aguijón",
+    "Cada golpe crítico aplica +2 VENENO.",
+    "d4248bb2"
+   ],
+   [
+    "Aguijonazo Rasante",
+    "Persigue a enemigos CAÍDOS: 15 + 50% del Poder como daño de AIRE y los deja FLOTANDO.",
+    "93804571"
+   ],
+   [
+    "Enjambre Furioso",
+    "4 aguijonazos a enemigos aleatorios, cada uno con 12 + 35% del Poder como daño de AIRE y 1 VENENO. El objetivo principal queda FLOTANDO.",
+    "b305c10d"
+   ]
+  ]
+ }
+}

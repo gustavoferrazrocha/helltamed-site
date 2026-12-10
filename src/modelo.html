@@ -361,7 +361,7 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
     <div class="fi-topo"><div class="spr" id="fiSpr"></div><div><h3 id="fiNome"></h3><div class="fi-tags" id="fiTags"></div></div></div>
     <div class="fi-corpo">
       <section><h4>{{ficha.atributos}}</h4><div id="fiAtr"></div><p class="fi-nota">{{ficha.nota}}</p></section>
-      <section><h4>{{ficha.habilidades}}</h4><div id="fiHab"></div><p class="fi-nota" id="fiIdioma" hidden>{{ficha.idioma}}</p></section>
+      <section><h4>{{ficha.habilidades}}</h4><div id="fiHab"></div></section>
     </div>
   </dialog>
 </div></section>
@@ -516,9 +516,10 @@ const num=(v,d=0)=>v.toLocaleString(LANG,{maximumFractionDigits:d});
 const pct=v=>num(v*100,1)+"%";
 const SLOT=[FT.basico,FT.passiva,FT.perseguicao,FT.ultimate],COR_SLOT=["#cfc8c8","#b06bff","var(--tq)","var(--leg)"];
 const escH=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-/* palavras-chave em MAIÚSCULAS (FOGO, CAÍDO, BURN...) ficam em destaque; elementos com a cor do elemento */
-const KW_EL={"ÁGUA":"agua",WATER:"agua",FOGO:"fogo",FIRE:"fogo",TERRA:"terra",EARTH:"terra",AR:"ar",AIR:"ar",LUZ:"luz",LIGHT:"luz",TREVAS:"trevas",DARKNESS:"trevas"};
-const destaca=s=>escH(s).replace(/(?<!\p{L})\p{Lu}{2,}(?:[ -]\p{Lu}{2,})*(?!\p{L})/gu,w=>`<span class="kw"${KW_EL[w]?` style="color:${COR_EL[KW_EL[w]]}"`:""}>${w}</span>`);
+/* palavras-chave em MAIÚSCULAS (FOGO, CAÍDO, BURN...) ou, em chinês, japonês e coreano, entre 【】 ficam em destaque;
+   nomes de elemento ganham a cor do elemento */
+const KW_EL=Object.fromEntries(Object.entries(T.el).flatMap(([k,n])=>[[n.toLocaleUpperCase(LANG),k],[`【${n}】`,k]]));
+const destaca=s=>escH(s).replace(/【[^】]+】|(?<!\p{L})\p{Lu}{2,}(?:[ -]\p{Lu}{2,})*(?!\p{L})/gu,w=>`<span class="kw"${KW_EL[w]?` style="color:${COR_EL[KW_EL[w]]}"`:""}>${w}</span>`);
 function abrirFicha(i){
   if(!visiveis.length)return;fiAtual=(i+visiveis.length)%visiveis.length;
   const c=visiveis[fiAtual],f=T.fichas[c.id];if(!f)return;
@@ -537,7 +538,6 @@ function abrirFicha(i){
   document.getElementById("fiHab").innerHTML=f.h.map(([nome,desc,mana,cd],i)=>{
     const custo=mana!=null?[fmt(FT.mana,{n:num(mana)}),cd!=null?fmt(FT.recarga,{n:cd}):""].filter(Boolean).join(" · "):"";
     return`<article class="hab" style="--hc:${COR_SLOT[i]}"><header><span class="slot">${SLOT[i]}</span><b>${escH(nome)}</b>${custo?`<span class="custo">${custo}</span>`:""}</header><p>${destaca(desc)}</p></article>`}).join("");
-  document.getElementById("fiIdioma").hidden=!T.fichaEmIngles;
   fi.scrollTop=0;if(!fi.open)fi.showModal();
 }
 document.getElementById("roster").addEventListener("click",e=>{const b=e.target.closest(".card");if(b)abrirFicha(visiveis.findIndex(c=>c.id===b.dataset.id))});

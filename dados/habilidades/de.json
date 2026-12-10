@@ -1,0 +1,1083 @@
+{
+ "_aviso": "Traducao do site (sem revisao nativa) das habilidades, feita a partir do ingles do jogo. Cada item: [nome, texto, marca]. A marca e um resumo do ingles de origem: se o jogo mudar o texto, o gerar.mjs avisa que a traducao ficou desatualizada.",
+ "criaturas": {
+  "agua_viva_errante": [
+   [
+    "Nesselfaden",
+    "12 + 45 % der Macht als WASSER-Schaden und 2 GIFT. Lässt das Ziel SCHWEBEND zurück.",
+    "fc361977"
+   ],
+   [
+    "Durchscheinender Körper",
+    "Gegner mit GIFT haben eine Chance von 25 %, sie zu verfehlen.",
+    "c1382762"
+   ],
+   [
+    "Brennende Umarmung",
+    "Verfolgt ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als WASSER-Schaden und lässt sie SCHWEBEND zurück. Hat das Ziel 3 oder mehr GIFT, zusätzlich STILLE für 1 Zyklus.",
+    "87fb6dfa"
+   ],
+   [
+    "Giftige Blüte",
+    "3 GIFT auf alle Gegner. Wer bereits 5 oder mehr GIFT hatte, erhält STILLE für 2 Zyklen.",
+    "d1638198"
+   ]
+  ],
+  "aranha_tecela": [
+   [
+    "Giftzahn",
+    "Fügt dem Ziel 3 Stapel GIFT zu.",
+    "778e70a7"
+   ],
+   [
+    "Pestnetz",
+    "Das GIFT der Spinne verursacht 50 % mehr Schaden an Gegnern mit MARKIERUNG.",
+    "1cb8ff73"
+   ],
+   [
+    "Aufsteigendes Netz",
+    "Verfolgt Gegner IN DER LUFT: 15 + 50 % der Macht als FINSTERNIS-Schaden und hält sie in der Luft, SCHWEBEND.",
+    "624b9292"
+   ],
+   [
+    "Verdorbenes Nest",
+    "Fügt ALLEN Gegnern 3 Stapel GIFT zu.",
+    "4ae0f726"
+   ]
+  ],
+  "baiacu_inflavel": [
+   [
+    "Stachel",
+    "17 + 63 % der Macht als WASSER-Schaden und 1 GIFT. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "cd8aa482"
+   ],
+   [
+    "Aufblähen",
+    "Bei einem Treffer 30 % Chance, dass der Angreifer 2 GIFT erhält.",
+    "628db51c"
+   ],
+   [
+    "Aufgeblähter Stoß",
+    "Verfolgt Gegner IN DER LUFT: 21 + 70 % der Macht als WASSER-Schaden und lässt sie ZURÜCKGESTOSSEN zurück.",
+    "a77779b6"
+   ],
+   [
+    "Explosion",
+    "94 + 238 % der Macht als WASSER-Schaden an allen Gegnern und 3 GIFT. Der Kugelfisch verliert 15 % seiner Lebenspunkte. Das Hauptziel wird ZURÜCKGESTOSSEN.",
+    "6f23281c"
+   ]
+  ],
+  "beija_flor_fulgurante": [
+   [
+    "Blitzschnabel",
+    "Ein flinker Schnabelhieb: 17 + 91 % der Macht als LICHT-Schaden, mit +20 % KRITISCHER Chance. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "076ba062"
+   ],
+   [
+    "Perfekte Kadenz",
+    "Jeder Basisangriff auf denselben Gegner wie der vorige Basisangriff gibt 1 RHYTHMUS (der erste auf ein neues Ziel zählt schon). Bei 3 RHYTHMUS ist der nächste Basisangriff garantiert KRITISCH und verbraucht alle. Ein Zielwechsel startet die Zählung neu; die Ultimate setzt sie zurück.",
+    "d9d623e6"
+   ],
+   [
+    "Funkelnder Stoß",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 21 + 84 % der Macht als LICHT-Schaden und stößt sie zurück, ZURÜCKGESTOSSEN.",
+    "47a73861"
+   ],
+   [
+    "Geflügelte Hyperaktivität",
+    "Der Kolibri entfesselt all seine Energie: +60 % Tempo für 3 Zyklen.",
+    "522bf2f2"
+   ]
+  ],
+  "bisao_brasado": [
+   [
+    "Rauchendes Horn",
+    "18 + 55 % der Macht als FEUER-Schaden und VERBRENNUNG. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "4a3f4e24"
+   ],
+   [
+    "Innerer Ofen",
+    "+3 % Verteidigung pro Gegner mit VERBRENNUNG (bis zu 4).",
+    "ad2b743d"
+   ],
+   [
+    "Niedertrampeln",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als FEUER-Schaden und lässt sie ZURÜCKGESTOSSEN zurück.",
+    "c8cb49a8"
+   ],
+   [
+    "Karmesinrote Stampede",
+    "Überrennt die ganze Reihe des Ziels: 47 + 140 % der Macht als FEUER-Schaden und VERBRENNUNG bei allen; wer schon brannte, erhält ERSCHÖPFUNG. Das Hauptziel wird ZURÜCKGESTOSSEN.",
+    "605ef271"
+   ]
+  ],
+  "bode_do_farol": [
+   [
+    "Leuchtender Kopfstoß",
+    "16 + 50 % der Macht als LICHT-Schaden, und der Verbündete mit dem niedrigsten Lebensanteil erhält einen SCHILD von 5 % seiner max. LP für 2 Zyklen. Lässt das Ziel IN DER LUFT zurück.",
+    "82303fe9"
+   ],
+   [
+    "Hüter der Herde",
+    "Zu Kampfbeginn erhalten ALLE Verbündeten (der Bock eingeschlossen) einen SCHILD von 30 % ihrer max. LP, der hält, bis er verbraucht ist.",
+    "be6badd9"
+   ],
+   [
+    "Klippensprung",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als LICHT-Schaden und schleudert sie über die Klippe, IN DER LUFT.",
+    "8a7dd841"
+   ],
+   [
+    "Geschützte Herde",
+    "Der Bock hebt den Leuchtturmstrahl: ALLE Verbündeten erhalten einen SCHILD von 21 % ihrer max. LP für 2 Zyklen.",
+    "bb9f8836"
+   ]
+  ],
+  "camaleao_prismatico": [
+   [
+    "Prismatischer Stoß",
+    "Eine Energiekugel: 20 + 98 % der Macht als Schaden, gleichmäßig aufgeteilt auf FEUER, WASSER, ERDE, LUFT, LICHT und FINSTERNIS (jeder Teil berücksichtigt Vorteil und Resistenz des Ziels gegen dieses Element).",
+    "7f770677"
+   ],
+   [
+    "Elementmosaik",
+    "Trifft ein Verbündeter einen Gegner mit einem noch nicht erfassten Element, speichert das Chamäleon dieses Element als FARBE (bis zu 3 verschiedene FARBEN). Jede FARBE gibt +5 % verursachten Schaden. Die Ultimate des Chamäleons verbraucht alle FARBEN.",
+    "c719e280"
+   ],
+   [
+    "Kaleidoskopsprung",
+    "Verfolgt SCHWEBENDE Gegner: 21 + 84 % der Macht als Schaden, aufgeteilt auf die sechs Elemente, und das Ziel wird NIEDERGESTRECKT.",
+    "16ef5189"
+   ],
+   [
+    "Prismatischer Kataklysmus",
+    "Alle Elemente in einer Explosion: 87 + 245 % der Macht als Schaden an ALLEN Gegnern, aufgeteilt auf die sechs Elemente, +10 % pro gespeicherter FARBE. Verbraucht die FARBEN. Das Hauptziel wird NIEDERGESTRECKT.",
+    "2d0bc983"
+   ]
+  ],
+  "capivara_herbalista": [
+   [
+    "Belebendes Blatt",
+    "Legt ein BELEBENDES BLATT auf den Verbündeten mit den wenigsten LP (bis zu 3 pro Verbündetem): Jedes Blatt heilt 1,5 % der max. LP pro Sekunde, 10 Sekunden lang, erneuert mit jedem neuen Blatt.",
+    "e0c7a56c"
+   ],
+   [
+    "Geteilte Kräuter",
+    "Solange das Wasserschwein steht, erhalten alle Unterstützer des Teams (es selbst eingeschlossen) +25 % Heilkraft.",
+    "f7569738"
+   ],
+   [
+    "Springende Wurzel",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 21 + 70 % der Macht als ERDE-Schaden und schleudert sie hoch, IN DER LUFT.",
+    "9478e729"
+   ],
+   [
+    "Naturausbruch",
+    "Lässt alle BELEBENDEN BLÄTTER auf dem gewählten Verbündeten platzen: heilt 210 pro Blatt (210, 420 oder 630).",
+    "50fb1ac7"
+   ]
+  ],
+  "caranguejo_ermitao": [
+   [
+    "Zange",
+    "16 + 55 % der Macht als WASSER-Schaden. Lässt das Ziel SCHWEBEND zurück.",
+    "c96ba432"
+   ],
+   [
+    "Getauschte Schale",
+    "Beginnt den Kampf mit einem SCHILD von 20 % der LP. Bricht der Schild, wird der Angreifer ZURÜCKGESTOSSEN (öffnet eine Kombo).",
+    "972f4200"
+   ],
+   [
+    "Schere in der Strömung",
+    "Verfolgt Gegner IN DER LUFT: 15 + 50 % der Macht als WASSER-Schaden und lässt sie SCHWEBEND zurück.",
+    "943d87ae"
+   ],
+   [
+    "Neues Zuhause",
+    "Baut den SCHILD von 13 % der LP neu auf und erhält +20 % Verteidigung für 2 Zyklen.",
+    "6d296791"
+   ]
+  ],
+  "carneiro_montes": [
+   [
+    "Kopfnuss",
+    "25 + 77 % der Macht als LUFT-Schaden und ZURÜCKGESTOSSEN.",
+    "b4192ef0"
+   ],
+   [
+    "Dicke Wolle",
+    "Jedes ZURÜCKGESTOSSEN, das der Widder verursacht, gibt einen SCHILD von 6 % der LP (bis zu 3 pro Zyklus).",
+    "f4f873f6"
+   ],
+   [
+    "Bergansturm",
+    "Verfolgt Gegner IN DER LUFT: 21 + 70 % der Macht als LUFT-Schaden und lässt sie ZURÜCKGESTOSSEN zurück.",
+    "2873036d"
+   ],
+   [
+    "Hörnerlawine",
+    "Das Ziel und alle in seiner Reihe erleiden 38 + 105 % der Macht als LUFT-Schaden und werden NIEDERGESTRECKT.",
+    "aa77da21"
+   ]
+  ],
+  "cervo_pactuado": [
+   [
+    "Gemeinsame Jagd",
+    "Der Hirsch stößt mit dem Geweih zu (10 + 40 % der Macht als ERDE-Schaden) und, wenn der WOLF lebt, beißt der Wolf dasselbe Ziel nach (12 + 55 % der Macht). Ohne den Wolf nur das Geweih.",
+    "ff1e9278"
+   ],
+   [
+    "Rudelpakt",
+    "Der Hirsch beginnt den Kampf mit dem WOLF, seinem Gefährten, auf dem Feld vor ihm (oder dem nächsten freien). Der Wolf hat eigene LP (50 % der max. LP des Hirschs), keinen eigenen Zug und greift zusammen mit dem Hirsch an; da er das Feld besetzt, schützt er, wer in der Reihe hinter ihm steht. Er verschwindet, wenn seine LP null erreichen.",
+    "ba71c509"
+   ],
+   [
+    "Koordinierter Ansprung",
+    "Verfolgt SCHWEBENDE Gegner: Der Hirsch stößt mit dem Geweih zu (10 + 35 % der Macht als ERDE-Schaden), der WOLF beißt, falls er lebt (8 + 35 % der Macht), und das Ziel wird NIEDERGESTRECKT.",
+    "0c6cf5de"
+   ],
+   [
+    "Ruf des Pakts",
+    "Ohne WOLF auf dem Feld ruft er den Gefährten erneut herbei (volle LP), auf das Feld vor dem Hirsch oder das nächste freie. Mit dem Wolf auf dem Feld greifen beide den gewählten Gegner zusammen an: 26 + 70 % der Macht als ERDE-Schaden vom Hirsch plus 26 + 70 % vom Wolf. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "3065ade4"
+   ]
+  ],
+  "coruja_acolita": [
+   [
+    "Heilende Feder",
+    "Heilt den Verbündeten mit dem niedrigsten Lebensanteil um 35 + 40 % der Heilkraft.",
+    "a1e65a41"
+   ],
+   [
+    "Uralte Weisheit",
+    "Jede dritte Heilung der Eule ist 50 % stärker.",
+    "444e0502"
+   ],
+   [
+    "Himmlischer Sturzflug",
+    "Verfolgt ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als LICHT-Schaden und hebt sie in die Luft, IN DER LUFT.",
+    "e642eb4e"
+   ],
+   [
+    "Mondsegen",
+    "Entfernt ALLE Debuffs vom gewählten Verbündeten.",
+    "f610896e"
+   ]
+  ],
+  "coruja_bibliotecaria": [
+   [
+    "Wissen nehmen",
+    "14 + 50 % der Macht als LUFT-Schaden und stiehlt dem gegnerischen Team 20 Mana für dein eigenes. Lässt das Ziel IN DER LUFT zurück.",
+    "9a97d45a"
+   ],
+   [
+    "Abstammung",
+    "Das Team beginnt den Kampf mit +30 Mana.",
+    "2fd30ac6"
+   ],
+   [
+    "Schnabelhieb",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als LUFT-Schaden und wirft sie hoch, IN DER LUFT.",
+    "60bdf791"
+   ],
+   [
+    "Uraltes Wissen",
+    "Die Ultimate des gewählten Verbündeten ist sofort bereit: ihre Abklingzeit wird zurückgesetzt (Mana wird weiterhin benötigt).",
+    "7ae27fb6"
+   ]
+  ],
+  "doninha_incendiaria": [
+   [
+    "Heißer Biss",
+    "20 + 70 % der Macht als FEUER-Schaden und VERBRENNUNG. Lässt das Ziel IN DER LUFT zurück.",
+    "ae241743"
+   ],
+   [
+    "Springender Funke",
+    "Wenn eine VERBRENNUNG des Wiesels endet, springt sie auf einen anderen Gegner über.",
+    "34dbe620"
+   ],
+   [
+    "Glutsprung",
+    "Verfolgt ZURÜCKGESTOSSENE Gegner: 21 + 70 % der Macht als FEUER-Schaden und lässt sie IN DER LUFT zurück.",
+    "55405160"
+   ],
+   [
+    "Glutspur",
+    "VERBRENNUNG auf der vorderen gegnerischen Spalte; wer schon brannte, wird für 1 Zyklus BEWEGUNGSUNFÄHIG.",
+    "4251c26e"
+   ]
+  ],
+  "dragao_de_komodo": [
+   [
+    "Septischer Biss",
+    "16 + 50 % der Macht als ERDE-Schaden und 2 GIFT. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "8e60888d"
+   ],
+   [
+    "Fauliger Speichel",
+    "Gegner mit GIFT verursachen 10 % weniger Schaden am Komodo.",
+    "28cd59ef"
+   ],
+   [
+    "Tiefschlag",
+    "Verfolgt SCHWEBENDE Gegner: 15 + 50 % der Macht als ERDE-Schaden und lässt sie NIEDERGESTRECKT zurück.",
+    "e18bab68"
+   ],
+   [
+    "Geduldiger Schlag",
+    "84 + 225 % der Macht als ERDE-Schaden und 3 GIFT. Der Komodo heilt sich um 3 % der max. LP pro GIFT-Ladung auf dem Ziel. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "74a77b57"
+   ]
+  ],
+  "escorpiao_necrosante": [
+   [
+    "Injektionsstachel",
+    "Spritzt dem Gegner 2 Stapel GIFT, ohne direkten Schaden.",
+    "45a43213"
+   ],
+   [
+    "Konzentriertes Toxin",
+    "Wenn der Skorpion GIFT auf einen bereits vergifteten Gegner anwendet, kommt 1 zusätzlicher Stapel hinzu (einmal pro Fähigkeit und Ziel).",
+    "c3181009"
+   ],
+   [
+    "Bohrender Schwanz",
+    "Verfolgt NIEDERGESTRECKTE Gegner: fügt 2 Stapel GIFT zu und schiebt sie mit dem Schwanz weg, ZURÜCKGESTOSSEN.",
+    "95063628"
+   ],
+   [
+    "Toxische Detonation",
+    "Lässt das GIFT auf ALLEN Gegnern detonieren: Jeder Stapel verursacht sofort den Schaden eines vollen Giftzyklus (3 Sekunden) und wird verbraucht. Kein direkter Schaden. Das Hauptziel wird ZURÜCKGESTOSSEN.",
+    "91da7733"
+   ]
+  ],
+  "esquilo_estoquista": [
+   [
+    "Nusswurf",
+    "12 + 40 % der Macht als ERDE-Schaden; das Team erhält 3 Mana. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "47b16acd"
+   ],
+   [
+    "Vorratskammer",
+    "Mana über dem Maximum wird zu NÜSSEN (bis zu 30), die von selbst zurückkehren, wenn das Mana unter 30 % fällt.",
+    "2f1279b5"
+   ],
+   [
+    "Astsprung",
+    "Verfolgt ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als ERDE-Schaden und lässt sie NIEDERGESTRECKT zurück.",
+    "0c8415b6"
+   ],
+   [
+    "Winterfest",
+    "Verbraucht die NÜSSE: heilt das Team um 2 % der LP pro NUSS und gibt die Hälfte als Mana zurück.",
+    "e380bfa7"
+   ]
+  ],
+  "fenix_cinerea": [
+   [
+    "Glutfeder",
+    "14 + 85 % der Macht als FEUER-Schaden. Der Phönix zahlt 2 % seiner max. LP, die zu GESPEICHERTER GLUT werden. Lässt das Ziel IN DER LUFT zurück.",
+    "7a3aabea"
+   ],
+   [
+    "Aus der Asche",
+    "Einmal pro Welle wird der Phönix beim Fallen zu einem ASCHE-EI auf demselben Feld: 20 % der max. LP, doppelte Verteidigung, immun gegen Zustände und Debuffs. Bei der 3. Aktivierung des Eis wird er mit 30 % LP und voller Leiste wiedergeboren. Zerbricht das Ei, fällt er endgültig.",
+    "d3ab7386"
+   ],
+   [
+    "Doppelgesichtiger Sturzflug",
+    "Verfolgt NIEDERGESTRECKTE und auch Gegner IN DER LUFT, je einmal pro Kombo (kann an sich selbst anschließen). Gegen NIEDERGESTRECKT: 15 + 60 % der Macht als FEUER-Schaden und schleudert das Ziel hoch, IN DER LUFT. Gegen IN DER LUFT: derselbe Schaden und wirft das Ziel nieder, NIEDERGESTRECKT.",
+    "84ada5d9"
+   ],
+   [
+    "Achter Flug",
+    "Wählt IRGENDEINEN Gegner (durchbricht die Frontlinie). Der Phönix verbraucht alle LP über 1, die zu GESPEICHERTER GLUT werden, und verursacht 132 + 475 % der Macht + 2,5x die GESPEICHERTE GLUT als FEUER-Schaden (gegen einen Boss zählt die Glut halb). Danach bleibt er mit 1 LP und LEBENDER ASCHE für 2 Zyklen: keine Heilung und kein Schild. Lässt das Ziel IN DER LUFT zurück.",
+    "fa9515e2"
+   ]
+  ],
+  "formiga_rainha": [
+   [
+    "Befehl der Kolonie",
+    "18 + 55 % der Macht als FINSTERNIS-Schaden. Bei jedem 3. Basisangriff schlüpft eine ARBEITERIN auf einem leeren Feld, bevorzugt vorne in einer Reihe ohne Verteidiger (höchstens 3 lebend). Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "4a774cf3"
+   ],
+   [
+    "Kolonie",
+    "Die Königin beginnt jede Welle mit 2 ARBEITERINNEN in den ungeschütztesten Reihen. Arbeiterin: 25 % der LP der Königin, ihre Verteidigung, 80 % ihres Tempos; greift an und verfolgt selbstständig und blockiert die Reihe. Fällt eine Arbeiterin, erhält die Königin 4 % der max. LP zurück.",
+    "7b1d93d2"
+   ],
+   [
+    "Wogender Schwarm",
+    "Die Königin verfolgt ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als FINSTERNIS-Schaden und wirft sie nieder, NIEDERGESTRECKT. Jede ARBEITERIN verfolgt die NIEDERGESTRECKTEN (6 + 25 % der Macht der Königin) und lässt sie ZURÜCKGESTOSSEN zurück, je einmal pro Kombo.",
+    "c3910cb6"
+   ],
+   [
+    "Lebende Brücke",
+    "Füllt die Kolonie auf bis zu 3 ARBEITERINNEN auf. 3 Zyklen lang (LEBENDE BRÜCKE) wird jeder Treffer, den ein Verbündeter erleiden würde, gleichmäßig zwischen der Königin und den lebenden Arbeiterinnen aufgeteilt, und die Königin erhält +30 % Verteidigung.",
+    "f68f5475"
+   ]
+  ],
+  "galo_pugilista": [
+   [
+    "Provozierender Jab",
+    "22 + 77 % der Macht als LUFT-Schaden und der Hahn erhält 1 Stapel WUT. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "11e599e2"
+   ],
+   [
+    "Hahnenblut",
+    "Jedes Mal, wenn er direkten Schaden von einem Gegner erleidet, erhält er 1 Stapel WUT: +5 % Macht und +5 % Verteidigung pro Stapel, bis zu 5 Stapel (+25 %).",
+    "a6f6e854"
+   ],
+   [
+    "Konter",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 21 + 70 % der Macht als LUFT-Schaden, +10 % Schaden pro Stapel WUT, und lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "d34d4e71"
+   ],
+   [
+    "K.o.!",
+    "Ein kraftvoller Schlag gegen den gewählten Gegner: 122 + 364 % der Macht als LUFT-Schaden, +20 % Schaden pro Stapel WUT (bis zu +100 %). Verbraucht alle WUT. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "003293ca"
+   ]
+  ],
+  "gamba_fedorento": [
+   [
+    "Faulige Wolke",
+    "12 + 45 % der Macht als FINSTERNIS-Schaden und GESTANK: Das Ziel hat eine Chance von 10 %, zu verfehlen. Lässt das Ziel SCHWEBEND zurück.",
+    "b8b6d702"
+   ],
+   [
+    "Anhaltender Geruch",
+    "Ein Gegner mit GESTANK, der seine Ultimate einsetzt, erhält STILLE für 1 Zyklus (einmal pro Gegner).",
+    "5ae9ba18"
+   ],
+   [
+    "Stinkeschwanz",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als FINSTERNIS-Schaden und lässt sie SCHWEBEND zurück.",
+    "48f3ca8a"
+   ],
+   [
+    "Stinkbombe",
+    "STILLE für 2 Zyklen auf der vorderen gegnerischen Spalte.",
+    "19437780"
+   ]
+  ],
+  "garca_do_santuario": [
+   [
+    "Lotustropfen",
+    "Heilt den Verbündeten mit dem niedrigsten LP-Anteil um 30 + 40 % der Heilkraft. In ihrem Heiligtum entfernt sie zusätzlich 1 Debuff.",
+    "8f6f42f1"
+   ],
+   [
+    "Einbeinige Haltung",
+    "Wurde sie seit ihrer letzten Aktivierung nicht getroffen, wirkt ihre nächste Heilung +25 % stärker.",
+    "bd5ff08d"
+   ],
+   [
+    "Gelassener Schnabelhieb",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als WASSER-Schaden und lässt sie SCHWEBEND zurück.",
+    "ad2fa361"
+   ],
+   [
+    "Entfaltung: Lotusheiligtum",
+    "EBENE. Solange sie besteht: SICHERER TREFFER für Verbündete (Treffer verfehlen nie und Zustände ignorieren Resistenz), Verbündete regenerieren 1 % der LP pro Sekunde und Gegner erhalten −20 % Tempo. Erneuter Einsatz beendet sie in der LETZTEN BLÜTE (heilt das Team um 100 + 80 % der Heilkraft und verursacht 20 + 60 % als WASSER-Schaden an allen Gegnern, +10 % pro Zyklus, bis zu +50 %; der erste getroffene Gegner wird SCHWEBEND). Ist eine andere Ebene aktiv, kommt es zum EBENENKAMPF.",
+    "c5ba150b"
+   ]
+  ],
+  "gaviao_mergulhador": [
+   [
+    "Präziser Schnabel",
+    "Ignoriert die Frontlinie: 10 + 90 % der Macht als LUFT-Schaden und MARKIERUNG für 2 Zyklen (das Ziel erleidet 10 % mehr Schaden von jedem Angreifer).",
+    "e81a26af"
+   ],
+   [
+    "Raubtierblick",
+    "Jeder Treffer des Falken verursacht +25 % Schaden an MARKIERTEN Gegnern.",
+    "be90f8d3"
+   ],
+   [
+    "Brutaler Sturzflug",
+    "Verfolgt SCHWEBENDE Gegner: 15 + 70 % der Macht als LUFT-Schaden und wirft sie nieder, NIEDERGESTRECKT.",
+    "18234dad"
+   ],
+   [
+    "Tödlicher Sturzflug",
+    "Stürzt sich auf den gewählten Gegner (jeden, auch hinter der Frontlinie): 168 + 615 % der Macht als LUFT-Schaden. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "2a10c95a"
+   ]
+  ],
+  "golfinho_brincalhao": [
+   [
+    "Druckstrahl",
+    "Schießt einen Hochdruck-Wasserstrahl: 20 + 98 % der Macht als WASSER-Schaden.",
+    "81d8e529"
+   ],
+   [
+    "Fangen und Freilassen",
+    "Der Delfin verursacht 40 % mehr Schaden, aber seine Treffer bringen einen Gegner nie unter 1 LP: Den Rest erledigt das Team.",
+    "107fd8d9"
+   ],
+   [
+    "Gezeitensprung",
+    "Verfolgt SCHWEBENDE Gegner: 21 + 84 % der Macht als WASSER-Schaden und wirft sie nieder, NIEDERGESTRECKT.",
+    "303e35de"
+   ],
+   [
+    "Ebene: Privater Ozean",
+    "Verwandelt die Arena in einen schwebenden Ozean. Solange die Ebene besteht, erhalten WASSER-Verbündete +40 % Macht und +15 Punkte AUSWEICHEN. Erneuter Einsatz beendet die Ebene in einer OZEANEXPLOSION (Schaden an bis zu 4 Gegnern; der gewählte wird SCHWEBEND). Ist eine andere Ebene aktiv, kommt es zum EBENENKAMPF: Nach 3 Sekunden bleibt die Ebene, deren Besitzer mehr LP-Anteil hat, und die andere löst sich auf, ohne zu explodieren; die Ebene endet, wenn der Delfin fällt.",
+    "a74554c2"
+   ]
+  ],
+  "gralha_imitadora": [
+   [
+    "Kopiertes Krächzen",
+    "14 + 50 % der Macht als LUFT-Schaden. Das Ziel wird zur VORLAGE (die Krähe behält bis zu 2; die älteste fällt weg). Lässt das Ziel SCHWEBEND zurück.",
+    "e2deb042"
+   ],
+   [
+    "Repertoire",
+    "Zu Kampfbeginn wird der Verbündete vor der Krähe zur VORLAGE.",
+    "1fe7cff8"
+   ],
+   [
+    "Nachgeahmter Sturzflug",
+    "Verfolgt Gegner IN DER LUFT: 15 + 50 % der Macht als LUFT-Schaden und lässt sie SCHWEBEND zurück.",
+    "f0012239"
+   ],
+   [
+    "In fremde Haut",
+    "3 Zyklen lang wird die Krähe zur neuesten VORLAGE, Verbündeter oder Gegner: deren Element, Basisangriff, Verfolgung und Ultimate, mit 80 % ihrer Macht. LP und Verteidigung bleiben ihre eigenen. Die kopierte Ultimate wird einmal kostenlos ausgelöst; danach wird die Krähe wieder normal. Kann keinen Legendären und keinen Boss kopieren.",
+    "26c02229"
+   ]
+  ],
+  "grilo_bardo": [
+   [
+    "Schriller Ton",
+    "14 + 50 % der Macht als LUFT-Schaden und gibt einem Verbündeten, der ihn noch nicht erhalten hat, +8 % Tempo bis Kampfende (jeder Verbündete erhält ihn einmal). Lässt das Ziel SCHWEBEND zurück.",
+    "eb9acc02"
+   ],
+   [
+    "Ansteckender Rhythmus",
+    "Beginnt den Kampf mit ANSTECKENDEM RHYTHMUS: +30 % Tempo in den ersten 3 Zyklen.",
+    "5786a131"
+   ],
+   [
+    "Harmonischer Sprung",
+    "Verfolgt ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als LUFT-Schaden und lässt sie SCHWEBEND zurück.",
+    "b94a77e5"
+   ],
+   [
+    "Sturmsinfonie",
+    "Alle Verbündeten erhalten +25 % Tempo für 3 Zyklen.",
+    "31b72053"
+   ]
+  ],
+  "javali_ferrabras": [
+   [
+    "Gezackter Hauer",
+    "18 + 60 % der Macht als ERDE-Schaden und fügt MARKIERUNG für 2 Zyklen zu: Das Ziel erleidet 10 % mehr Schaden von jedem Angreifer. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "7a07138a"
+   ],
+   [
+    "Dickschädel",
+    "Jedes Mal, wenn er Schaden durch einen gegnerischen Angriff erleidet, erhält er DICKSCHÄDEL: +6 % Verteidigung pro Stapel, bis zu 5 Stapel (+30 %), bis Kampfende.",
+    "40c2ee66"
+   ],
+   [
+    "Wilder Ansturm",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als ERDE-Schaden und stößt sie zurück, ZURÜCKGESTOSSEN.",
+    "68c744ed"
+   ],
+   [
+    "Wutausbruch",
+    "47 + 130 % der Macht als ERDE-Schaden am gewählten Gegner und verspottet ihn für 3 Zyklen (VERSPOTTET): Solange der Keiler steht, gehen alle seine Einzelzieltreffer auf den Keiler. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "dc5a5e39"
+   ]
+  ],
+  "lemure_sonambulo": [
+   [
+    "Liedchen",
+    "Verursacht keinen Schaden: heilt den am stärksten verwundeten Verbündeten um 25 + 35 % der Heilkraft.",
+    "65b23338"
+   ],
+   [
+    "Mondaugen",
+    "Beginnt ein Gegner, seine Ultimate zu wirken, erhält das Team 8 Mana.",
+    "17d34bcd"
+   ],
+   [
+    "Nachtsprung",
+    "Verfolgt Gegner IN DER LUFT: 15 + 50 % der Macht als FINSTERNIS-Schaden und lässt sie NIEDERGESTRECKT zurück.",
+    "2808ef65"
+   ],
+   [
+    "Wiegenlied-Flüstern",
+    "UNTERBRECHUNG am gewählten Gegner, mit kurzer Wirkzeit. Wirkt er gerade seine Ultimate: bricht sie ab, STILLE für 2 Zyklen, und die Hälfte des ausgegebenen Manas geht an das Team des Lemuren. Sonst: nur 16 + 50 % der Macht als FINSTERNIS-Schaden. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "73dafe91"
+   ]
+  ],
+  "lince_das_brasas": [
+   [
+    "Flammenkralle",
+    "14 + 80 % der Macht als FEUER-Schaden und VERBRENNUNG.",
+    "890c9ac9"
+   ],
+   [
+    "Rauchjäger",
+    "+6 % verursachter Schaden pro Gegner mit VERBRENNUNG (bis zu 4).",
+    "5031e222"
+   ],
+   [
+    "Katzensprung",
+    "Verfolgt SCHWEBENDE Gegner: 15 + 50 % der Macht als FEUER-Schaden und lässt sie ZURÜCKGESTOSSEN zurück.",
+    "9b28f597"
+   ],
+   [
+    "Brandsprung",
+    "Springt auf einen beliebigen Gegner (durchbricht die Linie): 45 + 125 % der Macht als FEUER-Schaden und VERBRENNUNG. Streckt er das Ziel nieder, springt er noch einmal auf den Gegner mit den wenigsten LP. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "ab964f88"
+   ]
+  ],
+  "louva_a_deus_ceifador": [
+   [
+    "Geduldige Sense",
+    "12 + 80 % der Macht als LUFT-Schaden. Gegen jemanden, der gerade wirkt: +50 % Schaden.",
+    "161e6bf4"
+   ],
+   [
+    "Facettenaugen",
+    "Beginnt ein Gegner, eine Ultimate zu wirken, erhält die Gottesanbeterin +30 % Tempo, bis sie ausgelöst oder abgebrochen wird.",
+    "05c1c920"
+   ],
+   [
+    "Gefalteter Hieb",
+    "Verfolgt SCHWEBENDE Gegner: 15 + 60 % der Macht als LUFT-Schaden und lässt sie NIEDERGESTRECKT zurück.",
+    "8951d9b0"
+   ],
+   [
+    "Präventivschnitt",
+    "UNTERBRECHUNG an einem beliebigen Gegner (durchbricht die Linie), mit kurzer Wirkzeit. Wirkt das Ziel gerade seine Ultimate: bricht das Wirken ab (sein Mana wird nicht erstattet), verursacht doppelten Schaden und STILLE für 1 Zyklus. Sonst: nur 39 + 125 % der Macht als LUFT-Schaden. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "c215ce48"
+   ]
+  ],
+  "mariposa_noturna": [
+   [
+    "Flügelstaub",
+    "Heilt den am stärksten verwundeten Verbündeten um 20 + 30 % der Heilkraft und gibt ihm +10 AUSWEICHEN für 1 Zyklus.",
+    "2e454100"
+   ],
+   [
+    "Augenflügel",
+    "Verbündete erhalten +8 AUSWEICHEN.",
+    "fd9c80be"
+   ],
+   [
+    "Unsteter Flug",
+    "Verfolgt Gegner IN DER LUFT: 15 + 50 % der Macht als FINSTERNIS-Schaden und lässt sie SCHWEBEND zurück.",
+    "ab860f63"
+   ],
+   [
+    "Schlafstaub",
+    "STILLE für 2 Zyklen auf dem schnellsten Gegner und +15 AUSWEICHEN für alle Verbündeten für 2 Zyklen.",
+    "592bd190"
+   ]
+  ],
+  "morcego_abafador": [
+   [
+    "Störendes Echo",
+    "14 + 50 % der Macht als LUFT-Schaden und senkt das Tempo des Ziels um 10 % für 2 Zyklen. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "46a27d8b"
+   ],
+   [
+    "Unterbrochene Frequenz",
+    "Jedes Mal, wenn ein Gegner seine Ultimate einsetzt, 30 % Chance, ihm STILLE für 2 Zyklen zu geben.",
+    "c00ddf8e"
+   ],
+   [
+    "Nächtlicher Sturzflug",
+    "Verfolgt Gegner IN DER LUFT: 15 + 50 % der Macht als LUFT-Schaden und wirft sie nieder, NIEDERGESTRECKT.",
+    "f883692d"
+   ],
+   [
+    "Zone der Stille",
+    "Sendet eine Frequenz aus, die ALLEN Gegnern STILLE für 2 Zyklen gibt.",
+    "f4be112d"
+   ]
+  ],
+  "ourico_abissal": [
+   [
+    "Loser Stachel",
+    "16 + 55 % der Macht als FINSTERNIS-Schaden und STACHEL: Der nächste Treffer des Ziels verursacht 15 % weniger. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "e7042f71"
+   ],
+   [
+    "Gesträubte Rüstung",
+    "Unter 50 % LP erleidet er 40 % weniger Schaden durch Ultimates.",
+    "0bc2e7ea"
+   ],
+   [
+    "Stachelrolle",
+    "Verfolgt Gegner IN DER LUFT: 15 + 50 % der Macht als FINSTERNIS-Schaden und lässt sie NIEDERGESTRECKT zurück.",
+    "ee3b0faf"
+   ],
+   [
+    "Stachelkugel",
+    "UNTERBRECHUNG am gewählten Gegner, mit kurzer Wirkzeit. Wirkt er gerade seine Ultimate: bricht das Wirken ab und STILLE für 2 Zyklen. Sonst: nur 28 + 70 % der Macht als FINSTERNIS-Schaden. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "42a4ba26"
+   ]
+  ],
+  "pangolim_inviolavel": [
+   [
+    "Schuppenrolle",
+    "18 + 55 % der Macht als LICHT-Schaden, +8 % Schaden pro SCHUPPE. Lässt das Ziel IN DER LUFT zurück.",
+    "d6351a73"
+   ],
+   [
+    "Heilige Schuppen",
+    "Immun gegen alle Debuffs (Gift, Verbrennung, Blutung, Stille, Bewegungsunfähig, Erschöpfung, Last, Markierung, Verspottet, Verwirrt...). Jeder geblockte Debuff wird zu 1 SCHUPPE (bis zu 5). Nachteil: erhält 25 % weniger Heilung.",
+    "cf870b25"
+   ],
+   [
+    "Himmlische Rolle",
+    "Verfolgt ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als LICHT-Schaden und lässt sie IN DER LUFT zurück.",
+    "7b47e9c7"
+   ],
+   [
+    "Schuppenwall",
+    "Verbraucht die SCHUPPEN. Verbündete in derselben Reihe werden für 1 Zyklus + 1 pro SCHUPPE (bis zu 3) immun gegen Debuffs, und das Schuppentier erhält einen SCHILD von 6 % der LP pro SCHUPPE.",
+    "ce30f168"
+   ]
+  ],
+  "pavao_ilusionista": [
+   [
+    "Spiegelfeder",
+    "31 + 119 % der Macht als LICHT-Schaden und erschafft ein SPIEGELBILD auf einem leeren Feld des eigenen Rasters (höchstens 1 durch die Feder). Gegnerische Basisangriffe können das SPIEGELBILD treffen, das ohne Schaden verschwindet. Lässt das Ziel IN DER LUFT zurück.",
+    "d8990a67"
+   ],
+   [
+    "Falsche Augen",
+    "Solange der Pfau lebt, ziehen SPIEGELBILDER auch gegnerische Verfolgungen und Einzelziel-Ultimates an, nicht nur Basisangriffe.",
+    "8c5314bd"
+   ],
+   [
+    "Chorschnabel",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 21 + 70 % der Macht als LICHT-Schaden und wirft sie hoch, IN DER LUFT.",
+    "661c4ea3"
+   ],
+   [
+    "Spiegelparade",
+    "Erschafft 2 SPIEGELBILDER auf leeren Feldern des eigenen Rasters. Sie bleiben, bis sie getroffen werden.",
+    "9525c16d"
+   ]
+  ],
+  "pinguim_enfermeiro": [
+   [
+    "Kalte Kompresse",
+    "Heilt den am stärksten verwundeten Verbündeten um 40 + 55 % der Heilkraft.",
+    "851b0602"
+   ],
+   [
+    "Rutschpartie",
+    "Heilt er einen Verbündeten unter 30 % LP, erhält dieser einen SCHILD von 5 % der LP.",
+    "3ab9c65e"
+   ],
+   [
+    "Bauchrutscher",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als WASSER-Schaden und lässt sie IN DER LUFT zurück.",
+    "e58f2f72"
+   ],
+   [
+    "Iglu",
+    "SCHILD von 15 % der LP für die Verbündeten in der Reihe des Pinguins für 2 Zyklen und entfernt ihre VERBRENNUNG.",
+    "33d66a5a"
+   ]
+  ],
+  "polvo_relojoeiro": [
+   [
+    "Tick-Tack",
+    "14 + 50 % der Macht als WASSER-Schaden. Das Ziel erhält ein ECHO: 3 Sekunden später wiederholt sich der Treffer von selbst mit 50 % des Schadens. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "b64df6b5"
+   ],
+   [
+    "Gestohlene Sekunde",
+    "Einmal pro Kampf, wenn ein Verbündeter einen tödlichen Treffer erleiden würde, wird seine Zeit um 3 Sekunden zurückgedreht: LP, Schild, Debuffs und Aktionsleiste werden wie vor 3 s.",
+    "1f3741b8"
+   ],
+   [
+    "Rückläufiger Zeiger",
+    "Verfolgt SCHWEBENDE Gegner: 15 + 50 % der Macht als WASSER-Schaden und lässt sie ZURÜCKGESTOSSEN zurück. Der letzte Verbündete, der in dieser Kombo verfolgt hat, darf erneut verfolgen (einmal pro Kombo).",
+    "e20100fc"
+   ],
+   [
+    "Tote Stunde",
+    "Hält die Zeit des gegnerischen Teams 4 Sekunden lang an (2,5 s gegen einen Boss): Aktionsleiste, Schaden über Zeit, Zustandsdauer, Mana und Unterbrechung frieren ein (ZEIT ANGEHALTEN). Der ihnen zugefügte Schaden wird gespeichert und trifft auf einmal, +20 %, wenn die Zeit weiterläuft. Während der Toten Stunde fällt niemand.",
+    "2ba747c3"
+   ]
+  ],
+  "raposa_nove_planos": [
+   [
+    "Leuchtköder",
+    "12 + 45 % der Macht als LICHT-Schaden und KÖDER für 2 Zyklen: Der erste Verbündete, der das Ziel trifft, erhält 5 % der max. LP zurück. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "9dfda15d"
+   ],
+   [
+    "Alles nach Plan",
+    "Zu Kampfbeginn entwirft die Füchsin einen 3-stufigen PLAN: Jede Stufe ist ein Ziel (eine Kombo mit 2 Verfolgungen, einen Gegner besiegen, 3 Treffer mit Elementvorteil...). Stufe 1: +20 Mana. Stufe 2: 15 % SCHILD und entfernt 1 Debuff von jedem Verbündeten. Stufe 3: Alle Verbündeten handeln sofort und die nächste Ultimate jedes Einzelnen kostet kein Mana. Danach beginnt ein neuer, schwierigerer Plan.",
+    "3f7dc688"
+   ],
+   [
+    "Vorhergesehene Falle",
+    "Verfolgt NIEDERGESTRECKTE oder ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als LICHT-Schaden und wendet den Zustand an, der die MEISTEN Verfolgungen für Verbündete öffnet, die in dieser Kombo noch nicht verfolgt haben (Gleichstand: der des Verbündeten mit der meisten Macht).",
+    "ef44a040"
+   ],
+   [
+    "Verrückter Plan",
+    "Schließt die aktuelle Stufe des PLANS sofort ab, samt Belohnung. Die nächste Stufe wird aus 3 Zielen gewählt: dem mit der höchsten Erfolgsaussicht.",
+    "2f4597c0"
+   ]
+  ],
+  "rinoceronte_implacavel": [
+   [
+    "Hornansturm",
+    "Stürmt durch die ganze Reihe: 14 + 45 % der Macht als ERDE-Schaden an ALLEN Gegnern der Reihe, von vorne nach hinten.",
+    "4960125a"
+   ],
+   [
+    "Undurchdringliche Haut",
+    "Immun gegen Verfolgungen: nie NIEDERGESTRECKT, IN DER LUFT, SCHWEBEND oder ZURÜCKGESTOSSEN, daher erreicht ihn keine Kombo.",
+    "9cae5894"
+   ],
+   [
+    "Hammerschlag",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als ERDE-Schaden und hält sie am Boden, NIEDERGESTRECKT.",
+    "eeed040a"
+   ],
+   [
+    "Betäubendes Stampfen",
+    "28 + 70 % der Macht als ERDE-Schaden am gewählten Gegner, der NIEDERGESTRECKT und für 1 Zyklus BEWEGUNGSUNFÄHIG wird.",
+    "bc8a0309"
+   ]
+  ],
+  "salamandra_incendiaria": [
+   [
+    "Flammenzunge",
+    "Ein Feuerpeitschenhieb: 10 + 90 % der Macht als FEUER-Schaden und VERBRENNUNG.",
+    "6a3d98e5"
+   ],
+   [
+    "Vulkanblut",
+    "Jeder Treffer des Salamanders verursacht +25 % Schaden an BRENNENDEN Gegnern.",
+    "bfa23946"
+   ],
+   [
+    "Glutsprung",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 70 % der Macht als FEUER-Schaden und schleudert sie weg, ZURÜCKGESTOSSEN.",
+    "079e03a7"
+   ],
+   [
+    "Brennende Eruption",
+    "Der Boden bricht unter ALLEN Gegnern aus: 119 + 330 % der Macht als FEUER-Schaden und VERBRENNUNG. Das Hauptziel wird ZURÜCKGESTOSSEN.",
+    "756f7f14"
+   ]
+  ],
+  "sapo_pestilento": [
+   [
+    "Klebrige Zunge",
+    "20 + 70 % der Macht als FINSTERNIS-Schaden und 2 FLIEGEN.",
+    "1a45fcb9"
+   ],
+   [
+    "Wachsende Plage",
+    "FLIEGEN auf Gegnern: Bei 1 nichts weiter. Bei 2 bis 4 erhält das Ziel −15 % Verteidigung. Bei 5 zusätzlich ERSCHÖPFUNG.",
+    "47dee1eb"
+   ],
+   [
+    "Pestsprung",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 21 + 70 % der Macht als FINSTERNIS-Schaden und lässt sie IN DER LUFT zurück. Dazu 1 FLIEGE.",
+    "a4597676"
+   ],
+   [
+    "Den Schwarm verschlingen",
+    "Verbraucht die FLIEGEN des Ziels: 31 + 40 % der Macht als FINSTERNIS-Schaden pro FLIEGE (bis zu 5). Nur einsetzbar, wenn ein Gegner eine FLIEGE hat; zielt auf den Gegner mit den meisten FLIEGEN. Lässt das Ziel IN DER LUFT zurück.",
+    "56d26825"
+   ]
+  ],
+  "tartaruga_guardia": [
+   [
+    "Panzerstoß",
+    "14 + 60 % der Macht als WASSER-Schaden und schleudert das Ziel hoch: IN DER LUFT.",
+    "aec3e7b5"
+   ],
+   [
+    "Unter meinem Panzer",
+    "Jedes Mal, wenn ein Verbündeter einen direkten Treffer erleidet, übernimmt die Schildkröte 20 % dieses Schadens.",
+    "210b1c79"
+   ],
+   [
+    "Gepanzerter Ansturm",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als WASSER-Schaden und stößt sie zurück, ZURÜCKGESTOSSEN.",
+    "a3964ee9"
+   ],
+   [
+    "Uralte Zuflucht",
+    "Zieht sich 2 Zyklen lang in den Panzer zurück (URALTE ZUFLUCHT): doppelte Verteidigung (+100 %) und heilt 2 % der max. LP pro Sekunde.",
+    "a4299f0e"
+   ]
+  ],
+  "tatu_escudeiro": [
+   [
+    "Panzerhieb",
+    "18 + 60 % der Macht als ERDE-Schaden, und das Gürteltier erhält einen SCHILD von 6 % seiner eigenen LP für 2 Zyklen. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "5dc612ed"
+   ],
+   [
+    "Verstärkter Panzer",
+    "Solange es über 50 % LP hat, verdoppelt sich die Verteidigung des Gürteltiers (+100 %).",
+    "bdacd0d8"
+   ],
+   [
+    "Felsansturm",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als ERDE-Schaden und stößt sie zurück, ZURÜCKGESTOSSEN.",
+    "42da27c4"
+   ],
+   [
+    "Bauprovokation",
+    "Verspottet ALLE Gegner für 2 Zyklen (VERSPOTTET): Solange das Gürteltier steht, gehen all ihre Einzelzieltreffer auf es.",
+    "edd05f11"
+   ]
+  ],
+  "texugo_do_mel": [
+   [
+    "Grabkralle",
+    "16 + 75 % der Macht als ERDE-Schaden.",
+    "68087107"
+   ],
+   [
+    "Stur",
+    "+5 % verursachter Schaden pro Debuff auf dem Honigdachs (bis zu 5).",
+    "548d6983"
+   ],
+   [
+    "Graben",
+    "Verfolgt ZURÜCKGESTOSSENE Gegner: 15 + 50 % der Macht als ERDE-Schaden und lässt sie NIEDERGESTRECKT zurück.",
+    "df6dfdfd"
+   ],
+   [
+    "Furchtlose Wut",
+    "Entfernt alle Debuffs des Honigdachses und verursacht 61 + 185 % der Macht als ERDE-Schaden, +20 % pro entferntem Debuff. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "e6dad771"
+   ]
+  ],
+  "toupeira_escavadora": [
+   [
+    "Hinterhaltschaufel",
+    "22 + 77 % der Macht als ERDE-Schaden und schiebt das Ziel auf ein leeres Nachbarfeld, bevorzugt in eine andere Spalte. Lässt das Ziel IN DER LUFT zurück.",
+    "e1791e8f"
+   ],
+   [
+    "Instabiler Boden",
+    "Gegner, die durch die Fähigkeiten des Maulwurfs von ihrem Feld verschoben werden, verlieren ihren Spaltenbonus bis Kampfende.",
+    "91c5f864"
+   ],
+   [
+    "Unterirdisches Auftauchen",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 21 + 70 % der Macht als ERDE-Schaden und wirft sie hoch, IN DER LUFT.",
+    "d724a79a"
+   ],
+   [
+    "Brett umwerfen",
+    "42 + 126 % der Macht als ERDE-Schaden am gewählten Gegner, der das Feld mit seinem hintersten Verbündeten tauscht (ist er schon der hinterste, mit dem vordersten). Lässt das Ziel IN DER LUFT zurück.",
+    "0e7c0a3d"
+   ]
+  ],
+  "tubarao_abissal": [
+   [
+    "Tiefer Biss",
+    "Ein tiefer Biss: 10 + 90 % der Macht als WASSER-Schaden und BLUTUNG.",
+    "cbb9171a"
+   ],
+   [
+    "Blutgeruch",
+    "Jeder Treffer des Hais verursacht +25 % Schaden an BLUTENDEN Gegnern.",
+    "571fc27a"
+   ],
+   [
+    "Aufsteigender Biss",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 70 % der Macht als WASSER-Schaden und schleudert sie hoch, IN DER LUFT.",
+    "448eee0d"
+   ],
+   [
+    "Abyssischer Rausch",
+    "Drei Bisse auf den gewählten Gegner, jeder mit 36 + 105 % der Macht als WASSER-Schaden. Hat er BLUTUNG, trifft der gesamte noch ausstehende Schaden der BLUTUNG auf einmal, und die BLUTUNG endet. Lässt das Ziel IN DER LUFT zurück.",
+    "8b87e7dd"
+   ]
+  ],
+  "vaca_cozinheira": [
+   [
+    "Frische Ladung",
+    "Wirft KÄSEBRÖTCHEN zu 3 verschiedenen Verbündeten, mit zufälliger Sorte: +10 % Schaden mit Ultimate, Basisangriff oder Verfolgung, bis Kampfende (stapelbar).",
+    "5b6e2ee1"
+   ],
+   [
+    "Kochende Milch",
+    "Vor jeder Aktion der Kuh erhält ein zufälliger Gegner VERBRENNUNG.",
+    "0d427319"
+   ],
+   [
+    "Pfannenschlag",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 21 + 70 % der Macht als FEUER-Schaden und wirft sie in die Luft, SCHWEBEND.",
+    "03d2fc03"
+   ],
+   [
+    "Schnellkochtopf",
+    "Dampfstoß auf den gewählten Gegner: 49 + 140 % der Macht als FEUER-Schaden, entfernt 40 % seiner Aktionsleiste und senkt sein Tempo um 20 % für 2 Zyklen. Lässt das Ziel NIEDERGESTRECKT zurück.",
+    "3df0df42"
+   ]
+  ],
+  "vaga_lume_lanterneiro": [
+   [
+    "Sanfter Funke",
+    "10 + 40 % der Macht als FEUER-Schaden und VERBRENNUNG. Der Verbündete mit den wenigsten LP erhält 15 + 20 % der Heilkraft zurück. Lässt das Ziel ZURÜCKGESTOSSEN zurück.",
+    "2ac8beb7"
+   ],
+   [
+    "Wärmendes Licht",
+    "+5 % Teamheilung pro Gegner mit VERBRENNUNG (bis zu 4).",
+    "5c6f1813"
+   ],
+   [
+    "Streifflug",
+    "Verfolgt SCHWEBENDE Gegner: 15 + 50 % der Macht als FEUER-Schaden und lässt sie ZURÜCKGESTOSSEN zurück.",
+    "d3c7c383"
+   ],
+   [
+    "Nacht der Laternen",
+    "Verbraucht die VERBRENNUNG jedes Gegners; jede heilt alle Verbündeten um 112 + 85 % der Heilkraft.",
+    "7cb98024"
+   ]
+  ],
+  "vespa_assassina": [
+   [
+    "Stachel",
+    "12 + 80 % der Macht als LUFT-Schaden und 1 GIFT.",
+    "a848d5be"
+   ],
+   [
+    "Doppelstachel",
+    "Jeder kritische Treffer fügt +2 GIFT zu.",
+    "d4248bb2"
+   ],
+   [
+    "Streifstich",
+    "Verfolgt NIEDERGESTRECKTE Gegner: 15 + 50 % der Macht als LUFT-Schaden und lässt sie SCHWEBEND zurück.",
+    "93804571"
+   ],
+   [
+    "Wütender Schwarm",
+    "4 Stiche auf zufällige Gegner, je 12 + 35 % der Macht als LUFT-Schaden und 1 GIFT. Das Hauptziel wird SCHWEBEND.",
+    "b305c10d"
+   ]
+  ]
+ }
+}

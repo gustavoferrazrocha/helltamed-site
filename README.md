@@ -60,8 +60,11 @@ As setas ‹ › e as do teclado passam para a criatura seguinte da lista filtra
 - Dados: `dados/criaturas.json`, **gerado** a partir do jogo. Não edite à mão. Quando o balanceamento mudar:
   `node importar-do-jogo.mjs "C:\Users\goeh\Documents\Helltamed"` e depois `node gerar.mjs`.
   O script só lê o jogo (`data/characters`, `data/skills`, `data/idiomas/en.json`).
-- Texto das habilidades: pt-br usa o português do jogo; os outros 10 idiomas usam o inglês oficial do jogo
-  (os 9 idiomas só do site mostram um aviso). Rótulos da ficha ficam em `ficha.*` nos textos.
+- Texto das habilidades: pt-br e en usam o texto oficial do jogo. Os outros 9 idiomas usam a tradução do site
+  em `dados/habilidades/<idioma>.json` (formato `[nome, texto, marca]`, 4 por criatura; ainda sem revisão nativa).
+  A `marca` é um resumo do texto em inglês do jogo: se a habilidade mudar no jogo, o `gerar.mjs` avisa
+  quais traduções ficaram desatualizadas. Palavras-chave em MAIÚSCULAS (ou 【】 em zh/ja/ko) ficam destacadas.
+  Rótulos da ficha ficam em `ficha.*` nos textos.
 
 ## Adicionar um idioma
 

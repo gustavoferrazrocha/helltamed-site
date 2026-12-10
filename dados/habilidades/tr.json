@@ -1,0 +1,1083 @@
+{
+ "_aviso": "Traducao do site (sem revisao nativa) das habilidades, feita a partir do ingles do jogo. Cada item: [nome, texto, marca]. A marca e um resumo do ingles de origem: se o jogo mudar o texto, o gerar.mjs avisa que a traducao ficou desatualizada.",
+ "criaturas": {
+  "agua_viva_errante": [
+   [
+    "Lif",
+    "Gücün 12 + %45'i kadar SU hasarı ve 2 ZEHİR. Hedefi SÜZÜLEN bırakır.",
+    "fc361977"
+   ],
+   [
+    "Saydam Beden",
+    "ZEHİR taşıyan düşmanların ona yönelik vuruşları %25 ihtimalle ıskalar.",
+    "c1382762"
+   ],
+   [
+    "Yakıcı Sarılma",
+    "GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar SU hasarı verir ve onları SÜZÜLEN bırakır. Hedefte 3 veya daha fazla ZEHİR varsa 1 döngü SESSİZLİK de uygular.",
+    "87fb6dfa"
+   ],
+   [
+    "Zehirli Çiçeklenme",
+    "Tüm düşmanlara 3 ZEHİR. Zaten 5 veya daha fazla ZEHİR taşıyanlar 2 döngü SESSİZLİK alır.",
+    "d1638198"
+   ]
+  ],
+  "aranha_tecela": [
+   [
+    "Zehirli Diş",
+    "Hedefe 3 yığın ZEHİR uygular.",
+    "778e70a7"
+   ],
+   [
+    "Salgın Ağı",
+    "Örümceğin ZEHİR'i, İŞARET taşıyan düşmanlara %50 daha fazla hasar verir.",
+    "1cb8ff73"
+   ],
+   [
+    "Yükselen Ağ",
+    "HAVADA olan düşmanları takip eder: Gücün 15 + %50'si kadar KARANLIK hasarı verir ve onları havada tutar, SÜZÜLEN.",
+    "624b9292"
+   ],
+   [
+    "Bozulmuş Yuva",
+    "TÜM düşmanlara 3 yığın ZEHİR uygular.",
+    "4ae0f726"
+   ]
+  ],
+  "baiacu_inflavel": [
+   [
+    "Diken",
+    "Gücün 17 + %63'ü kadar SU hasarı ve 1 ZEHİR. Hedefi GERİ İTİLMİŞ bırakır.",
+    "cd8aa482"
+   ],
+   [
+    "Şişme",
+    "Vurulduğunda, saldırganın 2 ZEHİR alma ihtimali %30.",
+    "628db51c"
+   ],
+   [
+    "Şişkin Darbe",
+    "HAVADA olan düşmanları takip eder: Gücün 21 + %70'i kadar SU hasarı verir ve onları GERİ İTİLMİŞ bırakır.",
+    "a77779b6"
+   ],
+   [
+    "Patlama",
+    "Tüm düşmanlara Gücün 94 + %238'i kadar SU hasarı ve 3 ZEHİR. Balon Balığı canının %15'ini kaybeder. Ana hedef GERİ İTİLMİŞ kalır.",
+    "6f23281c"
+   ]
+  ],
+  "beija_flor_fulgurante": [
+   [
+    "Şimşek Gaga",
+    "Hızlı bir gagalama: Gücün 17 + %91'i kadar IŞIK hasarı, +%20 KRİTİK şansıyla. Hedefi GERİ İTİLMİŞ bırakır.",
+    "076ba062"
+   ],
+   [
+    "Kusursuz Tempo",
+    "Bir önceki Temel Saldırı ile aynı düşmana yapılan her Temel Saldırı 1 RİTİM ekler (yeni hedefe ilk saldırı da sayılır). 3 RİTİM'de bir sonraki Temel Saldırı garantili KRİTİK olur ve hepsini harcar. Hedef değiştirmek sayımı yeniden başlatır; Ultimate kullanmak sıfırlar.",
+    "d9d623e6"
+   ],
+   [
+    "Parıltılı Hamle",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 21 + %84'ü kadar IŞIK hasarı verir ve onları geri iter, GERİ İTİLMİŞ.",
+    "47a73861"
+   ],
+   [
+    "Kanatlı Hiperaktivite",
+    "Sinekkuşu tüm enerjisini salar: 3 döngü boyunca +%60 Hız.",
+    "522bf2f2"
+   ]
+  ],
+  "bisao_brasado": [
+   [
+    "Tüten Boynuz",
+    "Gücün 18 + %55'i kadar ATEŞ hasarı ve YANIK. Hedefi GERİ İTİLMİŞ bırakır.",
+    "4a3f4e24"
+   ],
+   [
+    "İç Ocak",
+    "YANIK taşıyan her düşman için +%3 Savunma (en fazla 4).",
+    "ad2b743d"
+   ],
+   [
+    "Ezme",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar ATEŞ hasarı verir ve onları GERİ İTİLMİŞ bırakır.",
+    "c8cb49a8"
+   ],
+   [
+    "Kızıl İzdiham",
+    "Hedefin tüm sırasını ezer geçer: hepsine Gücün 47 + %140'ı kadar ATEŞ hasarı ve YANIK; zaten yananlar BİTKİNLİK alır. Ana hedef GERİ İTİLMİŞ kalır.",
+    "605ef271"
+   ]
+  ],
+  "bode_do_farol": [
+   [
+    "Işıltılı Kafa Atma",
+    "Gücün 16 + %50'si kadar IŞIK hasarı, ve can yüzdesi en düşük müttefik 2 döngü boyunca kendi azami canının %5'i kadar KALKAN alır. Hedefi HAVADA bırakır.",
+    "82303fe9"
+   ],
+   [
+    "Sürü Muhafızı",
+    "Savaş başında TÜM müttefikler (Teke dahil) azami canlarının %30'u kadar, tükenene kadar süren bir KALKAN alır.",
+    "be6badd9"
+   ],
+   [
+    "Uçurum Sıçrayışı",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar IŞIK hasarı verir ve onları uçurumdan atar, HAVADA.",
+    "8a7dd841"
+   ],
+   [
+    "Korunan Sürü",
+    "Teke fener ışığını yükseltir: TÜM müttefikler 2 döngü boyunca azami canlarının %21'i kadar KALKAN alır.",
+    "bb9f8836"
+   ]
+  ],
+  "camaleao_prismatico": [
+   [
+    "Prizmatik Patlama",
+    "Bir enerji küresi: Gücün 20 + %98'i kadar hasar, ATEŞ, SU, TOPRAK, HAVA, IŞIK ve KARANLIK arasında eşit bölünür (her parça hedefin o elemente karşı avantajını ve direncini hesaba katar).",
+    "7f770677"
+   ],
+   [
+    "Element Mozaiği",
+    "Bir müttefik bir düşmana henüz kaydedilmemiş bir elementle vurduğunda, Bukalemun o elementi RENK olarak saklar (en fazla 3 farklı RENK). Her RENK +%5 verilen hasar sağlar. Bukalemunun Ultimate'i tüm RENK'leri harcar.",
+    "c719e280"
+   ],
+   [
+    "Kaleydoskop Atılışı",
+    "SÜZÜLEN düşmanları takip eder: Gücün 21 + %84'ü kadar hasar altı elemente bölünür ve hedef YERE SERİLMİŞ kalır.",
+    "16ef5189"
+   ],
+   [
+    "Prizmatik Felaket",
+    "Tek patlamada tüm elementler: TÜM düşmanlara Gücün 87 + %245'i kadar hasar, altı elemente bölünür, saklanan her RENK için +%10. RENK'leri harcar. Ana hedef YERE SERİLMİŞ kalır.",
+    "2d0bc983"
+   ]
+  ],
+  "capivara_herbalista": [
+   [
+    "Canlandırıcı Yaprak",
+    "Canı en az olan müttefike bir CANLANDIRICI YAPRAK koyar (müttefik başına en fazla 3): her yaprak saniyede azami canın %1,5'ini iyileştirir, her yeni yaprakla yenilenen 10 saniye boyunca.",
+    "e0c7a56c"
+   ],
+   [
+    "Paylaşılan Otlar",
+    "Kapibara ayakta olduğu sürece takımdaki tüm destekler (kendisi dahil) +%25 İyileştirme Gücü kazanır.",
+    "f7569738"
+   ],
+   [
+    "Sıçrayan Kök",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 21 + %70'i kadar TOPRAK hasarı verir ve onları yukarı fırlatır, HAVADA.",
+    "9478e729"
+   ],
+   [
+    "Doğa Patlaması",
+    "Seçilen müttefikteki tüm CANLANDIRICI YAPRAK'ları patlatır: yaprak başına 210 iyileştirir (210, 420 veya 630).",
+    "50fb1ac7"
+   ]
+  ],
+  "caranguejo_ermitao": [
+   [
+    "Kıskaç",
+    "Gücün 16 + %55'i kadar SU hasarı. Hedefi SÜZÜLEN bırakır.",
+    "c96ba432"
+   ],
+   [
+    "Değişen Kabuk",
+    "Savaşa canının %20'si kadar KALKAN ile başlar. Kalkan kırıldığında saldırgan GERİ İTİLMİŞ olur (bir kombo açar).",
+    "972f4200"
+   ],
+   [
+    "Akıntıdaki Kıskaç",
+    "HAVADA olan düşmanları takip eder: Gücün 15 + %50'si kadar SU hasarı verir ve onları SÜZÜLEN bırakır.",
+    "943d87ae"
+   ],
+   [
+    "Yeni Yuva",
+    "Canının %13'ü kadar KALKAN'ı yeniden kurar ve 2 döngü boyunca +%20 Savunma kazanır.",
+    "6d296791"
+   ]
+  ],
+  "carneiro_montes": [
+   [
+    "Kafa Darbesi",
+    "Gücün 25 + %77'si kadar HAVA hasarı ve GERİ İTİLMİŞ.",
+    "b4192ef0"
+   ],
+   [
+    "Kalın Yün",
+    "Koçun uyguladığı her GERİ İTİLMİŞ, canının %6'sı kadar KALKAN verir (döngü başına en fazla 3).",
+    "f4f873f6"
+   ],
+   [
+    "Dağ Hücumu",
+    "HAVADA olan düşmanları takip eder: Gücün 21 + %70'i kadar HAVA hasarı verir ve onları GERİ İTİLMİŞ bırakır.",
+    "2873036d"
+   ],
+   [
+    "Boynuz Çığı",
+    "Hedef ve sırasındaki herkes Gücün 38 + %105'i kadar HAVA hasarı alır ve YERE SERİLMİŞ olur.",
+    "aa77da21"
+   ]
+  ],
+  "cervo_pactuado": [
+   [
+    "Ortak Av",
+    "Geyik boynuzlarıyla vurur (Gücün 10 + %40'ı kadar TOPRAK hasarı) ve KURT hayattaysa Kurt aynı hedefi bir ısırıkla bitirir (Gücün 12 + %55'i). Kurt yoksa yalnızca boynuzlar.",
+    "ff1e9278"
+   ],
+   [
+    "Sürü Paktı",
+    "Geyik savaşa yoldaşı KURT ile, önündeki karede (ya da en yakın boş karede) başlar. Kurdun kendi Canı vardır (Geyiğin azami Canının %50'si), sırası yoktur ve Geyikle birlikte saldırır; kareyi tuttuğu için sırada arkasındakileri korur. Canı sıfıra inince kaybolur.",
+    "ba71c509"
+   ],
+   [
+    "Koordineli Atılış",
+    "SÜZÜLEN düşmanları takip eder: Geyik boynuzlarıyla vurur (Gücün 10 + %35'i kadar TOPRAK hasarı), KURT hayattaysa ısırır (Gücün 8 + %35'i) ve hedef YERE SERİLMİŞ kalır.",
+    "0c6cf5de"
+   ],
+   [
+    "Paktın Çağrısı",
+    "Sahada KURT yoksa yoldaşı yeniden çağırır (tam Can), Geyiğin önündeki kareye ya da en yakın boş kareye. Kurt sahadaysa ikisi seçilen düşmana birlikte vurur: Geyikten Gücün 26 + %70'i kadar TOPRAK hasarı artı Kurttan 26 + %70. Hedefi YERE SERİLMİŞ bırakır.",
+    "3065ade4"
+   ]
+  ],
+  "coruja_acolita": [
+   [
+    "Onarıcı Tüy",
+    "Can yüzdesi en düşük müttefiki İyileştirme Gücünün 35 + %40'ı kadar iyileştirir.",
+    "a1e65a41"
+   ],
+   [
+    "Kadim Bilgelik",
+    "Baykuşun her üçüncü iyileştirmesi %50 daha güçlüdür.",
+    "444e0502"
+   ],
+   [
+    "Göksel Dalış",
+    "GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar IŞIK hasarı verir ve onları havaya kaldırır, HAVADA.",
+    "e642eb4e"
+   ],
+   [
+    "Ay Kutsaması",
+    "Seçilen müttefikten TÜM zayıflatmaları kaldırır.",
+    "f610896e"
+   ]
+  ],
+  "coruja_bibliotecaria": [
+   [
+    "Bilgiyi Al",
+    "Gücün 14 + %50'si kadar HAVA hasarı verir ve düşman takımından kendi takımına 20 mana çalar. Hedefi HAVADA bırakır.",
+    "9a97d45a"
+   ],
+   [
+    "Soy",
+    "Takım savaşa +30 mana ile başlar.",
+    "2fd30ac6"
+   ],
+   [
+    "Gagalama",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar HAVA hasarı verir ve onları yukarı atar, HAVADA.",
+    "60bdf791"
+   ],
+   [
+    "Kadim Bilgi",
+    "Seçilen müttefikin Ultimate'i anında hazır olur: bekleme süresi sıfırlanır (mana yine gerekir).",
+    "7ae27fb6"
+   ]
+  ],
+  "doninha_incendiaria": [
+   [
+    "Sıcak Isırık",
+    "Gücün 20 + %70'i kadar ATEŞ hasarı ve YANIK. Hedefi HAVADA bırakır.",
+    "ae241743"
+   ],
+   [
+    "Sıçrayan Kıvılcım",
+    "Gelinciğin bir YANIK'ı bittiğinde başka bir düşmana sıçrar.",
+    "34dbe620"
+   ],
+   [
+    "Kor Sıçrayışı",
+    "GERİ İTİLMİŞ düşmanları takip eder: Gücün 21 + %70'i kadar ATEŞ hasarı verir ve onları HAVADA bırakır.",
+    "55405160"
+   ],
+   [
+    "Kor İzi",
+    "Düşmanın ön sütununa YANIK; zaten yananlar 1 döngü HAREKETSİZ kalır.",
+    "4251c26e"
+   ]
+  ],
+  "dragao_de_komodo": [
+   [
+    "Mikroplu Isırık",
+    "Gücün 16 + %50'si kadar TOPRAK hasarı ve 2 ZEHİR. Hedefi YERE SERİLMİŞ bırakır.",
+    "8e60888d"
+   ],
+   [
+    "Kokuşmuş Salya",
+    "ZEHİR taşıyan düşmanlar Komodo'ya %10 daha az hasar verir.",
+    "28cd59ef"
+   ],
+   [
+    "Alçak Darbe",
+    "SÜZÜLEN düşmanları takip eder: Gücün 15 + %50'si kadar TOPRAK hasarı verir ve onları YERE SERİLMİŞ bırakır.",
+    "e18bab68"
+   ],
+   [
+    "Sabırlı Darbe",
+    "Gücün 84 + %225'i kadar TOPRAK hasarı ve 3 ZEHİR. Komodo, hedefteki her ZEHİR yükü için azami canının %3'ünü iyileştirir. Hedefi YERE SERİLMİŞ bırakır.",
+    "74a77b57"
+   ]
+  ],
+  "escorpiao_necrosante": [
+   [
+    "Enjektör İğne",
+    "Düşmana doğrudan hasar vermeden 2 yığın ZEHİR enjekte eder.",
+    "45a43213"
+   ],
+   [
+    "Yoğun Toksin",
+    "Akrep zaten zehirli bir düşmana ZEHİR uyguladığında 1 yığın fazladan girer (her hedefte yetenek başına bir kez).",
+    "c3181009"
+   ],
+   [
+    "Delici Kuyruk",
+    "YERE SERİLMİŞ düşmanları takip eder: 2 yığın ZEHİR uygular ve onları kuyruğuyla iter, GERİ İTİLMİŞ.",
+    "95063628"
+   ],
+   [
+    "Zehirli Patlatma",
+    "TÜM düşmanlardaki ZEHİR'i patlatır: her yığın tam bir zehir döngüsünün (3 saniye) hasarını hemen verir ve tükenir. Doğrudan hasar yok. Ana hedef GERİ İTİLMİŞ kalır.",
+    "91da7733"
+   ]
+  ],
+  "esquilo_estoquista": [
+   [
+    "Fırlatılan Ceviz",
+    "Gücün 12 + %40'ı kadar TOPRAK hasarı; takım 3 mana kazanır. Hedefi YERE SERİLMİŞ bırakır.",
+    "47b16acd"
+   ],
+   [
+    "Kiler",
+    "Azami değeri aşacak mana CEVİZ'e dönüşür (en fazla 30); mana %30'un altına düşünce kendiliğinden geri gelir.",
+    "2f1279b5"
+   ],
+   [
+    "Dal Sıçrayışı",
+    "GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar TOPRAK hasarı verir ve onları YERE SERİLMİŞ bırakır.",
+    "0c8415b6"
+   ],
+   [
+    "Kış Ziyafeti",
+    "CEVİZ'leri harcar: her CEVİZ için takımı canının %2'si kadar iyileştirir ve yarısını mana olarak geri verir.",
+    "e380bfa7"
+   ]
+  ],
+  "fenix_cinerea": [
+   [
+    "Kor Tüy",
+    "Gücün 14 + %85'i kadar ATEŞ hasarı. Anka azami canının %2'sini öder, bu SAKLI KOR'a dönüşür. Hedefi HAVADA bırakır.",
+    "7a3aabea"
+   ],
+   [
+    "Küllerden Doğuş",
+    "Dalga başına bir kez, düştüğünde Anka aynı karede bir KÜL YUMURTASI'na dönüşür: azami canın %20'si, iki kat Savunma, durumlara ve zayıflatmalara bağışık. Yumurtanın 3. etkinleşmesinde canının %30'u ve dolu barla yeniden doğar. Yumurta kırılırsa kalıcı olarak düşer.",
+    "d3ab7386"
+   ],
+   [
+    "Çift Yüzlü Alçak Uçuş",
+    "YERE SERİLMİŞ ve ayrıca HAVADA olan düşmanları, kombo başına her biri bir kez takip eder (kendisine zincirlenebilir). YERE SERİLMİŞ'e karşı: Gücün 15 + %60'ı kadar ATEŞ hasarı ve hedefi fırlatır, HAVADA. HAVADA'ya karşı: aynı hasar ve hedefi yere indirir, YERE SERİLMİŞ.",
+    "84ada5d9"
+   ],
+   [
+    "Sekizinci Uçuş",
+    "HERHANGİ bir düşmanı seçer (ön hattı deler). Anka 1'in üstündeki tüm canını tüketir, bu SAKLI KOR'a dönüşür, ve Gücün 132 + %475'i + 2,5x SAKLI KOR kadar ATEŞ hasarı verir (Boss'a karşı kor yarı değerdedir). Ardından 2 döngü boyunca 1 can ve CANLI KÜL ile kalır: iyileştirme ve kalkan almaz. Hedefi HAVADA bırakır.",
+    "fa9515e2"
+   ]
+  ],
+  "formiga_rainha": [
+   [
+    "Koloni Emri",
+    "Gücün 18 + %55'i kadar KARANLIK hasarı. Her 3. Temel Saldırıda boş bir karede bir İŞÇİ doğar, tercihen savunucusu olmayan bir sıranın Önünde (en fazla 3 canlı). Hedefi YERE SERİLMİŞ bırakır.",
+    "4a774cf3"
+   ],
+   [
+    "Koloni",
+    "Kraliçe her dalgaya en açık sıralarda 2 İŞÇİ ile başlar. İşçi: Kraliçenin canının %25'i, onun Savunması, Hızının %80'i; kendi başına saldırır ve takip eder, sırayı tutar. Bir İşçi düştüğünde Kraliçe azami canının %4'ünü geri kazanır.",
+    "7b1d93d2"
+   ],
+   [
+    "Kaynaşan Sürü",
+    "Kraliçe GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar KARANLIK hasarı verir ve onları yere indirir, YERE SERİLMİŞ. Her İŞÇİ YERE SERİLMİŞ olanları takip eder (Kraliçenin Gücünün 6 + %25'i) ve onları GERİ İTİLMİŞ bırakır, kombo başına her biri bir kez.",
+    "c3910cb6"
+   ],
+   [
+    "Canlı Köprü",
+    "Koloniyi 3 İŞÇİ'ye kadar doldurur. 3 döngü boyunca (CANLI KÖPRÜ), bir müttefikin alacağı her darbe Kraliçe ile canlı İşçiler arasında eşit bölünür ve Kraliçe +%30 Savunma kazanır.",
+    "f68f5475"
+   ]
+  ],
+  "galo_pugilista": [
+   [
+    "Kışkırtan Jab",
+    "Gücün 22 + %77'si kadar HAVA hasarı ve Horoz 1 yığın ÖFKE kazanır. Hedefi GERİ İTİLMİŞ bırakır.",
+    "11e599e2"
+   ],
+   [
+    "Horoz Kanı",
+    "Bir düşmandan doğrudan hasar aldığında 1 yığın ÖFKE kazanır: yığın başına +%5 Güç ve +%5 Savunma, en fazla 5 yığın (+%25).",
+    "a6f6e854"
+   ],
+   [
+    "Karşı Yumruk",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 21 + %70'i kadar HAVA hasarı, ÖFKE yığını başına +%10 hasar, ve hedefi GERİ İTİLMİŞ bırakır.",
+    "d34d4e71"
+   ],
+   [
+    "Nakavt!",
+    "Seçilen düşmana güçlü bir yumruk: Gücün 122 + %364'ü kadar HAVA hasarı, ÖFKE yığını başına +%20 hasar (en fazla +%100). Tüm ÖFKE'yi tüketir. Hedefi GERİ İTİLMİŞ bırakır.",
+    "003293ca"
+   ]
+  ],
+  "gamba_fedorento": [
+   [
+    "Pis Bulut",
+    "Gücün 12 + %45'i kadar KARANLIK hasarı ve KOKU: hedefin ıskalama ihtimali %10. Hedefi SÜZÜLEN bırakır.",
+    "b8b6d702"
+   ],
+   [
+    "Kalıcı Koku",
+    "KOKU taşıyan ve Ultimate'ini kullanan bir düşman 1 döngü SESSİZLİK alır (düşman başına bir kez).",
+    "5ae9ba18"
+   ],
+   [
+    "Kokulu Kuyruk",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar KARANLIK hasarı verir ve onları SÜZÜLEN bırakır.",
+    "48f3ca8a"
+   ],
+   [
+    "Koku Bombası",
+    "Düşmanın ön sütununa 2 döngü SESSİZLİK.",
+    "19437780"
+   ]
+  ],
+  "garca_do_santuario": [
+   [
+    "Nilüfer Damlası",
+    "Can yüzdesi en düşük müttefiki İyileştirme Gücünün 30 + %40'ı kadar iyileştirir. Kendi Tapınağı içinde ayrıca 1 zayıflatmayı temizler.",
+    "8f6f42f1"
+   ],
+   [
+    "Tek Ayak Duruşu",
+    "Son etkinleşmesinden beri vurulmadıysa bir sonraki iyileştirmesi +%25 verir.",
+    "bd5ff08d"
+   ],
+   [
+    "Dingin Gagalama",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar SU hasarı verir ve onları SÜZÜLEN bırakır.",
+    "ad2fa361"
+   ],
+   [
+    "Genişleme: Nilüfer Tapınağı",
+    "DÜZLEM. Sürdüğü müddetçe: müttefiklere KESİN İSABET (vuruşlar asla ıskalamaz ve durumlar Direnci yok sayar), müttefikler saniyede canlarının %1'ini yeniler ve düşmanlar −%20 Hız alır. Yeniden kullanmak onu SON ÇİÇEKLENME ile bitirir (takımı İyileştirme Gücünün 100 + %80'i kadar iyileştirir ve tüm düşmanlara 20 + %60 SU hasarı verir, döngü başına +%10, en fazla +%50; ilk vurulan düşman SÜZÜLEN kalır). Başka bir Düzlem etkinse DÜZLEM ÇATIŞMASI başlar.",
+    "c5ba150b"
+   ]
+  ],
+  "gaviao_mergulhador": [
+   [
+    "İsabetli Gaga",
+    "Ön hattı yok sayar: Gücün 10 + %90'ı kadar HAVA hasarı ve 2 döngü İŞARET (hedef her saldırgandan %10 fazla hasar alır).",
+    "e81a26af"
+   ],
+   [
+    "Avcı Bakışı",
+    "Şahinin her vuruşu İŞARETLİ düşmanlara +%25 hasar verir.",
+    "be90f8d3"
+   ],
+   [
+    "Vahşi Alçak Uçuş",
+    "SÜZÜLEN düşmanları takip eder: Gücün 15 + %70'i kadar HAVA hasarı verir ve onları yere indirir, YERE SERİLMİŞ.",
+    "18234dad"
+   ],
+   [
+    "Ölümcül Dalış",
+    "Seçilen düşmanın üstüne dalar (herhangi biri, ön hattın arkasındakiler bile): Gücün 168 + %615'i kadar HAVA hasarı. Hedefi YERE SERİLMİŞ bırakır.",
+    "2a10c95a"
+   ]
+  ],
+  "golfinho_brincalhao": [
+   [
+    "Basınçlı Fıskiye",
+    "Yüksek basınçlı bir su fıskiyesi fırlatır: Gücün 20 + %98'i kadar SU hasarı.",
+    "81d8e529"
+   ],
+   [
+    "Yakala ve Bırak",
+    "Yunus %40 daha fazla hasar verir, ama vuruşları bir düşmanı asla 1 Canın altına indirmez: işi takımın geri kalanı bitirir.",
+    "107fd8d9"
+   ],
+   [
+    "Gelgit Sıçrayışı",
+    "SÜZÜLEN düşmanları takip eder: Gücün 21 + %84'ü kadar SU hasarı verir ve onları yere indirir, YERE SERİLMİŞ.",
+    "303e35de"
+   ],
+   [
+    "Düzlem: Özel Okyanus",
+    "Arenayı asılı bir okyanusa çevirir. Düzlem sürdükçe SU müttefikleri +%40 Güç ve +15 puan KAÇINMA kazanır. Yeniden kullanmak Düzlemi bir OKYANUS PATLAMASI ile bitirir (en fazla 4 düşmana hasar; seçilen SÜZÜLEN kalır). Başka bir Düzlem etkinse DÜZLEM ÇATIŞMASI başlar: 3 saniye sonra sahibinin can yüzdesi yüksek olan Düzlem kalır, diğeri patlamadan dağılır; Yunus düşerse Düzlem biter.",
+    "a74554c2"
+   ]
+  ],
+  "gralha_imitadora": [
+   [
+    "Kopya Gaklama",
+    "Gücün 14 + %50'si kadar HAVA hasarı. Hedef bir KALIP olur (Karga en fazla 2 tutar; en eskisi çıkar). Hedefi SÜZÜLEN bırakır.",
+    "e2deb042"
+   ],
+   [
+    "Repertuvar",
+    "Savaş başında Karganın önündeki müttefik bir KALIP olur.",
+    "1fe7cff8"
+   ],
+   [
+    "Taklit Dalış",
+    "HAVADA olan düşmanları takip eder: Gücün 15 + %50'si kadar HAVA hasarı verir ve onları SÜZÜLEN bırakır.",
+    "f0012239"
+   ],
+   [
+    "Deriyi Giy",
+    "3 döngü boyunca Karga en son KALIP'a dönüşür, müttefik ya da düşman: onun elementi, Temel Saldırısı, Takibi ve Ultimate'i, Gücünün %80'iyle. Can ve Savunma kendisinin kalır. Kopyalanan Ultimate bir kez bedelsiz patlar; sonra Karga normale döner. Efsanevi ya da Boss kopyalayamaz.",
+    "26c02229"
+   ]
+  ],
+  "grilo_bardo": [
+   [
+    "Tiz Nota",
+    "Gücün 14 + %50'si kadar HAVA hasarı verir ve henüz almamış bir müttefike savaş sonuna kadar +%8 Hız verir (her müttefik bir kez alır). Hedefi SÜZÜLEN bırakır.",
+    "eb9acc02"
+   ],
+   [
+    "Bulaşıcı Ritim",
+    "Savaşa BULAŞICI RİTİM ile başlar: ilk 3 döngü boyunca +%30 Hız.",
+    "5786a131"
+   ],
+   [
+    "Ahenkli Sıçrayış",
+    "GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar HAVA hasarı verir ve onları SÜZÜLEN bırakır.",
+    "b94a77e5"
+   ],
+   [
+    "Fırtına Senfonisi",
+    "Tüm müttefikler 3 döngü boyunca +%25 Hız kazanır.",
+    "31b72053"
+   ]
+  ],
+  "javali_ferrabras": [
+   [
+    "Tırtıklı Diş",
+    "Gücün 18 + %60'ı kadar TOPRAK hasarı ve 2 döngü İŞARET uygular: hedef her saldırgandan %10 fazla hasar alır. Hedefi YERE SERİLMİŞ bırakır.",
+    "7a07138a"
+   ],
+   [
+    "Dik Kafa",
+    "Bir düşman saldırısından her hasar aldığında DİK KAFA kazanır: yığın başına +%6 Savunma, en fazla 5 yığın (+%30), savaş sonuna kadar.",
+    "40c2ee66"
+   ],
+   [
+    "Vahşi Hücum",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar TOPRAK hasarı verir ve onları geri iter, GERİ İTİLMİŞ.",
+    "68c744ed"
+   ],
+   [
+    "Öfke Patlaması",
+    "Seçilen düşmana Gücün 47 + %130'u kadar TOPRAK hasarı verir ve onu 3 döngü kışkırtır (KIŞKIRTILMIŞ): Yaban Domuzu ayakta oldukça tüm tek hedefli vuruşları Yaban Domuzuna gider. Hedefi YERE SERİLMİŞ bırakır.",
+    "dc5a5e39"
+   ]
+  ],
+  "lemure_sonambulo": [
+   [
+    "Ninni Şarkısı",
+    "Hasar vermez: en yaralı müttefiki İyileştirme Gücünün 25 + %35'i kadar iyileştirir.",
+    "65b23338"
+   ],
+   [
+    "Ay Gözler",
+    "Bir düşman Ultimate'ini kullanmaya başladığında takım 8 mana kazanır.",
+    "17d34bcd"
+   ],
+   [
+    "Gece Sıçrayışı",
+    "HAVADA olan düşmanları takip eder: Gücün 15 + %50'si kadar KARANLIK hasarı verir ve onları YERE SERİLMİŞ bırakır.",
+    "2808ef65"
+   ],
+   [
+    "Ninni Fısıltısı",
+    "Seçilen düşmana kısa bir hazırlıkla KESİNTİ. Ultimate'ini hazırlıyorsa: keser, 2 döngü SESSİZLİK ve harcadığı mananın yarısı Lemurun takımına geçer. Değilse: yalnızca Gücün 16 + %50'si kadar KARANLIK hasarı. Hedefi YERE SERİLMİŞ bırakır.",
+    "73dafe91"
+   ]
+  ],
+  "lince_das_brasas": [
+   [
+    "Alevli Pençe",
+    "Gücün 14 + %80'i kadar ATEŞ hasarı ve YANIK.",
+    "890c9ac9"
+   ],
+   [
+    "Duman Avcısı",
+    "YANIK taşıyan her düşman için +%6 verilen hasar (en fazla 4).",
+    "5031e222"
+   ],
+   [
+    "Kedi Atılışı",
+    "SÜZÜLEN düşmanları takip eder: Gücün 15 + %50'si kadar ATEŞ hasarı verir ve onları GERİ İTİLMİŞ bırakır.",
+    "9b28f597"
+   ],
+   [
+    "Kundakçı Sıçrayış",
+    "Herhangi bir düşmanın üstüne atılır (hattı deler): Gücün 45 + %125'i kadar ATEŞ hasarı ve YANIK. Hedefi düşürürse, canı en az olan düşmana bir kez daha atılır. Hedefi GERİ İTİLMİŞ bırakır.",
+    "ab964f88"
+   ]
+  ],
+  "louva_a_deus_ceifador": [
+   [
+    "Sabırlı Tırpan",
+    "Gücün 12 + %80'i kadar HAVA hasarı. Hazırlık yapan birine karşı: +%50 hasar.",
+    "161e6bf4"
+   ],
+   [
+    "Bileşik Gözler",
+    "Bir düşman Ultimate hazırlamaya başladığında Peygamberdevesi, Ultimate patlayana ya da kesilene kadar +%30 Hız kazanır.",
+    "05c1c920"
+   ],
+   [
+    "Katlanmış Darbe",
+    "SÜZÜLEN düşmanları takip eder: Gücün 15 + %60'ı kadar HAVA hasarı verir ve onları YERE SERİLMİŞ bırakır.",
+    "8951d9b0"
+   ],
+   [
+    "Önleyici Kesik",
+    "Herhangi bir düşmana (hattı deler) kısa bir hazırlıkla KESİNTİ. Hedef Ultimate'ini hazırlıyorsa: hazırlığı keser (manası iade edilmez), iki kat hasar ve 1 döngü SESSİZLİK. Değilse: yalnızca Gücün 39 + %125'i kadar HAVA hasarı. Hedefi YERE SERİLMİŞ bırakır.",
+    "c215ce48"
+   ]
+  ],
+  "mariposa_noturna": [
+   [
+    "Kanat Tozu",
+    "En yaralı müttefiki İyileştirme Gücünün 20 + %30'u kadar iyileştirir ve 1 döngü +10 KAÇINMA verir.",
+    "2e454100"
+   ],
+   [
+    "Gözlü Kanatlar",
+    "Müttefikler +8 KAÇINMA kazanır.",
+    "fd9c80be"
+   ],
+   [
+    "Düzensiz Uçuş",
+    "HAVADA olan düşmanları takip eder: Gücün 15 + %50'si kadar KARANLIK hasarı verir ve onları SÜZÜLEN bırakır.",
+    "ab860f63"
+   ],
+   [
+    "Uyku Tozu",
+    "En hızlı düşmana 2 döngü SESSİZLİK ve tüm müttefiklere 2 döngü +15 KAÇINMA.",
+    "592bd190"
+   ]
+  ],
+  "morcego_abafador": [
+   [
+    "Bozucu Yankı",
+    "Gücün 14 + %50'si kadar HAVA hasarı verir ve hedefin Hızını 2 döngü %10 düşürür. Hedefi YERE SERİLMİŞ bırakır.",
+    "46a27d8b"
+   ],
+   [
+    "Kesilen Frekans",
+    "Bir düşman Ultimate'ini her kullandığında, onu 2 döngü SESSİZLİK altında bırakma ihtimali %30.",
+    "c00ddf8e"
+   ],
+   [
+    "Gece Alçak Uçuşu",
+    "HAVADA olan düşmanları takip eder: Gücün 15 + %50'si kadar HAVA hasarı verir ve onları yere indirir, YERE SERİLMİŞ.",
+    "f883692d"
+   ],
+   [
+    "Sessizlik Bölgesi",
+    "TÜM düşmanları 2 döngü SESSİZLİK altında bırakan bir frekans yayar.",
+    "f4be112d"
+   ]
+  ],
+  "ourico_abissal": [
+   [
+    "Gevşek Diken",
+    "Gücün 16 + %55'i kadar KARANLIK hasarı ve DİKEN: hedefin bir sonraki vuruşu %15 daha az hasar verir. Hedefi YERE SERİLMİŞ bırakır.",
+    "e7042f71"
+   ],
+   [
+    "Diken Diken Zırh",
+    "Canı %50'nin altındayken Ultimate'lerden %40 daha az hasar alır.",
+    "0bc2e7ea"
+   ],
+   [
+    "Dikenli Yuvarlanma",
+    "HAVADA olan düşmanları takip eder: Gücün 15 + %50'si kadar KARANLIK hasarı verir ve onları YERE SERİLMİŞ bırakır.",
+    "ee3b0faf"
+   ],
+   [
+    "Diken Topu",
+    "Seçilen düşmana kısa bir hazırlıkla KESİNTİ. Ultimate'ini hazırlıyorsa: hazırlığı keser ve 2 döngü SESSİZLİK. Değilse: yalnızca Gücün 28 + %70'i kadar KARANLIK hasarı. Hedefi YERE SERİLMİŞ bırakır.",
+    "42a4ba26"
+   ]
+  ],
+  "pangolim_inviolavel": [
+   [
+    "Pul Yuvarlanması",
+    "Gücün 18 + %55'i kadar IŞIK hasarı, PUL başına +%8 hasar. Hedefi HAVADA bırakır.",
+    "d6351a73"
+   ],
+   [
+    "Kutsal Pullar",
+    "Tüm zayıflatmalara bağışık (Zehir, Yanık, Kanama, Sessizlik, Hareketsiz, Bitkinlik, Yük, İşaret, Kışkırtılmış, Şaşkın...). Engellenen her zayıflatma 1 PUL olur (en fazla 5). Bedeli: %25 daha az iyileştirme alır.",
+    "cf870b25"
+   ],
+   [
+    "Göksel Yuvarlanma",
+    "GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar IŞIK hasarı verir ve onları HAVADA bırakır.",
+    "7b47e9c7"
+   ],
+   [
+    "Pul Duvarı",
+    "PUL'ları tüketir. Aynı sıradaki müttefikler 1 döngü + PUL başına 1 (en fazla 3) zayıflatmalara bağışık olur ve Pangolin PUL başına canının %6'sı kadar KALKAN kazanır.",
+    "ce30f168"
+   ]
+  ],
+  "pavao_ilusionista": [
+   [
+    "Aynalı Tüy",
+    "Gücün 31 + %119'u kadar IŞIK hasarı verir ve kendi ızgarasında boş bir karede bir YANSIMA yaratır (Tüy ile en fazla 1). Düşman Temel Saldırıları YANSIMA'ya vurabilir; yansıma hasarsız kaybolur. Hedefi HAVADA bırakır.",
+    "d8990a67"
+   ],
+   [
+    "Sahte Gözler",
+    "Tavus kuşu yaşadığı sürece YANSIMA'lar yalnızca Temel Saldırıları değil, düşman takiplerini ve tek hedefli Ultimate'leri de çeker.",
+    "8c5314bd"
+   ],
+   [
+    "Koro Gagalaması",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 21 + %70'i kadar IŞIK hasarı verir ve onları yukarı atar, HAVADA.",
+    "661c4ea3"
+   ],
+   [
+    "Ayna Geçidi",
+    "Kendi ızgarasında boş karelerde 2 YANSIMA yaratır. Bir darbe alana kadar kalırlar.",
+    "9525c16d"
+   ]
+  ],
+  "pinguim_enfermeiro": [
+   [
+    "Soğuk Kompres",
+    "En yaralı müttefiki İyileştirme Gücünün 40 + %55'i kadar iyileştirir.",
+    "851b0602"
+   ],
+   [
+    "Kayma",
+    "Canı %30'un altındaki bir müttefiki iyileştirmek ona canının %5'i kadar KALKAN verir.",
+    "3ab9c65e"
+   ],
+   [
+    "Göbek Kayması",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar SU hasarı verir ve onları HAVADA bırakır.",
+    "e58f2f72"
+   ],
+   [
+    "İglo",
+    "Penguenin sırasındaki müttefiklere 2 döngü canlarının %15'i kadar KALKAN verir ve YANIK'larını temizler.",
+    "33d66a5a"
+   ]
+  ],
+  "polvo_relojoeiro": [
+   [
+    "Tik-Tak",
+    "Gücün 14 + %50'si kadar SU hasarı. Hedef bir YANKI alır: 3 saniye sonra vuruş, hasarın %50'siyle kendiliğinden tekrarlanır. Hedefi GERİ İTİLMİŞ bırakır.",
+    "b64df6b5"
+   ],
+   [
+    "Çalınan Saniye",
+    "Savaş başına bir kez, bir müttefik ölümcül bir darbe almak üzereyken zamanı 3 saniye geri sarılır: can, kalkan, zayıflatmalar ve eylem barı 3 sn önceki haline döner.",
+    "1f3741b8"
+   ],
+   [
+    "Geri Giden Akrep",
+    "SÜZÜLEN düşmanları takip eder: Gücün 15 + %50'si kadar SU hasarı verir ve onları GERİ İTİLMİŞ bırakır. Bu komboda en son takip eden müttefik yeniden takip edebilir (kombo başına bir kez).",
+    "e20100fc"
+   ],
+   [
+    "Ölü Saat",
+    "Düşman takımının zamanını 4 saniye durdurur (Boss'a karşı 2,5 sn): eylem barı, zamanla hasar, durum süreleri, mana ve kesinti donar (ZAMAN DURDU). Onlara verilen hasar biriktirilir ve zaman yeniden akınca +%20 ile tek seferde iner. Ölü Saat boyunca kimse düşmez.",
+    "2ba747c3"
+   ]
+  ],
+  "raposa_nove_planos": [
+   [
+    "Işıltılı Yem",
+    "Gücün 12 + %45'i kadar IŞIK hasarı ve 2 döngü YEM: hedefe ilk vuran müttefik azami canının %5'ini geri kazanır. Hedefi YERE SERİLMİŞ bırakır.",
+    "9dfda15d"
+   ],
+   [
+    "Her Şey Plana Göre",
+    "Savaş başında Tilki 3 aşamalı bir DÜZEN kurar: her aşama bir hedeftir (2 takipli bir kombo, bir düşmanı yenmek, element avantajıyla 3 vuruş...). Aşama 1: +20 mana. Aşama 2: %15 KALKAN ve her müttefikten 1 zayıflatmayı temizler. Aşama 3: tüm müttefikler anında hareket eder ve her birinin bir sonraki Ultimate'i mana harcamaz. Sonra yeni, daha zor bir Düzen başlar.",
+    "3f7dc688"
+   ],
+   [
+    "Öngörülen Tuzak",
+    "YERE SERİLMİŞ veya GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar IŞIK hasarı verir ve bu komboda henüz takip etmemiş müttefikler için EN ÇOK takibi açan durumu uygular (eşitlikte: en çok Güce sahip müttefikinki).",
+    "ef44a040"
+   ],
+   [
+    "Akıl Almaz Plan",
+    "Mevcut DÜZEN aşamasını ödülüyle birlikte anında tamamlar. Sonraki aşama 3 hedef arasından seçilir: başarı ihtimali en yüksek olan.",
+    "2f4597c0"
+   ]
+  ],
+  "rinoceronte_implacavel": [
+   [
+    "Boynuz Hücumu",
+    "Tüm sıra boyunca hücum eder: sıradaki TÜM düşmanlara, önden arkaya, Gücün 14 + %45'i kadar TOPRAK hasarı.",
+    "4960125a"
+   ],
+   [
+    "Delinmez Deri",
+    "Takiplere bağışık: asla YERE SERİLMİŞ, HAVADA, SÜZÜLEN ya da GERİ İTİLMİŞ olmaz, bu yüzden hiçbir kombo ona ulaşamaz.",
+    "9cae5894"
+   ],
+   [
+    "Çekiç Darbesi",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar TOPRAK hasarı verir ve onları yerde tutar, YERE SERİLMİŞ.",
+    "eeed040a"
+   ],
+   [
+    "Sersemleten Tepinme",
+    "Seçilen düşmana Gücün 28 + %70'i kadar TOPRAK hasarı; hedef YERE SERİLMİŞ ve 1 döngü HAREKETSİZ kalır.",
+    "bc8a0309"
+   ]
+  ],
+  "salamandra_incendiaria": [
+   [
+    "Alevli Dil",
+    "Bir ateş kırbacı: Gücün 10 + %90'ı kadar ATEŞ hasarı ve YANIK.",
+    "6a3d98e5"
+   ],
+   [
+    "Volkanik Kan",
+    "Semenderin her vuruşu YANAN düşmanlara +%25 hasar verir.",
+    "bfa23946"
+   ],
+   [
+    "Kor Sıçrayışı",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %70'i kadar ATEŞ hasarı verir ve onları uzağa savurur, GERİ İTİLMİŞ.",
+    "079e03a7"
+   ],
+   [
+    "Yanan Patlama",
+    "TÜM düşmanların altında zemin patlar: Gücün 119 + %330'u kadar ATEŞ hasarı ve YANIK. Ana hedef GERİ İTİLMİŞ kalır.",
+    "756f7f14"
+   ]
+  ],
+  "sapo_pestilento": [
+   [
+    "Yapışkan Dil",
+    "Gücün 20 + %70'i kadar KARANLIK hasarı ve 2 SİNEK.",
+    "1a45fcb9"
+   ],
+   [
+    "Büyüyen Veba",
+    "Düşmanlardaki SİNEK'ler: 1 taneyle ek bir şey yok. 2 ila 4 arasında hedef −%15 Savunma alır. 5'te ayrıca BİTKİNLİK alır.",
+    "47dee1eb"
+   ],
+   [
+    "Salgın Sıçrayışı",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 21 + %70'i kadar KARANLIK hasarı verir ve onları HAVADA bırakır. Ayrıca 1 SİNEK.",
+    "a4597676"
+   ],
+   [
+    "Sürüyü Yut",
+    "Hedefin SİNEK'lerini tüketir: SİNEK başına Gücün 31 + %40'ı kadar KARANLIK hasarı (en fazla 5). Yalnızca bir düşmanda SİNEK varken kullanılabilir; en çok SİNEK taşıyan düşmanı hedefler. Hedefi HAVADA bırakır.",
+    "56d26825"
+   ]
+  ],
+  "tartaruga_guardia": [
+   [
+    "Kabuk Darbesi",
+    "Gücün 14 + %60'ı kadar SU hasarı verir ve hedefi yukarı fırlatır: HAVADA.",
+    "aec3e7b5"
+   ],
+   [
+    "Kabuğumun Altında",
+    "Bir müttefik her doğrudan darbe aldığında Kaplumbağa o hasarın %20'sini kendi üstüne alır.",
+    "210b1c79"
+   ],
+   [
+    "Zırhlı Hücum",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar SU hasarı verir ve onları geri iter, GERİ İTİLMİŞ.",
+    "a3964ee9"
+   ],
+   [
+    "Kadim Sığınak",
+    "2 döngü boyunca kabuğuna çekilir (KADİM SIĞINAK): iki kat Savunma (+%100) ve saniyede azami canının %2'sini iyileştirir.",
+    "a4299f0e"
+   ]
+  ],
+  "tatu_escudeiro": [
+   [
+    "Kabuk Vuruşu",
+    "Gücün 18 + %60'ı kadar TOPRAK hasarı ve Armadillo 2 döngü boyunca kendi canının %6'sı kadar KALKAN kazanır. Hedefi GERİ İTİLMİŞ bırakır.",
+    "5dc612ed"
+   ],
+   [
+    "Güçlendirilmiş Kabuk",
+    "Canı %50'nin üstündeyken Armadillonun Savunması iki katına çıkar (+%100).",
+    "bdacd0d8"
+   ],
+   [
+    "Kayalık Hücum",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar TOPRAK hasarı verir ve onları geri iter, GERİ İTİLMİŞ.",
+    "42da27c4"
+   ],
+   [
+    "Yuva Kışkırtması",
+    "TÜM düşmanları 2 döngü kışkırtır (KIŞKIRTILMIŞ): Armadillo ayakta oldukça tüm tek hedefli vuruşları ona gider.",
+    "edd05f11"
+   ]
+  ],
+  "texugo_do_mel": [
+   [
+    "Kazıcı Pençe",
+    "Gücün 16 + %75'i kadar TOPRAK hasarı.",
+    "68087107"
+   ],
+   [
+    "İnatçı",
+    "Bal Porsuğu üzerindeki her zayıflatma için +%5 verilen hasar (en fazla 5).",
+    "548d6983"
+   ],
+   [
+    "Kazmak",
+    "GERİ İTİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar TOPRAK hasarı verir ve onları YERE SERİLMİŞ bırakır.",
+    "df6dfdfd"
+   ],
+   [
+    "Korkusuz Öfke",
+    "Bal Porsuğunun tüm zayıflatmalarını temizler ve Gücün 61 + %185'i kadar TOPRAK hasarı verir, temizlenen her zayıflatma için +%20. Hedefi YERE SERİLMİŞ bırakır.",
+    "e6dad771"
+   ]
+  ],
+  "toupeira_escavadora": [
+   [
+    "Pusu Küreği",
+    "Gücün 22 + %77'si kadar TOPRAK hasarı verir ve hedefi boş bir komşu kareye iter, tercihen başka bir sütuna. Hedefi HAVADA bırakır.",
+    "e1791e8f"
+   ],
+   [
+    "Dengesiz Zemin",
+    "Köstebeğin yetenekleriyle karesinden çıkarılan düşmanlar savaş sonuna kadar sütun bonuslarını kaybeder.",
+    "91c5f864"
+   ],
+   [
+    "Yeraltından Çıkış",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 21 + %70'i kadar TOPRAK hasarı verir ve onları yukarı atar, HAVADA.",
+    "d724a79a"
+   ],
+   [
+    "Tahtayı Devir",
+    "Seçilen düşmana Gücün 42 + %126'sı kadar TOPRAK hasarı; hedef en arkadaki müttefikiyle yer değiştirir (zaten en arkadaysa en öndekiyle). Hedefi HAVADA bırakır.",
+    "0e7c0a3d"
+   ]
+  ],
+  "tubarao_abissal": [
+   [
+    "Derin Isırık",
+    "Derin bir ısırık: Gücün 10 + %90'ı kadar SU hasarı ve KANAMA.",
+    "cbb9171a"
+   ],
+   [
+    "Kan Kokusu",
+    "Köpekbalığının her vuruşu KANAYAN düşmanlara +%25 hasar verir.",
+    "571fc27a"
+   ],
+   [
+    "Yükselen Isırık",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %70'i kadar SU hasarı verir ve onları yukarı savurur, HAVADA.",
+    "448eee0d"
+   ],
+   [
+    "Abis Çılgınlığı",
+    "Seçilen düşmana üç ısırık, her biri Gücün 36 + %105'i kadar SU hasarı. Hedefte KANAMA varsa, KANAMA'nın hâlâ vereceği tüm hasar tek seferde iner ve KANAMA biter. Hedefi HAVADA bırakır.",
+    "8b87e7dd"
+   ]
+  ],
+  "vaca_cozinheira": [
+   [
+    "Taze Parti",
+    "3 farklı müttefike rastgele lezzette PEYNİRLİ EKMEK atar: savaş sonuna kadar +%10 Ultimate, Temel Saldırı ya da takip hasarı (birikir).",
+    "5b6e2ee1"
+   ],
+   [
+    "Kaynayan Süt",
+    "İneğin her eyleminden önce rastgele bir düşman YANIK alır.",
+    "0d427319"
+   ],
+   [
+    "Tava Darbesi",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 21 + %70'i kadar ATEŞ hasarı verir ve onları havaya atar, SÜZÜLEN.",
+    "03d2fc03"
+   ],
+   [
+    "Düdüklü Tencere",
+    "Seçilen düşmana buhar fışkırtması: Gücün 49 + %140'ı kadar ATEŞ hasarı, eylem barının %40'ını siler ve 2 döngü Hızını %20 düşürür. Hedefi YERE SERİLMİŞ bırakır.",
+    "3df0df42"
+   ]
+  ],
+  "vaga_lume_lanterneiro": [
+   [
+    "Nazik Kıvılcım",
+    "Gücün 10 + %40'ı kadar ATEŞ hasarı ve YANIK. Canı en az olan müttefik İyileştirme Gücünün 15 + %20'si kadar iyileşir. Hedefi GERİ İTİLMİŞ bırakır.",
+    "2ac8beb7"
+   ],
+   [
+    "Isıtan Işık",
+    "YANIK taşıyan her düşman için +%5 takım iyileştirmesi (en fazla 4).",
+    "5c6f1813"
+   ],
+   [
+    "Sıyıran Uçuş",
+    "SÜZÜLEN düşmanları takip eder: Gücün 15 + %50'si kadar ATEŞ hasarı verir ve onları GERİ İTİLMİŞ bırakır.",
+    "d3c7c383"
+   ],
+   [
+    "Fenerler Gecesi",
+    "Her düşmanın YANIK'ını tüketir; her biri tüm müttefikleri İyileştirme Gücünün 112 + %85'i kadar iyileştirir.",
+    "7cb98024"
+   ]
+  ],
+  "vespa_assassina": [
+   [
+    "İğne",
+    "Gücün 12 + %80'i kadar HAVA hasarı ve 1 ZEHİR.",
+    "a848d5be"
+   ],
+   [
+    "Çift İğne",
+    "Her kritik vuruş +2 ZEHİR uygular.",
+    "d4248bb2"
+   ],
+   [
+    "Sıyıran Sokma",
+    "YERE SERİLMİŞ düşmanları takip eder: Gücün 15 + %50'si kadar HAVA hasarı verir ve onları SÜZÜLEN bırakır.",
+    "93804571"
+   ],
+   [
+    "Öfkeli Sürü",
+    "Rastgele düşmanlara 4 sokma, her biri Gücün 12 + %35'i kadar HAVA hasarı ve 1 ZEHİR. Ana hedef SÜZÜLEN kalır.",
+    "b305c10d"
+   ]
+  ]
+ }
+}
