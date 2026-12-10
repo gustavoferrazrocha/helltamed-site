@@ -310,14 +310,18 @@ footer img{height:44px;width:auto}
       <div class="panel"><h3>A profundidade dá bônus</h3><p class="mute" style="font-size:14px">Coluna do grid, da borda até o fundo.</p>
         <div class="depth"><div><b>+20%</b><span>Vida na Frente</span></div><div><b>+15%</b><span>Speed no Meio</span></div><div><b>+15%</b><span>Power no Fundo</span></div></div></div>
       <div class="panel"><h3>Ciclo dos elementos</h3><p class="mute" style="font-size:14px">Vantagem ×1,25, desvantagem ×0,75. Luz e Trevas são fortes uma contra a outra.</p>
-        <svg class="cycle" viewBox="0 0 340 200" role="img" aria-label="Água vence Fogo, Fogo vence Terra, Terra vence Ar, Ar vence Água">
-          <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9A9A9A"/></marker></defs>
+        <svg class="cycle" viewBox="0 0 340 300" role="img" aria-label="Água vence Fogo, Fogo vence Terra, Terra vence Ar, Ar vence Água, Luz e Trevas vencem uma à outra">
+          <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A9A9A"/></marker></defs>
           <g stroke="#9A9A9A" stroke-width="2" fill="none" marker-end="url(#ar)"><path d="M136 40H202"/><path d="M240 76V124"/><path d="M204 160H138"/><path d="M100 124V76"/></g>
+          <path d="M30 213H310" stroke="#3a3a3a" stroke-width="1" stroke-dasharray="4 5"/>
+          <path d="M138 258H202" stroke="#9A9A9A" stroke-width="2" fill="none" marker-start="url(#ar)" marker-end="url(#ar)"/>
           <g font-family="Montserrat,sans-serif" font-weight="800" font-size="13" text-anchor="middle">
             <circle cx="100" cy="40" r="34" fill="#1E8FDE"/><text x="100" y="45" fill="#fff">Água</text>
             <circle cx="240" cy="40" r="34" fill="#D7111E"/><text x="240" y="45" fill="#fff">Fogo</text>
             <circle cx="240" cy="160" r="34" fill="#8a5a2b"/><text x="240" y="165" fill="#fff">Terra</text>
             <circle cx="100" cy="160" r="34" fill="#4F9589"/><text x="100" y="165" fill="#fff">Ar</text>
+            <circle cx="100" cy="258" r="34" fill="#E3BE45"/><text x="100" y="263" fill="#1a1208">Luz</text>
+            <circle cx="240" cy="258" r="34" fill="#5E3A94"/><text x="240" y="263" fill="#fff">Trevas</text>
           </g></svg></div>
       <div class="panel"><h3>Classes em pedra-papel-tesoura</h3><div class="classes"><span>Tank</span><em>›</em><span>Dano</span><em>›</em><span>Suporte</span><em>›</em><span>Controle</span><em>›</em><span>Tank</span></div></div>
     </div>
@@ -397,6 +401,8 @@ const R="../",LANG="pt-BR",T={"el":{"agua":"Água","fogo":"Fogo","terra":"Terra"
 document.querySelectorAll(".lang li a").forEach(a=>a.addEventListener("click",()=>{try{localStorage.setItem("ht_idioma",a.dataset.codigo)}catch(e){}}));
 document.addEventListener("click",e=>{const d=document.querySelector(".lang");if(d.open&&!d.contains(e.target))d.open=false});
 const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+/* nomes longos de elemento (ex.: Finsternis) encolhem para caber no círculo do ciclo */
+document.fonts.ready.then(()=>document.querySelectorAll(".cycle text").forEach(t=>{const w=t.getComputedTextLength();if(w>58)t.setAttribute("font-size",(13*58/w).toFixed(1))}));
 const COR_EL={agua:"#1E8FDE",fogo:"#F25D27",terra:"#b07a3c",ar:"#64E8D1",luz:"#f1d36b",trevas:"#9b6bd6"};
 const COR_RA={comum:"#9A9A9A",incomum:"#3FC86A",raro:"#3d9bff",epico:"#b06bff",lendario:"#FF8A2A"};
 const EL=Object.fromEntries(Object.keys(COR_EL).map(k=>[k,[T.el[k],COR_EL[k]]]));

@@ -33,7 +33,7 @@
   "regra4": { "icone": "U", "titulo": "Ultimate che pesano", "texto": "Più mana e un lancio più lungo danno colpi più forti. Il nemico può interrompere il tuo lancio, e il tuo può interrompere il suo." },
   "regra5": { "icone": "T", "titulo": "Tratti della squadra", "texto": "Elementi, ruoli e varietà della squadra attivano bonus. Una squadra di Comuni ben costruita batte una di Rare costruita male." },
   "profundidade": { "titulo": "La profondità dà bonus", "texto": "Colonna della griglia, dal bordo fino in fondo.", "frente": "Vita in Fronte", "meio": "Velocità al Centro", "fundo": "Potenza nel Retro" },
-  "ciclo": { "titulo": "Ciclo degli elementi", "texto": "Vantaggio ×1,25, svantaggio ×0,75. Luce e Tenebre sono forti l'una contro l'altra.", "rotulo": "Acqua batte Fuoco, Fuoco batte Terra, Terra batte Aria, Aria batte Acqua" },
+  "ciclo": { "titulo": "Ciclo degli elementi", "texto": "Vantaggio ×1,25, svantaggio ×0,75. Luce e Tenebre sono forti l'una contro l'altra.", "rotulo": "Acqua batte Fuoco, Fuoco batte Terra, Terra batte Aria, Aria batte Acqua, Luce e Tenebre si battono a vicenda" },
   "classes": { "titulo": "Classi in sasso-carta-forbici" },
   "criaturas": { "titulo": "Le creature", "texto": "Ognuna ha Attacco Base, Passiva, Inseguimento e Ultimate, più un'alternativa per ogni abilità. La rarità alza i numeri; il kit e la posizione decidono la lotta." },
   "circulos": {

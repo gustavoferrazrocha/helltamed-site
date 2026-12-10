@@ -33,7 +33,7 @@
   "regra4": { "icone": "U", "titulo": "Ultimates mit Gewicht", "texto": "Mehr Mana und längeres Wirken bringen stärkere Schläge. Der Gegner kann dein Wirken unterbrechen, und deins unterbricht auch seins." },
   "regra5": { "icone": "M", "titulo": "Team-Merkmale", "texto": "Elemente, Rollen und Vielfalt des Teams schalten Boni frei. Ein gut gebautes Team aus Gewöhnlichen schlägt ein schlecht gebautes Team aus Seltenen." },
   "profundidade": { "titulo": "Tiefe gibt Boni", "texto": "Rasterspalte, vom Rand bis nach hinten.", "frente": "Leben vorne", "meio": "Tempo in der Mitte", "fundo": "Kraft hinten" },
-  "ciclo": { "titulo": "Kreislauf der Elemente", "texto": "Vorteil ×1,25, Nachteil ×0,75. Licht und Finsternis sind stark gegeneinander.", "rotulo": "Wasser schlägt Feuer, Feuer schlägt Erde, Erde schlägt Luft, Luft schlägt Wasser" },
+  "ciclo": { "titulo": "Kreislauf der Elemente", "texto": "Vorteil ×1,25, Nachteil ×0,75. Licht und Finsternis sind stark gegeneinander.", "rotulo": "Wasser schlägt Feuer, Feuer schlägt Erde, Erde schlägt Luft, Luft schlägt Wasser, Licht und Finsternis schlagen einander" },
   "classes": { "titulo": "Klassen nach Schere, Stein, Papier" },
   "criaturas": { "titulo": "Die Kreaturen", "texto": "Jede hat Basisangriff, Passive, Verfolgung und Ultimate, dazu eine Alternative für jede Fähigkeit. Die Seltenheit hebt die Werte; Kit und Position entscheiden den Kampf." },
   "circulos": {

@@ -33,7 +33,7 @@
   "regra4": { "icone": "U", "titulo": "Ultimates con peso", "texto": "Más maná y más tiempo de lanzamiento dan golpes más fuertes. El enemigo puede interrumpir tu lanzamiento, y el tuyo también interrumpe el suyo." },
   "regra5": { "icone": "R", "titulo": "Rasgos del equipo", "texto": "Elemento, rol y variedad del equipo activan bonificaciones. Un equipo de Comunes bien armado vence a uno de Raros mal armado." },
   "profundidade": { "titulo": "La profundidad da bonificaciones", "texto": "Columna de la cuadrícula, del borde al fondo.", "frente": "Vida al Frente", "meio": "Velocidad en el Centro", "fundo": "Poder en el Fondo" },
-  "ciclo": { "titulo": "Ciclo de los elementos", "texto": "Ventaja ×1,25, desventaja ×0,75. Luz y Oscuridad son fuertes la una contra la otra.", "rotulo": "Agua vence a Fuego, Fuego vence a Tierra, Tierra vence a Aire, Aire vence a Agua" },
+  "ciclo": { "titulo": "Ciclo de los elementos", "texto": "Ventaja ×1,25, desventaja ×0,75. Luz y Oscuridad son fuertes la una contra la otra.", "rotulo": "Agua vence a Fuego, Fuego vence a Tierra, Tierra vence a Aire, Aire vence a Agua, Luz y Oscuridad se vencen entre sí" },
   "classes": { "titulo": "Clases de piedra, papel o tijera" },
   "criaturas": { "titulo": "Las criaturas", "texto": "Cada una tiene Ataque Básico, Pasiva, Persecución y Ultimate, más una alternativa para cada habilidad. La rareza sube los números; el kit y la posición deciden la pelea." },
   "circulos": {

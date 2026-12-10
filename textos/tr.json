@@ -33,7 +33,7 @@
   "regra4": { "icone": "U", "titulo": "Ağırlığı olan Ultimate'ler", "texto": "Daha fazla mana ve daha uzun hazırlık daha güçlü darbeler getirir. Düşman senin hazırlığını kesebilir, seninki de onunkini keser." },
   "regra5": { "icone": "Ö", "titulo": "Takım Özellikleri", "texto": "Takımın elementi, rolleri ve çeşitliliği bonusları açar. İyi kurulmuş Sıradanlar takımı, kötü kurulmuş Nadirler takımını yener." },
   "profundidade": { "titulo": "Derinlik bonus verir", "texto": "Izgara sütunu, kenardan en arkaya.", "frente": "Önde Can", "meio": "Ortada Hız", "fundo": "Arkada Güç" },
-  "ciclo": { "titulo": "Element döngüsü", "texto": "Avantaj ×1,25, dezavantaj ×0,75. Işık ve Karanlık birbirine karşı güçlüdür.", "rotulo": "Su Ateşi yener, Ateş Toprağı yener, Toprak Havayı yener, Hava Suyu yener" },
+  "ciclo": { "titulo": "Element döngüsü", "texto": "Avantaj ×1,25, dezavantaj ×0,75. Işık ve Karanlık birbirine karşı güçlüdür.", "rotulo": "Su Ateşi yener, Ateş Toprağı yener, Toprak Havayı yener, Hava Suyu yener, Işık ve Karanlık birbirini yener" },
   "classes": { "titulo": "Taş-kâğıt-makas sınıflar" },
   "criaturas": { "titulo": "Yaratıklar", "texto": "Her birinin Temel Saldırısı, Pasifi, Takibi ve Ultimate'i var; ayrıca her yetenek için bir alternatif. Nadirlik sayıları yükseltir; savaşı ise set ve konum belirler." },
   "circulos": {

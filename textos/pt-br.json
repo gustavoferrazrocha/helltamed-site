@@ -33,7 +33,7 @@
   "regra4": { "icone": "U", "titulo": "Ultimates com peso", "texto": "Mais mana e mais tempo de conjuração rendem golpes mais fortes. Uma conjuração pode ser cortada pelo inimigo, e a sua também corta a dele." },
   "regra5": { "icone": "T", "titulo": "Traits do time", "texto": "Elemento, papel e variedade da equipe ligam bônus. Um time de Comuns bem montado vence um de Raros mal montado." },
   "profundidade": { "titulo": "A profundidade dá bônus", "texto": "Coluna do grid, da borda até o fundo.", "frente": "Vida na Frente", "meio": "Speed no Meio", "fundo": "Power no Fundo" },
-  "ciclo": { "titulo": "Ciclo dos elementos", "texto": "Vantagem ×1,25, desvantagem ×0,75. Luz e Trevas são fortes uma contra a outra.", "rotulo": "Água vence Fogo, Fogo vence Terra, Terra vence Ar, Ar vence Água" },
+  "ciclo": { "titulo": "Ciclo dos elementos", "texto": "Vantagem ×1,25, desvantagem ×0,75. Luz e Trevas são fortes uma contra a outra.", "rotulo": "Água vence Fogo, Fogo vence Terra, Terra vence Ar, Ar vence Água, Luz e Trevas vencem uma à outra" },
   "classes": { "titulo": "Classes em pedra-papel-tesoura" },
   "criaturas": { "titulo": "As criaturas", "texto": "Cada uma tem Ataque Básico, Passiva, Perseguição e Ultimate, mais uma alternativa para cada habilidade. A raridade sobe os números; o kit e a posição decidem a luta." },
   "circulos": {
