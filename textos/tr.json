@@ -66,7 +66,7 @@
   "final": { "titulo": "Takımı kur. İn.", "texto": "Cehennem tek bir Terbiyeci için fazla büyük.", "cta": "Yaratıkları seç", "topo": "Başa dön" },
   "rodape": { "texto": "Hell Tamed. Otomatik taktik savaşlı yaratık toplama RPG'si. Oyun görselleriyle hazırlanan tanıtım sayfası yapım aşamasında." },
   "el": { "agua": "Su", "fogo": "Ateş", "terra": "Toprak", "ar": "Hava", "luz": "Işık", "trevas": "Karanlık" },
-  "raridade": { "comum": "Sıradan", "incomum": "Yaygın Değil", "raro": "Nadir", "epico": "Destansı", "lendario": "Efsanevi" },
+  "raridade": { "comum": "Sıradan", "incomum": "Sıra Dışı", "raro": "Nadir", "epico": "Destansı", "lendario": "Efsanevi" },
   "papel": { "tank": "Tank", "dano": "Hasar", "suporte": "Destek", "controle": "Kontrol", "especial": "Özel" },
   "ui": {
     "todos": "Tümü",
@@ -78,7 +78,7 @@
     "combo": "Kombo"
   },
   "lista_circulos": [
-    ["Araf Kırları", "Araf", "Işık", "Bitkinlik", "Belial"],
+    ["Limbo Kırları", "Limbo", "Işık", "Bitkinlik", "Belial"],
     ["Arzular Vadisi", "Şehvet", "Hava", "Sessizlik", "Asmodeus"],
     ["Kerberos Bataklığı", "Oburluk", "Su", "Zehir", "Beelzebub"],
     ["Plutus Kayalıkları", "Açgözlülük", "Toprak", "Yük", "Mammon"],
@@ -90,11 +90,11 @@
   ],
   "criatura": {
     "agua_viva_errante": "Gezgin Denizanası", "aranha_tecela": "Dokumacı Örümcek", "baiacu_inflavel": "Şişen Balon Balığı",
-    "beija_flor_fulgurante": "Parıltılı Sinekkuşu", "bisao_brasado": "Kor Bizon", "bode_do_farol": "Deniz Feneri Tekesi",
+    "beija_flor_fulgurante": "Parıltılı Sinekkuşu", "bisao_brasado": "Kor Bizonu", "bode_do_farol": "Deniz Feneri Tekesi",
     "camaleao_prismatico": "Prizmatik Bukalemun", "capivara_herbalista": "Şifacı Kapibara", "caranguejo_ermitao": "Keşiş Yengeç",
     "carneiro_montes": "Dağ Koçu", "cervo_pactuado": "Ahitli Geyik", "coruja_acolita": "Çömez Baykuş",
     "coruja_bibliotecaria": "Kütüphaneci Baykuş", "doninha_incendiaria": "Kundakçı Gelincik", "dragao_de_komodo": "Komodo Ejderi",
-    "escorpiao_necrosante": "Çürütücü Akrep", "esquilo_estoquista": "İstifçi Sincap", "fenix_cinerea": "Kül Anka",
+    "escorpiao_necrosante": "Çürütücü Akrep", "esquilo_estoquista": "İstifçi Sincap", "fenix_cinerea": "Kül Ankası",
     "formiga_rainha": "Uçurumun Kraliçe Karıncası", "galo_pugilista": "Boksör Horoz", "gamba_fedorento": "Kokarca",
     "garca_do_santuario": "Tapınak Balıkçılı", "gaviao_mergulhador": "Dalıcı Şahin", "golfinho_brincalhao": "Oyuncu Yunus",
     "gralha_imitadora": "Taklitçi Karga", "grilo_bardo": "Ozan Cırcırböceği", "javali_ferrabras": "Demirkıran Yaban Domuzu",
@@ -109,8 +109,8 @@
   },
   "pet": {
     "fagulha_abissal": "Uçurum Kıvılcımı", "alma_perdida": "Kayıp Ruh", "caveirinha": "Kafatasçık", "sopro_errante": "Gezgin Esinti",
-    "glutinho": "Oburcuk", "verme_de_lama": "Çamur Solucanı", "moedinha_mordedora": "Isırgan Bozukluk", "bau_faminto": "Aç Sandık",
-    "bolha_do_estige": "Styx Baloncuğu", "diabrete_ranzinza": "Huysuz Cin", "vela_herege": "Sapkın Mum", "fogo_fatuo": "Dis'in Cinateşi",
+    "glutinho": "Oburcuk", "verme_de_lama": "Çamur Solucanı", "moedinha_mordedora": "Isıran Bozukluk", "bau_faminto": "Aç Sandık",
+    "bolha_do_estige": "Styx Baloncuğu", "diabrete_ranzinza": "Huysuz İblisçik", "vela_herege": "Sapkın Mum", "fogo_fatuo": "Dis'in Cinateşi",
     "sanguessuga_rubra": "Kızıl Sülük", "chifrinho": "Boynuzcuk", "mascara_trapaceira": "Düzenbaz Maske", "lagrima_congelada": "Donmuş Gözyaşı"
   }
 }
