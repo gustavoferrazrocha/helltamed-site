@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hell Tamed: RPG de colección con combate táctico automático</title>
+<meta name="description" content="Doma criaturas, forma un equipo de cuatro en una cuadrícula de 3x3 y desciende por los Nueve Círculos del Infierno. Combate automático en tiempo real, combos y Ultimates.">
+<meta property="og:title" content="Hell Tamed: RPG de colección con combate táctico automático">
+<meta property="og:description" content="Doma criaturas, forma un equipo de cuatro en una cuadrícula de 3x3 y desciende por los Nueve Círculos del Infierno. Combate automático en tiempo real, combos y Ultimates.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Rubik+Dirt&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: landing page de jogo, sombria e quente, frases curtas
+   IDEA a descida pelo Inferno: a página desce do Vestíbulo ao Lago do Traidor
+   PICTURE uma batalha viva no grid 3x3 sobre a lava, com sprites reais do jogo
+   COLOUR Woodsmoke #101012, Wood Bark #270406, Thunderbird #D7111E, Flamingo #F25D27, Turquoise só para combo e mana
+   TYPE Rubik Dirt (eco do HELL do logo) + Montserrat (no lugar da Gotham)
+   LAYOUT hero de lava com logo e a batalha; faixas que escurecem a cada seção; celular empilha logo, batalha, texto */
+:root{color-scheme:dark;--bg:#101012;--bark:#270406;--tan:#630D13;--red:#D7111E;--fl:#F25D27;--ink:#E3DDDD;--mute:#9A9A9A;--shark:#1D2020;--tapa:#72716D;--tq:#64E8D1;--hp:#3FC86A;--mp:#1E8FDE;--leg:#FF8A2A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Rubik Dirt",Impact,"Arial Black",sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:#cfc8c8;font-size:17px}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff;cursor:pointer;font:800 15px Montserrat,sans-serif}
+.btn.ghost{background:transparent;border-color:#ffffff55}
+.btn:hover{filter:brightness(1.15)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:#101012ee;backdrop-filter:blur(6px);border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;padding-inline:max(5vw,16px);flex-wrap:wrap}
+nav img{height:34px;width:auto}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:14px;margin-left:auto}
+nav .links a{text-decoration:none;color:#cfc8c8;padding:6px 0}
+nav .links a:hover{color:#fff}
+/* seletor de idioma */
+.lang{position:relative;font-size:14px;font-weight:600}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid #ffffff30;border-radius:99px;color:#cfc8c8;white-space:nowrap}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary:hover{color:#fff}
+.lang svg{width:16px;height:16px;flex:none}
+.lang ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--shark);border:1px solid #ffffff22;border-radius:8px;min-width:190px;box-shadow:0 12px 30px #000a;z-index:30}
+.lang li a{display:block;padding:8px 10px;border-radius:5px;text-decoration:none}
+.lang li a:hover{background:#ffffff12}
+.lang li a[aria-current]{color:var(--fl)}
+/* hero */
+.hero{position:relative;background:var(--bark) url(../img/hero.jpg) center/cover no-repeat;padding-top:clamp(28px,4vw,56px)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero .logo{width:min(420px,100%);filter:drop-shadow(0 6px 0 #0006)}
+.tag{font-family:"Rubik Dirt",Impact,sans-serif;font-size:clamp(28px,3.4vw,40px);margin:18px 0 10px;color:#fff;text-wrap:balance}
+.hero .lead{color:#fff;max-width:46ch}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.badge{background:#10101299;border:1px solid #ffffff2a;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* battle */
+.arena{background:#160607d9;border:2px solid #000;border-radius:10px;box-shadow:0 0 0 1px #ffffff1c inset,0 20px 50px #0008;padding:14px;position:relative;overflow:hidden}
+.arena-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:800;margin-bottom:8px;flex-wrap:wrap}
+.wave{color:var(--fl);white-space:nowrap}
+.mana{display:flex;align-items:center;gap:8px;flex:1;max-width:260px}
+.mana i{flex:1;height:8px;background:#0007;border-radius:4px;overflow:hidden;display:block}
+.mana b{display:block;height:100%;width:0;background:var(--mp);transition:width .3s}
+.field{display:grid;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr);align-items:center}
+.vs{height:80%;width:2px;justify-self:center;background:linear-gradient(transparent,#ffffff40,transparent)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.cell{aspect-ratio:1;border:1px dashed #ffffff22;border-radius:6px;position:relative;display:grid;place-items:center;background:#00000030}
+.cell .u{position:relative;width:88%;aspect-ratio:1;transition:transform .15s,opacity .5s}
+.u .spr{position:absolute;inset:-30%}
+.u.dead{opacity:.12;filter:grayscale(1)}
+.u.hit{animation:hit .25s}
+.u .bars{position:absolute;left:6%;right:6%;bottom:-4px;display:grid;gap:2px}
+.u .bars i{height:4px;border-radius:2px;background:#000a;overflow:hidden;display:block}
+.u .bars b{display:block;height:100%;width:100%}
+.u .hp b{background:var(--hp)}
+.u .atb b{background:#e8c25a;width:0}
+.pop{position:absolute;left:50%;top:10%;transform:translateX(-50%);font-weight:800;font-size:15px;pointer-events:none;animation:pop .9s forwards;paint-order:stroke;-webkit-text-stroke:3px #000;white-space:nowrap;z-index:3}
+.pop.combo{color:var(--tq)}
+.callout{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);font-family:"Rubik Dirt",Impact,sans-serif;font-size:clamp(26px,4vw,40px);color:#fff;-webkit-text-stroke:2px var(--red);pointer-events:none;opacity:0;white-space:nowrap;z-index:4}
+.callout.show{animation:call 1.1s}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:11px;color:var(--mute);text-align:center;margin-top:6px;font-weight:600}
+.legend{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--mute);margin-top:8px;flex-wrap:wrap}
+@keyframes hit{50%{transform:translateX(5px);filter:brightness(2)}}
+@keyframes pop{to{transform:translate(-50%,-34px);opacity:0}}
+@keyframes call{15%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%)}}
+.spr{background-repeat:no-repeat;background-size:400% 100%;image-rendering:pixelated;animation:idle .8s steps(4) infinite}
+@keyframes idle{from{background-position:0 0}to{background-position:133.333% 0}}
+.flip{transform:scaleX(-1)}
+/* stats */
+.stats{background:var(--red);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:18px}
+.stat b{display:block;font-family:"Rubik Dirt",Impact,sans-serif;font-size:clamp(38px,5vw,56px);font-weight:400;line-height:1}
+.stat span{font-weight:600;font-size:14px}
+/* loop */
+.loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.step{background:var(--shark);border-radius:8px;padding:20px;border:1px solid #ffffff12}
+.step .n{font-family:"Rubik Dirt",Impact,sans-serif;font-size:42px;color:var(--fl);line-height:1}
+.step h3{margin:8px 0}
+.step p{font-size:15px;color:#cfc8c8}
+/* combat */
+.combat{background:linear-gradient(var(--bg),var(--bark))}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:28px}
+.rules{display:grid;gap:14px}
+.rule{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;align-items:start}
+.rule .ic{width:54px;height:54px;border-radius:8px;display:grid;place-items:center;font-family:"Rubik Dirt",Impact,sans-serif;font-size:24px;background:var(--tan);color:#fff}
+.rule h3{font-size:22px;margin-bottom:4px}
+.rule p{font-size:15px;color:#cfc8c8;margin:0}
+.panel{background:#10101299;border:1px solid #ffffff1a;border-radius:10px;padding:20px}
+.depth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.depth div{background:var(--shark);border-radius:6px;padding:12px 6px}
+.depth b{display:block;font-size:22px;color:#fff}
+.depth span{font-size:13px;color:var(--mute)}
+.cycle{display:block;width:100%;max-width:340px;margin:8px auto 0}
+.classes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:800;font-size:14px;margin-top:6px}
+.classes span{padding:4px 10px;border-radius:4px;background:var(--shark)}
+.classes em{font-style:normal;color:var(--fl)}
+/* roster */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.chip{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid #ffffff30;background:transparent;color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sep{width:1px;background:#ffffff22;margin:0 4px}
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+.card{background:var(--shark);border-radius:8px;padding:10px 10px 12px;border:1px solid #ffffff10;border-top:3px solid var(--r,#888);overflow:hidden}
+.card .spr{width:140px;height:140px;margin:-26px auto -30px}
+.card b{display:block;font-size:14px;line-height:1.25;margin-top:4px}
+.card small{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:4px}
+.card .rar{color:var(--r);font-weight:800}
+.count{font-size:14px;color:var(--mute)}
+/* circles */
+.circles{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-top:24px}
+.circ{flex:0 0 min(300px,80%);scroll-snap-align:start;border-radius:10px;overflow:hidden;background:var(--shark) center 30%/cover no-repeat;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.circ::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 25%,#101012f2 72%)}
+.circ div{position:relative;padding:18px}
+.circ .rn{font-family:"Rubik Dirt",Impact,sans-serif;font-size:44px;color:var(--fl);line-height:1}
+.circ h3{font-size:26px;margin:4px 0 8px}
+.circ p{font-size:14px;margin:0;color:#cfc8c8}
+.circ .boss{color:#fff;font-weight:800}
+.scrollbtns{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+.scrollbtns button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffff30;background:var(--shark);color:#fff;font-size:20px;cursor:pointer}
+.lucifer{margin-top:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:linear-gradient(90deg,#2F114B,#101012);border-radius:10px;padding:20px 24px}
+.lucifer .rn{font-family:"Rubik Dirt",Impact,sans-serif;font-size:56px;color:var(--tq);line-height:1}
+/* refuge */
+.refuge{background:var(--bark)}
+.refimg{border-radius:10px;overflow:hidden;border:2px solid #000;box-shadow:0 20px 50px #0008}
+.places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin-top:8px}
+.places b{display:block;color:#fff}
+.places span{font-size:14px;color:#cfc8c8}
+/* systems */
+.sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.sys article{background:var(--shark);border-radius:8px;padding:20px;border:1px solid #ffffff12}
+.sys h3{font-size:24px;margin-bottom:8px;color:#fff}
+.sys p{font-size:15px;color:#cfc8c8;margin:0}
+.pets{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.pets figure{margin:0;width:76px;text-align:center;font-size:11px;color:var(--mute);line-height:1.25}
+.pets img{width:54px;height:54px;margin:0 auto 4px;image-rendering:pixelated}
+/* faq */
+.faq details{border-bottom:1px solid #ffffff1a;padding:16px 0}
+.faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--fl);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:10px 0 0;color:#cfc8c8}
+/* final */
+.final{background:var(--bark) url(../img/hero.jpg) center 70%/cover;text-align:center}
+.final h2{font-size:clamp(40px,6vw,64px);color:#fff}
+.final p{margin:12px auto 24px;color:#fff}
+.final .cta{justify-content:center}
+footer{background:#0a0a0b;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer img{height:44px;width:auto}
+@media(max-width:900px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.sys{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}.lang{margin-left:auto}}
+@media(max-width:600px){.loop,.sys,.places{grid-template-columns:minmax(0,1fr)}.hero .logo{width:min(260px,80%)}.arena{padding:10px}.card .spr{width:120px;height:120px;margin:-22px auto -26px}.lucifer{grid-template-columns:minmax(0,1fr)}.roster{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
+@media(prefers-reduced-motion:reduce){.spr{animation:none}html{scroll-behavior:auto}}
+</style>
+
+</head>
+<body>
+<nav aria-label="Principal"><div class="wrap">
+  <a href="#topo"><img src="../img/logo.png" alt="Hell Tamed"></a>
+  <div class="links"><a href="#como">Cómo funciona</a><a href="#combate">Combate</a><a href="#criaturas">Criaturas</a><a href="#circulos">Los Círculos</a><a href="#sistemas">Sistemas</a><a href="#duvidas">Preguntas</a></div>
+  <details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>ES</summary>
+    <ul><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-codigo="pt-br">Português (Brasil)</a></li><li><a href="../en/" hreflang="en" lang="en" data-codigo="en">English</a></li><li><a href="../es/" hreflang="es" lang="es" data-codigo="es" aria-current="page">Español</a></li><li><a href="../de/" hreflang="de" lang="de" data-codigo="de">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-codigo="fr">Français</a></li><li><a href="../it/" hreflang="it" lang="it" data-codigo="it">Italiano</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-codigo="tr">Türkçe</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-codigo="zh">简体中文</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-codigo="ru">Русский</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-codigo="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-codigo="ko">한국어</a></li></ul></details>
+</div></nav>
+
+<header class="hero band" id="topo"><div class="wrap">
+  <div>
+    <h1><img class="logo" src="../img/logo.png" alt="Hell Tamed"></h1>
+    <p class="tag">Nadie desciende solo.</p>
+    <p class="lead">Un RPG de colección con combate táctico automático. Doma criaturas, coloca un equipo de cuatro en la cuadrícula y desciende por los Nueve Círculos del Infierno. Gana quien arma el equipo correcto, no quien hace clic más rápido.</p>
+    <div class="badges"><span class="badge">En desarrollo</span><span class="badge">PC</span><span class="badge">Portugués e inglés</span><span class="badge">En línea</span></div>
+    <div class="cta"><a class="btn" href="#como">Ver cómo funciona</a><a class="btn ghost" href="#criaturas">Conocer las criaturas</a></div>
+  </div>
+  <div class="arena" id="arena" aria-label="Demostración de una batalla automática">
+    <div class="arena-top"><span class="wave" id="wave"></span><span class="mana">Maná del equipo <i><b id="mana"></b></i></span></div>
+    <div class="field"><div class="grid" id="gA"></div><div class="vs"></div><div class="grid" id="gB"></div></div>
+    <div class="field"><div class="cols"><span>Fondo</span><span>Centro</span><span>Frente</span></div><div></div><div class="cols"><span>Frente</span><span>Centro</span><span>Fondo</span></div></div>
+    <div class="callout" id="callout">¡Ultimate!</div>
+    <div class="legend"><span>Barra amarilla: ATB. Cuando se llena, la criatura actúa.</span><span>Cian: persecución en combo.</span></div>
+  </div>
+</div></header>
+
+<section class="stats band" aria-label="El juego en números"><div class="wrap">
+  <div class="stat"><b>49</b><span>criaturas para domar</span></div>
+  <div class="stat"><b>9</b><span>Círculos y 9 Señores</span></div>
+  <div class="stat"><b>6</b><span>elementos</span></div>
+  <div class="stat"><b>16</b><span>mascotas</span></div>
+  <div class="stat"><b>~325</b><span>marcas en el árbol de la cuenta</span></div>
+</div></section>
+
+<section class="band" id="como"><div class="wrap">
+  <h2>Tú decides. La pelea avanza sola.</h2>
+  <p class="lead" style="margin-top:12px">El juego va en automático, pero cada victoria nace de una elección: quién entra al equipo, dónde se coloca cada uno y cuándo gastar el maná.</p>
+  <div class="loop">
+    <div class="step"><span class="n">I</span><h3>Arma el equipo</h3><p>Cuatro criaturas en una cuadrícula de 3x3. La casilla de cada una cambia lo que mejor sabe hacer.</p></div>
+    <div class="step"><span class="n">II</span><h3>Baja a una cacería</h3><p>Elige la región y la dificultad. Son 5 oleadas en 3 a 5 minutos, que se repiten en bucle.</p></div>
+    <div class="step"><span class="n">III</span><h3>Recoge el botín</h3><p>Equipo, materiales, copias y, con suerte, una criatura salvaje que acepta luchar a tu lado.</p></div>
+    <div class="step"><span class="n">IV</span><h3>Invierte y baja más</h3><p>Nivel, Despertares, Forja y Marcas. Reúne el Sello del Señor y enfréntate al jefe del Círculo.</p></div>
+  </div>
+</div></section>
+
+<section class="combat band" id="combate"><div class="wrap">
+  <h2>Combate táctico en tiempo real</h2>
+  <div class="two">
+    <div class="rules">
+      <div class="rule"><span class="ic">A</span><div><h3>ATB continuo, sin turnos</h3><p>Cada criatura tiene su propia barra. Más velocidad significa actuar más veces. El modo automático viene activado; tú solo eliges cuándo lanzar cada Ultimate y contra qué objetivo.</p></div></div>
+      <div class="rule"><span class="ic">C</span><div><h3>Cadenas de combo</h3><p>El Ataque Básico aplica una condición. Los aliados que reaccionan a ella persiguen al objetivo, uno tras otro, y la cadena llena el maná del equipo.</p></div></div>
+      <div class="rule"><span class="ic">F</span><div><h3>Cada fila apunta a la suya</h3><p>El ataque va por su propia fila, al primer enemigo con vida. A quién proteges atrás y a quién dejas expuesto delante lo decides tú.</p></div></div>
+      <div class="rule"><span class="ic">U</span><div><h3>Ultimates con peso</h3><p>Más maná y más tiempo de lanzamiento dan golpes más fuertes. El enemigo puede interrumpir tu lanzamiento, y el tuyo también interrumpe el suyo.</p></div></div>
+      <div class="rule"><span class="ic">R</span><div><h3>Rasgos del equipo</h3><p>Elemento, rol y variedad del equipo activan bonificaciones. Un equipo de Comunes bien armado vence a uno de Raros mal armado.</p></div></div>
+    </div>
+    <div class="rules">
+      <div class="panel"><h3>La profundidad da bonificaciones</h3><p class="mute" style="font-size:14px">Columna de la cuadrícula, del borde al fondo.</p>
+        <div class="depth"><div><b>+20%</b><span>Vida al Frente</span></div><div><b>+15%</b><span>Velocidad en el Centro</span></div><div><b>+15%</b><span>Poder en el Fondo</span></div></div></div>
+      <div class="panel"><h3>Ciclo de los elementos</h3><p class="mute" style="font-size:14px">Ventaja ×1,25, desventaja ×0,75. Luz y Oscuridad son fuertes la una contra la otra.</p>
+        <svg class="cycle" viewBox="0 0 340 200" role="img" aria-label="Agua vence a Fuego, Fuego vence a Tierra, Tierra vence a Aire, Aire vence a Agua">
+          <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9A9A9A"/></marker></defs>
+          <g stroke="#9A9A9A" stroke-width="2" fill="none" marker-end="url(#ar)"><path d="M136 40H202"/><path d="M240 76V124"/><path d="M204 160H138"/><path d="M100 124V76"/></g>
+          <g font-family="Montserrat,sans-serif" font-weight="800" font-size="13" text-anchor="middle">
+            <circle cx="100" cy="40" r="34" fill="#1E8FDE"/><text x="100" y="45" fill="#fff">Agua</text>
+            <circle cx="240" cy="40" r="34" fill="#D7111E"/><text x="240" y="45" fill="#fff">Fuego</text>
+            <circle cx="240" cy="160" r="34" fill="#8a5a2b"/><text x="240" y="165" fill="#fff">Tierra</text>
+            <circle cx="100" cy="160" r="34" fill="#4F9589"/><text x="100" y="165" fill="#fff">Aire</text>
+          </g></svg></div>
+      <div class="panel"><h3>Clases de piedra, papel o tijera</h3><div class="classes"><span>Tanque</span><em>›</em><span>Daño</span><em>›</em><span>Apoyo</span><em>›</em><span>Control</span><em>›</em><span>Tanque</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="criaturas"><div class="wrap">
+  <h2>Las criaturas</h2>
+  <p class="lead" style="margin-top:12px">Cada una tiene Ataque Básico, Pasiva, Persecución y Ultimate, más una alternativa para cada habilidad. La rareza sube los números; el kit y la posición deciden la pelea.</p>
+  <div class="filters" id="filters"></div>
+  <p class="count" id="count"></p>
+  <div class="roster" id="roster"></div>
+</div></section>
+
+<section class="band" id="circulos" style="background:linear-gradient(var(--bg),#0b0b10)"><div class="wrap">
+  <h2>El descenso por los Nueve Círculos</h2>
+  <p class="lead" style="margin-top:12px">Cada Círculo tiene su elemento, enseña una condición nueva y guarda a un Señor en el fondo. Lucifer espera en el centro del hielo.</p>
+  <div class="circles" id="circles" tabindex="0" aria-label="Círculos del Infierno"></div>
+  <div class="scrollbtns"><button type="button" id="prev" aria-label="Círculo anterior">‹</button><button type="button" id="next" aria-label="Círculo siguiente">›</button></div>
+  <div class="lucifer"><span class="rn">✶</span><div><h3>Lucifer, el Jefe global</h3><p style="margin:6px 0 0">Despierta cuatro veces al día, con una vida compartida por todo el servidor. Su debilidad rota por los Nueve Círculos y la clasificación de cada ventana paga por rangos.</p></div></div>
+</div></section>
+
+<section class="refuge band" id="refugio"><div class="wrap two" style="margin-top:0;align-items:center">
+  <div class="refimg"><img src="../img/refugio.jpg" alt="El Refugio Infernal, el campamento del Domador" loading="lazy"></div>
+  <div>
+    <h2>El Refugio Infernal</h2>
+    <p class="lead" style="margin:12px 0 16px">Entre un descenso y otro, el Domador vuelve al campamento. Cada edificio es una pantalla del juego.</p>
+    <div class="places">
+      <div><b>Portón</b><span>abre el mapa y las cacerías</span></div>
+      <div><b>Barracones</b><span>ficha, Virtud y Despertares</span></div>
+      <div><b>Forja y Yunque</b><span>fabricación y refinado +N</span></div>
+      <div><b>Fundición Abisal</b><span>funde copias para subir de rareza</span></div>
+      <div><b>Torre de Vigía</b><span>la enciclopedia del juego</span></div>
+      <div><b>Salón de los Condenados</b><span>la casa del gremio</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="sistemas"><div class="wrap">
+  <h2>Mucho que hacer fuera del combate</h2>
+  <div class="sys">
+    <article><h3>Equipo de ARPG</h3><p>Bases, afijos y monedas de fabricación. La rareza y la calidad cambian el objeto, y el refinado +N en el Yunque arriesga para ir más allá de lo seguro.</p></article>
+    <article><h3>La Mina</h3><p>Un idle clicker desde el principio. Haz clic en las rocas o deja hasta seis criaturas de fuera del equipo minando con el tiempo. El mineral paga el refinado.</p></article>
+    <article><h3>Árbol de la Cuenta</h3><p>Unas 325 Marcas del Domador en seis regiones, compradas con Huesos. Las bonificaciones valen en todo el juego, salvo en la Arena.</p></article>
+    <article><h3>Despertares</h3><p>En los niveles 10, 20 y 35 cada habilidad elige uno de tres Despertares. La Virtud asigna puntos directamente a los atributos.</p></article>
+    <article><h3>Juntos</h3><p>Grupos de hasta tres jugadores, gremios con cofre y Cerbero semanal, mercado entre jugadores y Arena amistosa 1 contra 1 con draft.</p></article>
+    <article><h3>Mascotas y Bestiario</h3><p>Gana cacerías para completar el Bestiario y desbloquear mascotas. Cada una reacciona a una condición en combate.</p></article>
+  </div>
+  <div class="pets" id="pets" aria-label="mascotas"></div>
+</div></section>
+
+<section class="band faq" id="duvidas" style="background:#0b0b10"><div class="wrap" style="max-width:860px">
+  <h2>Preguntas frecuentes</h2>
+  <details open><summary>¿Dónde y cuándo puedo jugar?</summary><p>Hell Tamed está en desarrollo para PC. Todavía no hay fecha de lanzamiento; sigue las redes del proyecto para enterarte de las pruebas.</p></details>
+  <details><summary>¿Será de pago?</summary><p>El modelo previsto es free-to-play, sin poder de pago en el PvP.</p></details>
+  <details><summary>¿Tengo que estar haciendo clic todo el rato?</summary><p>No. La batalla es automática y las cacerías se repiten en bucle. Tú decides el equipo, la posición y, si quieres tener el control, el momento de las Ultimates.</p></details>
+  <details><summary>¿El juego avanza sin conexión?</summary><p>Las cacerías corren con el juego conectado al servidor. La Mina sigue produciendo fuera del juego hasta llenar la Vagoneta.</p></details>
+  <details><summary>¿Puedo jugar con amigos?</summary><p>Sí: grupos de hasta tres, gremios, mercado entre jugadores, Arena 1 contra 1 y el Lucifer global.</p></details>
+  <details><summary>¿En qué idiomas?</summary><p>El juego sale en portugués e inglés.</p></details>
+</div></section>
+
+<section class="final band"><div class="wrap">
+  <h2>Arma el equipo. Desciende.</h2>
+  <p class="lead">El Infierno es demasiado grande para un Domador solo.</p>
+  <div class="cta"><a class="btn" href="#criaturas">Elegir las criaturas</a><a class="btn ghost" href="#topo">Volver arriba</a></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <img src="../img/logo.png" alt="Hell Tamed">
+  <p style="margin:0">Hell Tamed. RPG de colección con combate táctico automático. Página de presentación en construcción, con arte del juego.</p>
+</div></footer>
+
+<script>
+{
+const R="../",LANG="es",T={"el":{"agua":"Agua","fogo":"Fuego","terra":"Tierra","ar":"Aire","luz":"Luz","trevas":"Oscuridad"},"raridade":{"comum":"Común","incomum":"Poco común","raro":"Raro","epico":"Épico","lendario":"Legendario"},"papel":{"tank":"Tanque","dano":"Daño","suporte":"Apoyo","controle":"Control","especial":"Especial"},"criatura":{"agua_viva_errante":"Medusa Errante","aranha_tecela":"Araña Tejedora","baiacu_inflavel":"Pez Globo Inflable","beija_flor_fulgurante":"Colibrí Fulgurante","bisao_brasado":"Bisonte Ardiente","bode_do_farol":"Cabra del Faro","camaleao_prismatico":"Camaleón Prismático","capivara_herbalista":"Capibara Herbolaria","caranguejo_ermitao":"Cangrejo Ermitaño","carneiro_montes":"Carnero Montés","cervo_pactuado":"Ciervo Pactado","coruja_acolita":"Lechuza Acólita","coruja_bibliotecaria":"Lechuza Bibliotecaria","doninha_incendiaria":"Comadreja Incendiaria","dragao_de_komodo":"Dragón de Komodo","escorpiao_necrosante":"Escorpión Necrosante","esquilo_estoquista":"Ardilla Acaparadora","fenix_cinerea":"Fénix Cenicienta","formiga_rainha":"Hormiga Reina del Abismo","galo_pugilista":"Gallo Boxeador","gamba_fedorento":"Mofeta Apestosa","garca_do_santuario":"Garza del Santuario","gaviao_mergulhador":"Halcón Picador","golfinho_brincalhao":"Delfín Juguetón","gralha_imitadora":"Grajo Imitador","grilo_bardo":"Grillo Bardo","javali_ferrabras":"Jabalí Fierabrás","lemure_sonambulo":"Lémur Sonámbulo","lince_das_brasas":"Lince de las Brasas","louva_a_deus_ceifador":"Mantis Segadora","mariposa_noturna":"Polilla Nocturna","morcego_abafador":"Murciélago Silenciador","ourico_abissal":"Erizo Abisal","pangolim_inviolavel":"Pangolín Inviolable","pavao_ilusionista":"Pavo Real Ilusionista","pinguim_enfermeiro":"Pingüino Enfermero","polvo_relojoeiro":"Pulpo Relojero","raposa_nove_planos":"Zorro de los Nueve Planos","rinoceronte_implacavel":"Rinoceronte Implacable","salamandra_incendiaria":"Salamandra Incendiaria","sapo_pestilento":"Sapo Pestilente","tartaruga_guardia":"Tortuga Guardiana","tatu_escudeiro":"Armadillo Escudero","texugo_do_mel":"Tejón de la Miel","toupeira_escavadora":"Topo Excavador","tubarao_abissal":"Tiburón Abisal","vaca_cozinheira":"Vaca Cocinera","vaga_lume_lanterneiro":"Luciérnaga Farolera","vespa_assassina":"Avispa Asesina"},"pet":{"fagulha_abissal":"Chispa Abisal","alma_perdida":"Alma Perdida","caveirinha":"Calaverita","sopro_errante":"Soplo Errante","glutinho":"Glotoncito","verme_de_lama":"Gusano de Lodo","moedinha_mordedora":"Monedita Mordedora","bau_faminto":"Cofre Hambriento","bolha_do_estige":"Burbuja de la Estigia","diabrete_ranzinza":"Diablillo Gruñón","vela_herege":"Vela Hereje","fogo_fatuo":"Fuego Fatuo de Dite","sanguessuga_rubra":"Sanguijuela Roja","chifrinho":"Cuernito","mascara_trapaceira":"Máscara Tramposa","lagrima_congelada":"Lágrima Congelada"},"circulos":[["Campos del Limbo","Limbo","Luz","Agotamiento","Belial"],["Valle de los Deseos","Lujuria","Aire","Silencio","Asmodeo"],["Ciénaga de Cerbero","Gula","Agua","Veneno","Belcebú"],["Peñascos de Pluto","Avaricia","Tierra","Lastre","Mammón"],["Pantano de la Estigia","Ira","Oscuridad","Sangrado","Flegias"],["Ciudad de Dite","Herejía","Fuego","Quemadura","Erinias"],["Río de Sangre","Violencia","Fuego y Agua","Marca del Cazador","Aamón"],["Malebolge","Fraude","Oscuridad y Aire","Presa Marcada","Gerión"],["Lago del Traidor","Traición","Agua y Aire","Inmovilizado","Leviatán"]],"ui":{"todos":"Todos","contagem":{"one":"{n} criatura","other":"{n} criaturas"},"pecado":"Pecado: {pecado}. Elemento: {elemento}.","condicao":"Condición nueva: {condicao}.","senhor":"Señor: {senhor}, nivel {nivel}","wave":"Oleada {n} / 5","combo":"Combo"}};
+/* idioma escolhido no seletor fica salvo para a raiz do site */
+document.querySelectorAll(".lang li a").forEach(a=>a.addEventListener("click",()=>{try{localStorage.setItem("ht_idioma",a.dataset.codigo)}catch(e){}}));
+document.addEventListener("click",e=>{const d=document.querySelector(".lang");if(d.open&&!d.contains(e.target))d.open=false});
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const COR_EL={agua:"#1E8FDE",fogo:"#F25D27",terra:"#b07a3c",ar:"#64E8D1",luz:"#f1d36b",trevas:"#9b6bd6"};
+const COR_RA={comum:"#9A9A9A",incomum:"#3FC86A",raro:"#3d9bff",epico:"#b06bff",lendario:"#FF8A2A"};
+const EL=Object.fromEntries(Object.keys(COR_EL).map(k=>[k,[T.el[k],COR_EL[k]]]));
+const RA=Object.fromEntries(Object.keys(COR_RA).map(k=>[k,[T.raridade[k],COR_RA[k]]]));
+const PA={tank:T.papel.tank,dano:T.papel.dano,suporte:T.papel.suporte,controle:T.papel.controle,"":T.papel.especial};
+const C=`agua_viva_errante|agua|controle|raro
+aranha_tecela|trevas|controle|comum
+baiacu_inflavel|agua|controle|incomum
+beija_flor_fulgurante|luz|dano|comum
+bisao_brasado|fogo|tank|raro
+bode_do_farol|luz|suporte|comum
+camaleao_prismatico|luz|dano|comum
+capivara_herbalista|terra|suporte|comum
+caranguejo_ermitao|agua|tank|incomum
+carneiro_montes|ar|tank|incomum
+cervo_pactuado|terra|dano|comum
+coruja_acolita|luz|suporte|comum
+coruja_bibliotecaria|ar|suporte|comum
+doninha_incendiaria|fogo|controle|incomum
+dragao_de_komodo|terra|tank|incomum
+escorpiao_necrosante|trevas|dano|comum
+esquilo_estoquista|terra|suporte|incomum
+fenix_cinerea|fogo|dano|lendario
+formiga_rainha|trevas|tank|lendario
+galo_pugilista|ar|tank|comum
+gamba_fedorento|trevas|controle|incomum
+garca_do_santuario|agua|suporte|epico
+gaviao_mergulhador|ar||raro
+golfinho_brincalhao|agua|dano|comum
+gralha_imitadora|ar|controle|raro
+grilo_bardo|ar|suporte|comum
+javali_ferrabras|terra|tank|comum
+lemure_sonambulo|trevas|suporte|raro
+lince_das_brasas|fogo|dano|incomum
+louva_a_deus_ceifador|ar|dano|epico
+mariposa_noturna|trevas|suporte|incomum
+morcego_abafador|ar|controle|comum
+ourico_abissal|trevas|tank|raro
+pangolim_inviolavel|luz|tank|epico
+pavao_ilusionista|luz|controle|comum
+pinguim_enfermeiro|agua|suporte|incomum
+polvo_relojoeiro|agua|controle|lendario
+raposa_nove_planos|luz|suporte|lendario
+rinoceronte_implacavel|terra|tank|comum
+salamandra_incendiaria|fogo||raro
+sapo_pestilento|trevas|controle|epico
+tartaruga_guardia|agua|tank|comum
+tatu_escudeiro|terra|tank|comum
+texugo_do_mel|terra|dano|incomum
+toupeira_escavadora|terra|controle|comum
+tubarao_abissal|agua||raro
+vaca_cozinheira|fogo|controle|comum
+vaga_lume_lanterneiro|fogo|suporte|raro
+vespa_assassina|ar|dano|incomum`.split("\n").map(l=>{const[id,el,pa,ra]=l.split("|");return{id,nome:T.criatura[id],el,pa,ra}});
+const spr=id=>`<div class="spr" style="background-image:url(${R}img/cri/${id}.png)"></div>`;
+
+/* roster + filtros */
+const F={el:"",ra:""};
+const fl=document.getElementById("filters");
+const chips=(k,map)=>`<button type="button" class="chip" data-k="${k}" data-v="" aria-pressed="true">${T.ui.todos}</button>`+Object.entries(map).map(([v,[n]])=>`<button type="button" class="chip" data-k="${k}" data-v="${v}" aria-pressed="false">${n}</button>`).join("");
+fl.innerHTML=chips("el",EL)+'<span class="sep"></span>'+chips("ra",RA);
+const order=Object.keys(RA);
+const plural=new Intl.PluralRules(LANG);
+function renderRoster(){
+  const list=C.filter(c=>(!F.el||c.el===F.el)&&(!F.ra||c.ra===F.ra)).sort((a,b)=>order.indexOf(b.ra)-order.indexOf(a.ra)||a.nome.localeCompare(b.nome,LANG));
+  document.getElementById("roster").innerHTML=list.map(c=>`<div class="card" style="--r:${RA[c.ra][1]}">${spr(c.id)}<b>${c.nome}</b><small><span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span></small></div>`).join("");
+  const forma=T.ui.contagem[plural.select(list.length)]||T.ui.contagem.other;
+  document.getElementById("count").textContent=fmt(forma,{n:list.length});
+}
+fl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;F[b.dataset.k]=b.dataset.v;fl.querySelectorAll(`[data-k=${b.dataset.k}]`).forEach(x=>x.setAttribute("aria-pressed",x===b));renderRoster()});
+renderRoster();
+
+/* círculos: [numeral, senhor, nível, imagem]; nome, pecado, elemento e condição vêm de T.circulos */
+const CI=[["I",9,"region_limbo"],["II",17,"region_desires"],["III",26,"region_gluttony"],["IV",35,"region_greed"],["V",44,"region_wrath"],["VI",53,"region_heresy"],["VII",62,"region_blood_river"],["VIII",71,"region_fraud"],["IX",80,"region_traitor_lake"]];
+const ci=document.getElementById("circles");
+ci.innerHTML=CI.map(([rn,lv,img],i)=>{const[n,pec,el,db,b]=T.circulos[i];return`<article class="circ" style="background-image:url(${R}img/cir/${img}.jpg)"><div><span class="rn">${rn}</span><h3>${n}</h3><p>${fmt(T.ui.pecado,{pecado:pec,elemento:el})}</p><p>${fmt(T.ui.condicao,{condicao:db})}</p><p class="boss">${fmt(T.ui.senhor,{senhor:b,nivel:lv})}</p></div></article>`}).join("");
+const step=d=>ci.scrollBy({left:d*(ci.firstElementChild.offsetWidth+14),behavior:"smooth"});
+document.getElementById("prev").onclick=()=>step(-1);document.getElementById("next").onclick=()=>step(1);
+ci.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){step(1);e.preventDefault()}if(e.key==="ArrowLeft"){step(-1);e.preventDefault()}});
+
+/* pets */
+const PE=["fagulha_abissal","alma_perdida","caveirinha","sopro_errante","glutinho","verme_de_lama","moedinha_mordedora","bau_faminto","bolha_do_estige","diabrete_ranzinza","vela_herege","fogo_fatuo","sanguessuga_rubra","chifrinho","mascara_trapaceira","lagrima_congelada"];
+document.getElementById("pets").innerHTML=PE.map(id=>`<figure><img src="${R}img/pet/pet_${id}.png" alt="" loading="lazy">${T.pet[id]}</figure>`).join("");
+
+/* batalha demo: posições [linha, coluna] com coluna 2 = frente */
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const TEAMS=[["tatu_escudeiro","capivara_herbalista","fenix_cinerea","vespa_assassina"],["javali_ferrabras","escorpiao_necrosante","doninha_incendiaria","aranha_tecela","gamba_fedorento","lince_das_brasas","galo_pugilista","morcego_abafador","sapo_pestilento"]];
+const POS=[[0,2],[1,1],[1,0],[2,2]];
+const gA=document.getElementById("gA"),gB=document.getElementById("gB");
+let units=[],wave=1,mana=0,rng=7;
+const rnd=()=>(rng=rng*16807%2147483647)/2147483647;
+function cellsOf(g){g.innerHTML=Array.from({length:9},()=>'<div class="cell"></div>').join("");return[...g.children]}
+const cA=cellsOf(gA),cB=cellsOf(gB);
+function place(side,id,r,c,hpMax,spd){
+  /* lado A: frente à direita (coluna 2 do grid = casa 2); lado B: frente à esquerda */
+  const idx=side===0?r*3+c:r*3+(2-c);
+  const el=document.createElement("div");el.className="u";
+  el.innerHTML=`<div class="spr${side===1?" flip":""}" style="background-image:url(${R}img/cri/${id}.png)"></div><div class="bars"><i class="hp"><b></b></i><i class="atb"><b></b></i></div>`;
+  (side===0?cA:cB)[idx].appendChild(el);
+  return{side,r,c,hp:hpMax,max:hpMax,spd,atb:rnd()*60,el,hpb:el.querySelector(".hp b"),atbb:el.querySelector(".atb b")};
+}
+function spawnEnemies(){
+  cB.forEach(x=>x.innerHTML="");units=units.filter(u=>u.side===0);
+  const pool=TEAMS[1].slice().sort(()=>rnd()-.5).slice(0,4);
+  pool.forEach((id,i)=>units.push(place(1,id,POS[i][0],POS[i][1],70+wave*14,0.8+rnd()*.5)));
+  document.getElementById("wave").textContent=fmt(T.ui.wave,{n:wave});
+}
+function init(){
+  cA.forEach(x=>x.innerHTML="");units=[];
+  TEAMS[0].forEach((id,i)=>units.push(place(0,id,POS[i][0],POS[i][1],[220,140,120,130][i],[0.9,1.1,1,1.35][i])));
+  wave=1;mana=0;spawnEnemies();
+}
+function target(a){
+  const foes=units.filter(u=>u.side!==a.side&&u.hp>0);if(!foes.length)return null;
+  const rows=[a.r,...[0,1,2].filter(x=>x!==a.r).sort((x,y)=>Math.abs(x-a.r)-Math.abs(y-a.r)||x-y)];
+  for(const r of rows){const inRow=foes.filter(u=>u.r===r).sort((x,y)=>y.c-x.c);if(inRow.length)return inRow[0]}
+  return foes[0];
+}
+function pop(u,txt,cls){const p=document.createElement("span");p.className="pop "+(cls||"");p.textContent=txt;p.style.color=cls?"":(u.side===0?"#ff6b6b":"#fff");u.el.appendChild(p);setTimeout(()=>p.remove(),900)}
+function hit(t,d,cls){t.hp=Math.max(0,t.hp-d);t.el.classList.remove("hit");void t.el.offsetWidth;t.el.classList.add("hit");pop(t,cls?T.ui.combo+" "+d:String(d),cls);if(t.hp<=0)t.el.classList.add("dead")}
+function act(a){
+  const t=target(a);if(!t)return;
+  const d=Math.round((a.side===0?16:9)+rnd()*10);hit(t,d);
+  if(a.side===0){mana=Math.min(100,mana+8);
+    const mates=units.filter(u=>u.side===0&&u!==a&&u.hp>0);
+    if(t.hp>0&&rnd()<.45&&mates.length){setTimeout(()=>{if(t.hp>0){hit(t,Math.round(10+rnd()*8),"combo");mana=Math.min(100,mana+10)}},260)}
+  }
+}
+function ultimate(){
+  mana=0;const co=document.getElementById("callout");co.classList.remove("show");void co.offsetWidth;co.classList.add("show");
+  setTimeout(()=>units.filter(u=>u.side===1&&u.hp>0).forEach(u=>hit(u,Math.round(30+rnd()*15))),350);
+}
+let last=performance.now(),pause=0;
+function tick(now){
+  const dt=Math.min(.1,(now-last)/1000);last=now;
+  if(pause>0){pause-=dt;if(pause<=0){if(units.every(u=>u.side!==0||u.hp<=0)||wave>=5){init()}else{wave++;units.filter(u=>u.side===0).forEach(u=>{u.hp=u.max;u.el.classList.remove("dead")});spawnEnemies()}}}
+  else{
+    for(const u of units){if(u.hp<=0)continue;u.atb+=dt*38*u.spd;if(u.atb>=100){u.atb=0;act(u)}}
+    if(mana>=100)ultimate();
+    const fA=units.some(u=>u.side===0&&u.hp>0),fB=units.some(u=>u.side===1&&u.hp>0);
+    if(!fA||!fB)pause=1.4;
+  }
+  for(const u of units){u.hpb.style.width=(u.hp/u.max*100)+"%";u.atbb.style.width=u.atb+"%"}
+  document.getElementById("mana").style.width=mana+"%";
+  if(!reduce)requestAnimationFrame(tick);
+}
+init();
+if(reduce)tick(performance.now());else requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
