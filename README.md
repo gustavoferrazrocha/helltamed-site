@@ -27,6 +27,15 @@ O gerador para sem gerar nada se algum idioma não tiver uma chave, estiver vazi
 
 `lista_circulos` tem um item por Círculo, na ordem I a IX: `[nome, pecado, elemento, condição nova, Senhor]`.
 
+## Redes, Discord e Steam
+
+Os endereços ficam em `site.json` → `"links"` (`steam`, `discord`, `youtube`, `x`, `tiktok`, `instagram`, `email`),
+iguais para todos os idiomas. Link vazio é pendente: não aparece no site e o gerador lista os pendentes ao rodar.
+
+- Chamada final: botão da lista de desejos na Steam e botão do Discord. Sem nenhum dos dois, ficam os botões de antes.
+- Rodapé: uma fila com cada rede preenchida e o e-mail de contato.
+- Textos dos botões: `final.steam`, `final.discord`, `rodape.redes`, `rodape.email`.
+
 ## Adicionar um idioma
 
 Copie `textos/en.json` para `textos/<codigo>.json`, traduza, preencha `_idioma` e acrescente o código em `site.json`.

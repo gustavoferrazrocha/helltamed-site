@@ -1,5 +1,14 @@
 {
   "url": "https://gustavoferrazrocha.github.io/helltamed-site/",
   "padrao": "en",
-  "idiomas": ["pt-br", "en", "es", "de", "fr", "it", "tr", "zh", "ru", "ja", "ko"]
+  "idiomas": ["pt-br", "en", "es", "de", "fr", "it", "tr", "zh", "ru", "ja", "ko"],
+  "links": {
+    "steam": "",
+    "discord": "",
+    "youtube": "",
+    "x": "",
+    "tiktok": "",
+    "instagram": "",
+    "email": ""
+  }
 }
