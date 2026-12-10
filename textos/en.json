@@ -33,7 +33,7 @@
   "regra4": { "icone": "U", "titulo": "Ultimates with weight", "texto": "More mana and a longer cast mean stronger blows. The enemy can interrupt your cast, and yours can interrupt theirs." },
   "regra5": { "icone": "T", "titulo": "Team Traits", "texto": "Your team's elements, roles and variety unlock bonuses. A well-built team of Commons beats a badly built team of Rares." },
   "profundidade": { "titulo": "Depth grants bonuses", "texto": "Grid column, from the edge to the back.", "frente": "HP at the Front", "meio": "Speed in the Middle", "fundo": "Power at the Back" },
-  "ciclo": { "titulo": "Element cycle", "texto": "Advantage ×1.25, disadvantage ×0.75. Light and Darkness are strong against each other.", "rotulo": "Water beats Fire, Fire beats Earth, Earth beats Air, Air beats Water" },
+  "ciclo": { "titulo": "Element cycle", "texto": "Advantage ×1.25, disadvantage ×0.75. Light and Darkness are strong against each other.", "rotulo": "Water beats Fire, Fire beats Earth, Earth beats Air, Air beats Water, Light and Darkness beat each other" },
   "classes": { "titulo": "Rock-paper-scissors classes" },
   "criaturas": { "titulo": "The creatures", "texto": "Each has a Basic Attack, a Passive, a Pursuit and an Ultimate, plus an alternative for every skill. Rarity raises the numbers; the kit and the position decide the fight." },
   "circulos": {

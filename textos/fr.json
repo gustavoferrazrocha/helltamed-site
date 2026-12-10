@@ -33,7 +33,7 @@
   "regra4": { "icone": "U", "titulo": "Des Ultimes qui pèsent", "texto": "Plus de mana et une incantation plus longue donnent des coups plus forts. L'ennemi peut interrompre votre incantation, et la vôtre peut interrompre la sienne." },
   "regra5": { "icone": "T", "titulo": "Traits d'équipe", "texto": "Éléments, rôles et variété de l'équipe débloquent des bonus. Une équipe de Communes bien pensée bat une équipe de Rares mal composée." },
   "profundidade": { "titulo": "La profondeur donne des bonus", "texto": "Colonne de la grille, du bord jusqu'au fond.", "frente": "Vie à l'Avant", "meio": "Vitesse au Milieu", "fundo": "Puissance à l'Arrière" },
-  "ciclo": { "titulo": "Cycle des éléments", "texto": "Avantage ×1,25, désavantage ×0,75. Lumière et Ténèbres sont fortes l'une contre l'autre.", "rotulo": "L'Eau bat le Feu, le Feu bat la Terre, la Terre bat l'Air, l'Air bat l'Eau" },
+  "ciclo": { "titulo": "Cycle des éléments", "texto": "Avantage ×1,25, désavantage ×0,75. Lumière et Ténèbres sont fortes l'une contre l'autre.", "rotulo": "L'Eau bat le Feu, le Feu bat la Terre, la Terre bat l'Air, l'Air bat l'Eau, la Lumière et les Ténèbres se battent l'une l'autre" },
   "classes": { "titulo": "Classes en pierre-feuille-ciseaux" },
   "criaturas": { "titulo": "Les créatures", "texto": "Chacune a une Attaque de base, une Passive, une Poursuite et une Ultime, plus une alternative pour chaque compétence. La rareté augmente les chiffres ; le kit et la position décident du combat." },
   "circulos": {
