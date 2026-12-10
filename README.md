@@ -27,6 +27,15 @@ O gerador para sem gerar nada se algum idioma não tiver uma chave, estiver vazi
 
 `lista_circulos` tem um item por Círculo, na ordem I a IX: `[nome, pecado, elemento, condição nova, Senhor]`.
 
+## Redes, Discord e Steam
+
+Os endereços ficam em `site.json` → `"links"` (`steam`, `discord`, `youtube`, `x`, `tiktok`, `instagram`, `email`),
+iguais para todos os idiomas. Link vazio é pendente: não aparece no site e o gerador lista os pendentes ao rodar.
+
+- Chamada final: botão da lista de desejos na Steam e botão do Discord. Sem nenhum dos dois, ficam os botões de antes; com só um, o segundo botão leva às criaturas.
+- Rodapé: uma fila com cada rede preenchida e o e-mail de contato.
+- Textos dos botões: `final.steam`, `final.discord`, `rodape.redes`, `rodape.email`.
+
 ## Seção de mídia (capturas e GIFs)
 
 A seção `#midia` em `src/modelo.html` tem 6 quadros (`<figure class="shot" data-src="">`). Com `data-src` vazio,

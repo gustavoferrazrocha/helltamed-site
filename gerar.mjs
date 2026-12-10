@@ -56,6 +56,30 @@ function estiloExtra(lang) {
   return `<style>body,.btn,.chip,.cycle g{font-family:Montserrat,"${f}",sans-serif}h1,h2,h3,.tag,.callout,.rule .ic{font-family:"Rubik Dirt","${f}",sans-serif;font-weight:900;font-synthesis:none}${lang === "ko" ? "body{word-break:keep-all}" : ""}</style>`;
 }
 
+// ---------- redes e contato (site.json -> links) ----------
+// Link vazio = pendente: o botão ou o ícone dele não aparece e o gerador avisa.
+const LINKS = config.links || {};
+const REDES = { steam: "Steam", discord: "Discord", youtube: "YouTube", x: "X", tiktok: "TikTok", instagram: "Instagram" };
+const pendentes = ["steam", "discord", ...Object.keys(REDES), "email"].filter((k, i, a) => a.indexOf(k) === i && !LINKS[k]);
+if (pendentes.length) console.warn(`Links pendentes em site.json (não aparecem no site): ${pendentes.join(", ")}`);
+const fora = (href) => `href="${esc(href)}" target="_blank" rel="noopener"`;
+function botoesFinais(j) {
+  const b = [];
+  if (LINKS.steam) b.push(`<a class="btn" ${fora(LINKS.steam)}>${esc(j.final.steam)}</a>`);
+  if (LINKS.discord) b.push(`<a class="btn${b.length ? " ghost" : ""}" ${fora(LINKS.discord)}>${esc(j.final.discord)}</a>`);
+  // Sem Steam nem Discord, a chamada final fica como antes: criaturas e topo.
+  if (!b.length) b.push(`<a class="btn" href="#criaturas">${esc(j.final.cta)}</a>`, `<a class="btn ghost" href="#topo">${esc(j.final.topo)}</a>`);
+  // Só um dos dois: o segundo botão volta a ser o das criaturas.
+  else if (b.length === 1) b.push(`<a class="btn ghost" href="#criaturas">${esc(j.final.cta)}</a>`);
+  return b.join("");
+}
+function redes(j) {
+  const itens = Object.entries(REDES).filter(([k]) => LINKS[k]).map(([k, nome]) => `<li><a ${fora(LINKS[k])}>${nome}</a></li>`);
+  if (LINKS.email) itens.push(`<li><a href="mailto:${esc(LINKS.email)}">${esc(j.rodape.email)}</a></li>`);
+  if (!itens.length) return "";
+  return `<div class="redes"><p id="redes-titulo">${esc(j.rodape.redes)}</p><ul aria-labelledby="redes-titulo">${itens.join("")}</ul></div>`;
+}
+
 const modelo = ler("src/modelo.html");
 function pagina({ codigo, j }) {
   const lang = j._idioma.html_lang;
@@ -73,6 +97,8 @@ function pagina({ codigo, j }) {
     alternativos: alternativos(codigo),
     fonte_extra: CJK[lang] ? `&family=${CJK[lang].replace(/ /g, "+")}:wght@400;700;900` : "",
     estilo_extra: estiloExtra(lang),
+    botoes_finais: botoesFinais(j),
+    redes: redes(j),
     dados,
   };
   return modelo.replace(/\{\{([\w.]+)\}\}/g, (_, k) => {

@@ -227,6 +227,11 @@ nav .links a:hover{color:#fff}
 footer{background:#0a0a0b;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
 footer img{height:44px;width:auto}
+footer .redes{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-top:20px;border-top:1px solid #ffffff14}
+footer .redes p{margin:0;font-weight:600;color:#cfc8c8}
+footer .redes ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+footer .redes a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid #ffffff30;border-radius:99px;color:#cfc8c8;text-decoration:none;font-weight:600}
+footer .redes a:hover{color:#fff;border-color:var(--fl)}
 @media(max-width:900px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.sys{grid-template-columns:repeat(2,minmax(0,1fr))}.media{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}.lang{margin-left:auto}}
 @media(max-width:600px){.loop,.sys,.places,.media{grid-template-columns:minmax(0,1fr)}.shot.big{grid-column:auto;grid-row:auto}.shot.big .frame{aspect-ratio:16/9}.hero .logo{width:min(260px,80%)}.arena{padding:10px}.card .spr{width:120px;height:120px;margin:-22px auto -26px}.lucifer{grid-template-columns:minmax(0,1fr)}.roster{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
 @media(prefers-reduced-motion:reduce){.spr{animation:none}html{scroll-behavior:auto}}
@@ -382,12 +387,13 @@ footer img{height:44px;width:auto}
 <section class="final band"><div class="wrap">
   <h2>Stell das Team auf. Steig hinab.</h2>
   <p class="lead">Die Hölle ist zu groß für einen Bändiger allein.</p>
-  <div class="cta"><a class="btn" href="#criaturas">Kreaturen wählen</a><a class="btn ghost" href="#topo">Nach oben</a></div>
+  <div class="cta"><a class="btn" href="https://discord.gg/EX84FU4FV2" target="_blank" rel="noopener">Dem Discord beitreten</a><a class="btn ghost" href="#criaturas">Kreaturen wählen</a></div>
 </div></section>
 
 <footer class="band"><div class="wrap">
   <img src="../img/logo.png" alt="Hell Tamed">
   <p style="margin:0">Hell Tamed. Sammel-RPG mit automatischen Taktikkämpfen. Präsentationsseite im Aufbau, mit Grafiken aus dem Spiel.</p>
+  <div class="redes"><p id="redes-titulo">Folge Hell Tamed</p><ul aria-labelledby="redes-titulo"><li><a href="https://discord.gg/EX84FU4FV2" target="_blank" rel="noopener">Discord</a></li><li><a href="https://www.youtube.com/@HellTamed" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://x.com/hell_tamed" target="_blank" rel="noopener">X</a></li></ul></div>
 </div></footer>
 
 <script>
