@@ -103,7 +103,7 @@ ${temUrl ? `<meta property="og:url" content="${url}">\n` : ""}<meta property="og
 <meta name="twitter:image" content="${temUrl ? url : ""}img/og.jpg">
 <meta name="theme-color" content="#101012">
 <link rel="icon" href="img/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="512x512" href="img/icone-512.png">
+<link rel="icon" type="image/png" sizes="256x256" href="img/icone-256.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 ${alternativos(null)}
 <script>
