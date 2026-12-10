@@ -4,7 +4,7 @@
     "titulo": "Hell Tamed: a creature-collecting RPG with automatic tactical combat",
     "descricao": "Tame creatures, build a team of four on a 3x3 grid and descend the Nine Circles of Hell. Real-time auto battles, combo chains and Ultimates."
   },
-  "nav": { "rotulo": "Main", "como": "How it works", "combate": "Combat", "criaturas": "Creatures", "circulos": "The Circles", "sistemas": "Systems", "duvidas": "FAQ", "idioma": "Language" },
+  "nav": { "rotulo": "Main", "como": "How it works", "combate": "Combat", "criaturas": "Creatures", "circulos": "The Circles", "sistemas": "Systems", "duvidas": "FAQ", "idioma": "Language", "midia": "Media" },
   "hero": {
     "lema": "No one descends alone.",
     "texto": "A creature-collecting RPG with automatic tactical combat. Tame creatures, place a team of four on the grid and descend the Nine Circles of Hell. Victory goes to whoever builds the right team, not whoever clicks fastest."
@@ -25,6 +25,7 @@
   "passo2": { "titulo": "Descend on a hunt", "texto": "Pick the region and the difficulty. Five waves in 3 to 5 minutes, repeating on a loop." },
   "passo3": { "titulo": "Collect the loot", "texto": "Gear, materials, copies and, with luck, a wild creature willing to fight at your side." },
   "passo4": { "titulo": "Invest and go deeper", "texto": "Levels, Awakenings, the Forge and Marks. Gather the Lord's Seal and face the Circle's boss." },
+  "midia": { "titulo": "See the game in motion", "texto": "Screenshots and GIFs straight from the game in development. New images land here as Hell Tamed takes shape.", "captura": "Screenshot", "em_breve": "Coming soon", "leg_hunt": "A hunt: combo chains and an Ultimate", "leg_time": "Building the team on the 3x3 grid", "anterior": "Previous", "proximo": "Next", "fechar": "Close" },
   "combate": { "titulo": "Real-time tactical combat" },
   "regra1": { "icone": "A", "titulo": "Continuous ATB, no turns", "texto": "Every creature has its own bar. High Speed acts more often. Auto is on by default; you only choose when to fire each Ultimate and at which target." },
   "regra2": { "icone": "C", "titulo": "Combo chains", "texto": "The Basic Attack applies a condition. Allies that react to it pursue the target one after another, and the chain fills the team's mana." },
