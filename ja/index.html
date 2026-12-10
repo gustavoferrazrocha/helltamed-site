@@ -156,7 +156,9 @@ nav .links a:hover{color:#fff}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .sep{width:1px;background:#ffffff22;margin:0 4px}
 .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
-.card{background:var(--shark);border-radius:8px;padding:10px 10px 12px;border:1px solid #ffffff10;border-top:3px solid var(--r,#888);overflow:hidden}
+.card{background:var(--shark);border-radius:8px;padding:10px 10px 12px;border:1px solid #ffffff10;border-top:3px solid var(--r,#888);overflow:hidden;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .15s,border-color .15s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);border-color:#ffffff30;border-top-color:var(--r,#888)}
+.card:focus-visible{outline:2px solid var(--fl);outline-offset:2px}
 .card .spr{width:140px;height:140px;margin:-26px auto -30px}
 .card b{display:block;font-size:14px;line-height:1.25;margin-top:4px}
 .card small{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:4px}
@@ -181,6 +183,65 @@ nav .links a:hover{color:#fff}
 .places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin-top:8px}
 .places b{display:block;color:#fff}
 .places span{font-size:14px;color:#cfc8c8}
+/* forja (mini Forja Abissal + Bigorna) */
+.fj{background:linear-gradient(#0b0b10,var(--bg))}
+.fj-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;margin-top:28px;align-items:start}
+.fj-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
+.fj-top .lbl{font-size:13px;color:var(--mute);font-weight:600;margin-right:4px}
+.fj-top .chip{min-height:36px;font-size:13px;padding:0 12px}
+.fj-top .chip[aria-pressed=true]{background:var(--cr);border-color:var(--cr);color:#101012}
+.fj-item{--cr:#3d9bff;background:radial-gradient(circle at 50% 0,#2a0a0c,var(--shark) 70%);border:2px solid var(--cr);border-radius:10px;padding:18px;box-shadow:0 0 0 1px #000,0 18px 40px #0008}
+.fj-head{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center}
+.fj-ico{width:84px;height:84px;border-radius:8px;background:#0008;border:1px solid #ffffff1a;display:grid;place-items:center;position:relative}
+.fj-ico img{width:72px;height:72px;image-rendering:pixelated}
+.fj-ico .rf{position:absolute;right:-6px;top:-8px;background:var(--leg);color:#101012;font:800 13px Montserrat,sans-serif;border-radius:99px;padding:1px 7px}
+.fj-ico.bate{animation:fjbate .5s}
+@keyframes fjbate{20%{transform:rotate(-8deg) scale(1.05)}45%{transform:rotate(6deg)}70%{transform:rotate(-3deg)}}
+.fj-nome{font-family:"Rubik Dirt",Impact,sans-serif;font-size:30px;color:var(--cr);line-height:1}
+.fj-sub{font-size:13px;color:#cfc8c8;margin-top:4px}
+.fj-q{font-size:12px;color:var(--mute);margin-top:2px}
+.fj-q.rfq{color:var(--leg)}
+.fj-gr{margin-top:14px}
+.fj-gr h3{font:800 12px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 6px;display:flex;justify-content:space-between}
+.fj-af{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:left;background:#0006;border:1px solid #ffffff12;border-radius:6px;padding:8px 10px;margin-bottom:6px;color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:default}
+.fj-af .v{color:#fff}
+.fj-af .t{font:800 11px Montserrat,sans-serif;padding:2px 7px;border-radius:4px;background:#3a3a3a;color:#ddd;justify-self:end}
+.fj-af .t.t8{background:#1E8FDE;color:#fff}.fj-af .t.t9{background:var(--fl);color:#101012}.fj-af .t.ab{background:var(--tq);color:#101012}
+.fj-af .bar{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-size:11px;color:var(--mute)}
+.fj-af .bar i{flex:1;height:4px;background:#ffffff14;border-radius:2px;overflow:hidden}
+.fj-af .bar i b{display:block;height:100%;background:currentColor}
+.fj-af .pr{color:var(--tq);font-weight:800}
+.fj-af.vazio{color:var(--mute);font-style:italic;border-style:dashed;background:transparent;display:block}
+.fj-af.ab{border-color:var(--tq);box-shadow:inset 0 0 18px #64E8D122}
+.fj-af.alvo{cursor:pointer;border-color:var(--leg);box-shadow:0 0 0 1px var(--leg)}
+.fj-af.alvo:hover{background:#ff8a2a1f}
+.fj-af.novo{animation:fjnovo .9s}
+@keyframes fjnovo{from{background:#F25D2755;border-color:var(--fl)}}
+.fj-big{margin-top:16px;padding-top:14px;border-top:1px solid #ffffff14;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.fj-big .n{font-family:"Rubik Dirt",Impact,sans-serif;font-size:40px;color:var(--leg);line-height:1;min-width:64px;text-align:center}
+.fj-big h3{font-size:20px;color:#fff}
+.fj-big p{font-size:12px;color:var(--mute);margin:2px 0 0}
+.fj-big .trilha{display:flex;gap:3px;margin-top:6px}
+.fj-big .trilha span{flex:1;height:6px;border-radius:2px;background:#ffffff18}
+.fj-big .trilha span.seg{background:#3FC86A55}.fj-big .trilha span.on{background:var(--leg)}
+.fj-big .btn{min-height:44px;padding:0 16px}
+.fj-pan h3.tt{font-size:22px;color:#fff;margin-bottom:10px}
+.fj-moedas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fj-m{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 10px;align-items:center;text-align:left;background:var(--shark);border:1px solid #ffffff14;border-radius:8px;padding:8px 10px;color:var(--ink);cursor:pointer;font:600 13px/1.35 Montserrat,sans-serif;min-height:64px}
+.fj-m img{grid-row:span 2;width:40px;height:40px;image-rendering:pixelated}
+.fj-m b{color:#fff;font-size:14px}
+.fj-m span{color:#b9b2b2;font-size:12px;font-weight:400}
+.fj-m:hover{border-color:#ffffff40}
+.fj-m[aria-pressed=true]{border-color:var(--leg);background:#2a1608;box-shadow:0 0 0 1px var(--leg)}
+.fj-log{margin-top:12px;min-height:76px;background:#0008;border:1px solid #ffffff12;border-radius:8px;padding:10px 12px;font-size:14px}
+.fj-log p{margin:0}
+.fj-log .esc{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.fj-log .esc button{min-height:40px}
+.fj-log .ruim{color:#ff8a8a}.fj-log .bom{color:#8ef0a8}.fj-log .ab{color:var(--tq);font-weight:800}
+.fj-gast{font-size:12px;color:var(--mute);margin-top:8px}
+.fj-nota{font-size:13px;color:var(--mute);margin-top:18px;max-width:none}
+@media(max-width:900px){.fj-grid{grid-template-columns:minmax(0,1fr)}.fj-pan{order:-1}}
+@media(max-width:600px){.fj-moedas{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.fj-m{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;min-height:0;padding:8px 4px;gap:4px}.fj-m img{grid-row:auto;width:32px;height:32px}.fj-m b{font-size:11px;line-height:1.2;hyphens:auto;overflow-wrap:break-word}.fj-m span{display:none}.fj-big{grid-template-columns:auto minmax(0,1fr)}.fj-big .btn{grid-column:1/-1;justify-content:center}.fj-head{grid-template-columns:64px minmax(0,1fr)}.fj-ico{width:64px;height:64px}.fj-ico img{width:56px;height:56px}.fj-nome{font-size:26px}.fj-item{padding:14px}}
 /* systems */
 .sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
 .sys article{background:var(--shark);border-radius:8px;padding:20px;border:1px solid #ffffff12}
@@ -213,6 +274,34 @@ nav .links a:hover{color:#fff}
 .lightbox p{text-align:center;margin:10px auto 0;font-weight:600}
 .lightbox .lb-bar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
 .lightbox button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:var(--shark);color:#fff;font-size:20px;cursor:pointer}
+/* ficha da criatura */
+.ficha{max-width:min(980px,94vw);width:100%;max-height:92vh;padding:0;border:1px solid #ffffff1a;border-top:4px solid var(--r,#888);border-radius:12px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.ficha::backdrop{background:#000c}
+.fi-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;gap:8px;padding:10px 10px 0;pointer-events:none}
+.fi-bar button{pointer-events:auto;width:40px;height:40px;border-radius:50%;border:1px solid #ffffff40;background:var(--shark);color:#fff;font-size:18px;cursor:pointer}
+.fi-bar button:hover{border-color:var(--fl)}
+.fi-topo{display:flex;align-items:center;gap:18px;padding:0 24px;margin-top:-30px}
+.fi-topo .spr{flex:0 0 170px;width:170px;height:170px;margin:-8px -12px -18px -20px}
+.fi-topo h3{font-size:clamp(26px,4vw,38px);line-height:1.05;margin:0 0 8px}
+.fi-tags{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;font-weight:600}
+.fi-tags .rar{color:var(--r);font-weight:800}
+.fi-corpo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px;padding:18px 24px 24px}
+.ficha h4{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.barra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin-bottom:10px;font-size:14px}
+.barra b{font-variant-numeric:tabular-nums}
+.barra i{grid-column:1/-1;height:6px;border-radius:3px;background:#ffffff14;overflow:hidden}
+.barra i::before{content:"";display:block;height:100%;width:var(--p);background:var(--c);border-radius:3px}
+.fi-lista{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;margin:16px 0 0;font-size:14px}
+.fi-lista dt{color:#cfc8c8}.fi-lista dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.fi-nota{font-size:12px;color:var(--mute);margin:14px 0 0}
+.hab{background:var(--shark);border-radius:8px;padding:12px 14px;margin-bottom:10px;border-left:3px solid var(--hc,#ffffff30)}
+.hab header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.hab .slot{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--hc,var(--mute))}
+.hab b{font-size:16px}
+.hab .custo{margin-left:auto;font-size:12px;color:var(--mp);font-weight:700}
+.hab p{margin:6px 0 0;font-size:14px;line-height:1.55;color:#d8d2d2}
+.hab .kw{font-weight:700;color:#fff}
+@media(max-width:700px){.fi-corpo{grid-template-columns:minmax(0,1fr);padding:14px 16px 18px}.fi-topo{padding:0 16px;gap:10px}.fi-topo{margin-top:0}.fi-bar{background:linear-gradient(var(--bg) 75%,#10101200);padding-bottom:6px}.fi-topo .spr{flex-basis:120px;width:120px;height:120px;margin:-4px -10px -14px -16px}}
 /* faq */
 .faq details{border-bottom:1px solid #ffffff1a;padding:16px 0}
 .faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -334,12 +423,12 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
   <!-- Para trocar um placeholder: copie o arquivo para img/midia/ e ponha o nome em data-src
        (ex.: data-src="hunt.mp4"). Aceita .png .jpg .webp .gif .mp4 .webm; vídeo toca mudo e em loop. -->
   <div class="media" id="media">
-    <figure class="shot big" data-src="" style="--bgimg:url(../img/cir/region_wrath.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>ハント：連鎖コンボとアルティメット</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_limbo.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>3x3グリッドでチームを編成</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url(../img/refugio.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>地獄の隠れ家</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_greed.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>鉱山</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_heresy.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>鍛冶場と金床</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url(../img/cir/region_traitor_lake.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>アカウントツリー</figcaption></figure>
+    <figure class="shot big" data-src="hunt.mp4" style="--bgimg:url(../img/cir/region_wrath.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>ハント：連鎖コンボとアルティメット</figcaption></figure>
+    <figure class="shot" data-src="time.mp4" style="--bgimg:url(../img/cir/region_limbo.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>3x3グリッドでチームを編成</figcaption></figure>
+    <figure class="shot" data-src="refugio.jpg" style="--bgimg:url(../img/refugio.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>地獄の隠れ家</figcaption></figure>
+    <figure class="shot" data-src="mina.jpg" style="--bgimg:url(../img/cir/region_greed.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>鉱山</figcaption></figure>
+    <figure class="shot" data-src="forja.jpg" style="--bgimg:url(../img/cir/region_heresy.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>鍛冶場と金床</figcaption></figure>
+    <figure class="shot" data-src="arvore.jpg" style="--bgimg:url(../img/cir/region_traitor_lake.jpg)"><span class="kind">スクリーンショット</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>近日公開</span></div><figcaption>アカウントツリー</figcaption></figure>
   </div>
   <dialog class="lightbox" id="lightbox" aria-label="ゲームの動きを見る">
     <div class="lb-bar"><button type="button" id="lbPrev" aria-label="前へ">‹</button><button type="button" id="lbNext" aria-label="次へ">›</button><button type="button" id="lbClose" aria-label="閉じる">✕</button></div>
@@ -385,6 +474,14 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
   <div class="filters" id="filters"></div>
   <p class="count" id="count"></p>
   <div class="roster" id="roster"></div>
+  <dialog class="ficha" id="ficha" aria-labelledby="fiNome">
+    <div class="fi-bar"><button type="button" id="fiPrev" aria-label="前へ">‹</button><button type="button" id="fiNext" aria-label="次へ">›</button><button type="button" id="fiClose" aria-label="閉じる">✕</button></div>
+    <div class="fi-topo"><div class="spr" id="fiSpr"></div><div><h3 id="fiNome"></h3><div class="fi-tags" id="fiTags"></div></div></div>
+    <div class="fi-corpo">
+      <section><h4>基本ステータス</h4><div id="fiAtr"></div><p class="fi-nota">レアリティ・レベル・装備のボーナスを含まない基本値です。</p></section>
+      <section><h4>スキル</h4><div id="fiHab"></div></section>
+    </div>
+  </dialog>
 </div></section>
 
 <section class="band" id="circulos" style="background:linear-gradient(var(--bg),#0b0b10)"><div class="wrap">
@@ -409,6 +506,24 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
       <div><b>亡者の広間</b><span>ギルドの本拠地</span></div>
     </div>
   </div>
+</div></section>
+
+<section class="band fj" id="forja"><div class="wrap">
+  <h2>深淵の鍛冶場</h2>
+  <p class="lead" style="margin-top:12px">レベル80の剣でゲームのクラフトを試してみよう。カレンシーはそれぞれ一つのことだけをします：追加、リロール、削除、保護、ティア上昇。レアリティを変えるものはありません。</p>
+  <div class="fj-grid">
+    <div>
+      <div class="fj-top" id="fjRar"><span class="lbl">ドロップのレアリティ</span></div>
+      <div class="fj-item" id="fjItem"></div>
+    </div>
+    <div class="fj-pan">
+      <h3 class="tt">鍛冶場の力</h3>
+      <div class="fj-moedas" id="fjMoedas"></div>
+      <div class="fj-log" id="fjLog" aria-live="polite"></div>
+      <p class="fj-gast" id="fjGast"></p>
+    </div>
+  </div>
+  <p class="fj-nota">サイト用の簡易版：レベル80の剣1本、12種のカレンシーのうち8種、在庫は無限。ゲームではハントでドロップし、精錬には鉱山の鉱石を使います。</p>
 </div></section>
 
 <section class="band" id="sistemas"><div class="wrap">
@@ -470,7 +585,7 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
 
 <script>
 {
-const R="../",LANG="ja",T={"el":{"agua":"水","fogo":"火","terra":"土","ar":"風","luz":"光","trevas":"闇"},"raridade":{"comum":"コモン","incomum":"アンコモン","raro":"レア","epico":"エピック","lendario":"レジェンダリー"},"papel":{"tank":"タンク","dano":"アタッカー","suporte":"サポート","controle":"コントロール","especial":"特殊"},"criatura":{"agua_viva_errante":"漂うクラゲ","aranha_tecela":"機織りグモ","baiacu_inflavel":"ふくらむフグ","beija_flor_fulgurante":"閃光ハチドリ","bisao_brasado":"残り火のバイソン","bode_do_farol":"灯台のヤギ","camaleao_prismatico":"プリズムカメレオン","capivara_herbalista":"薬草師カピバラ","caranguejo_ermitao":"ヤドカリ","carneiro_montes":"山の雄羊","cervo_pactuado":"契約の牡鹿","coruja_acolita":"侍祭フクロウ","coruja_bibliotecaria":"司書フクロウ","doninha_incendiaria":"火付けイタチ","dragao_de_komodo":"コモドドラゴン","escorpiao_necrosante":"壊死のサソリ","esquilo_estoquista":"ため込みリス","fenix_cinerea":"灰のフェニックス","formiga_rainha":"深淵の女王アリ","galo_pugilista":"ボクサー雄鶏","gamba_fedorento":"くさいスカンク","garca_do_santuario":"聖域のサギ","gaviao_mergulhador":"急降下タカ","golfinho_brincalhao":"おちゃめなイルカ","gralha_imitadora":"ものまねカラス","grilo_bardo":"吟遊コオロギ","javali_ferrabras":"鉄砕きイノシシ","lemure_sonambulo":"夢遊キツネザル","lince_das_brasas":"残り火のオオヤマネコ","louva_a_deus_ceifador":"死神カマキリ","mariposa_noturna":"夜の蛾","morcego_abafador":"消音コウモリ","ourico_abissal":"深淵のハリネズミ","pangolim_inviolavel":"不壊のセンザンコウ","pavao_ilusionista":"幻術師クジャク","pinguim_enfermeiro":"看護ペンギン","polvo_relojoeiro":"時計職人のタコ","raposa_nove_planos":"九界のキツネ","rinoceronte_implacavel":"容赦なきサイ","salamandra_incendiaria":"業火のサラマンダー","sapo_pestilento":"疫病ガエル","tartaruga_guardia":"守護ガメ","tatu_escudeiro":"従者アルマジロ","texugo_do_mel":"ラーテル","toupeira_escavadora":"穴掘りモグラ","tubarao_abissal":"深淵のサメ","vaca_cozinheira":"料理人ウシ","vaga_lume_lanterneiro":"ランタンホタル","vespa_assassina":"暗殺スズメバチ"},"pet":{"fagulha_abissal":"深淵の火花","alma_perdida":"迷える魂","caveirinha":"ちびドクロ","sopro_errante":"さまよう吐息","glutinho":"くいしんぼ","verme_de_lama":"泥ミミズ","moedinha_mordedora":"かみつきコイン","bau_faminto":"腹ぺこ宝箱","bolha_do_estige":"ステュクスの泡","diabrete_ranzinza":"ひねくれ小鬼","vela_herege":"異端のロウソク","fogo_fatuo":"ディースの鬼火","sanguessuga_rubra":"紅いヒル","chifrinho":"ちびツノ","mascara_trapaceira":"いかさま仮面","lagrima_congelada":"凍った涙"},"circulos":[["辺獄の野","辺獄","光","疲弊","ベリアル"],["欲望の谷","色欲","風","沈黙","アスモデウス"],["ケルベロスの沼地","暴食","水","毒","ベルゼブブ"],["プルトスの岩場","強欲","土","重荷","マモン"],["ステュクスの泥沼","憤怒","闇","出血","プレギュアス"],["ディースの都","異端","火","火傷","エリニュス"],["血の川","暴力","火と水","狩人の印","アモン"],["マーレボルジェ","欺瞞","闇と風","狙われた獲物","ゲーリュオン"],["裏切り者の湖","裏切り","水と風","拘束","リヴァイアサン"]],"ui":{"todos":"すべて","contagem":{"one":"{n}体のクリーチャー","other":"{n}体のクリーチャー"},"pecado":"罪：{pecado}。属性：{elemento}。","condicao":"新しい状態異常：{condicao}。","senhor":"主：{senhor}、レベル{nivel}","wave":"ウェーブ {n} / 5","combo":"コンボ"}};
+const R="../",LANG="ja",T={"el":{"agua":"水","fogo":"火","terra":"土","ar":"風","luz":"光","trevas":"闇"},"raridade":{"comum":"コモン","incomum":"アンコモン","raro":"レア","epico":"エピック","lendario":"レジェンダリー"},"papel":{"tank":"タンク","dano":"アタッカー","suporte":"サポート","controle":"コントロール","especial":"特殊"},"criatura":{"agua_viva_errante":"漂うクラゲ","aranha_tecela":"機織りグモ","baiacu_inflavel":"ふくらむフグ","beija_flor_fulgurante":"閃光ハチドリ","bisao_brasado":"残り火のバイソン","bode_do_farol":"灯台のヤギ","camaleao_prismatico":"プリズムカメレオン","capivara_herbalista":"薬草師カピバラ","caranguejo_ermitao":"ヤドカリ","carneiro_montes":"山の雄羊","cervo_pactuado":"契約の牡鹿","coruja_acolita":"侍祭フクロウ","coruja_bibliotecaria":"司書フクロウ","doninha_incendiaria":"火付けイタチ","dragao_de_komodo":"コモドドラゴン","escorpiao_necrosante":"壊死のサソリ","esquilo_estoquista":"ため込みリス","fenix_cinerea":"灰のフェニックス","formiga_rainha":"深淵の女王アリ","galo_pugilista":"ボクサー雄鶏","gamba_fedorento":"くさいスカンク","garca_do_santuario":"聖域のサギ","gaviao_mergulhador":"急降下タカ","golfinho_brincalhao":"おちゃめなイルカ","gralha_imitadora":"ものまねカラス","grilo_bardo":"吟遊コオロギ","javali_ferrabras":"鉄砕きイノシシ","lemure_sonambulo":"夢遊キツネザル","lince_das_brasas":"残り火のオオヤマネコ","louva_a_deus_ceifador":"死神カマキリ","mariposa_noturna":"夜の蛾","morcego_abafador":"消音コウモリ","ourico_abissal":"深淵のハリネズミ","pangolim_inviolavel":"不壊のセンザンコウ","pavao_ilusionista":"幻術師クジャク","pinguim_enfermeiro":"看護ペンギン","polvo_relojoeiro":"時計職人のタコ","raposa_nove_planos":"九界のキツネ","rinoceronte_implacavel":"容赦なきサイ","salamandra_incendiaria":"業火のサラマンダー","sapo_pestilento":"疫病ガエル","tartaruga_guardia":"守護ガメ","tatu_escudeiro":"従者アルマジロ","texugo_do_mel":"ラーテル","toupeira_escavadora":"穴掘りモグラ","tubarao_abissal":"深淵のサメ","vaca_cozinheira":"料理人ウシ","vaga_lume_lanterneiro":"ランタンホタル","vespa_assassina":"暗殺スズメバチ"},"pet":{"fagulha_abissal":"深淵の火花","alma_perdida":"迷える魂","caveirinha":"ちびドクロ","sopro_errante":"さまよう吐息","glutinho":"くいしんぼ","verme_de_lama":"泥ミミズ","moedinha_mordedora":"かみつきコイン","bau_faminto":"腹ぺこ宝箱","bolha_do_estige":"ステュクスの泡","diabrete_ranzinza":"ひねくれ小鬼","vela_herege":"異端のロウソク","fogo_fatuo":"ディースの鬼火","sanguessuga_rubra":"紅いヒル","chifrinho":"ちびツノ","mascara_trapaceira":"いかさま仮面","lagrima_congelada":"凍った涙"},"circulos":[["辺獄の野","辺獄","光","疲弊","ベリアル"],["欲望の谷","色欲","風","沈黙","アスモデウス"],["ケルベロスの沼地","暴食","水","毒","ベルゼブブ"],["プルトスの岩場","強欲","土","重荷","マモン"],["ステュクスの泥沼","憤怒","闇","出血","プレギュアス"],["ディースの都","異端","火","火傷","エリニュス"],["血の川","暴力","火と水","狩人の印","アモン"],["マーレボルジェ","欺瞞","闇と風","狙われた獲物","ゲーリュオン"],["裏切り者の湖","裏切り","水と風","拘束","リヴァイアサン"]],"ui":{"todos":"すべて","contagem":{"one":"{n}体のクリーチャー","other":"{n}体のクリーチャー"},"pecado":"罪：{pecado}。属性：{elemento}。","condicao":"新しい状態異常：{condicao}。","senhor":"主：{senhor}、レベル{nivel}","wave":"ウェーブ {n} / 5","combo":"コンボ"},"ficha":{"abrir":"詳細を見る：{nome}","atributos":"基本ステータス","habilidades":"スキル","nota":"レアリティ・レベル・装備のボーナスを含まない基本値です。","vida":"HP","poder":"パワー","velocidade":"スピード","defesa":"防御","critico":"会心率","dano_critico":"会心ダメージ","penetracao":"貫通","cura":"回復力","resist_efeitos":"効果耐性","roubo":"ライフスティール","resistencias":"属性耐性","basico":"通常攻撃","passiva":"パッシブ","perseguicao":"追撃","ultimate":"アルティメット","mana":"マナ {n}","recarga":"クールダウン：{n} サイクル"},"fichas":{"agua_viva_errante":{"a":{"hp_max":733,"power":90,"speed":106,"defense":48,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":13.5},"r":{"agua":15},"h":[["触糸","パワーの12 + 45%の【水】属性ダメージと【毒】2。対象を【浮遊】にする。",null,null],["半透明の体","【毒】を受けた敵は25%の確率で彼女への攻撃を外す。",null,null],["刺す抱擁","【ノックバック】状態の敵を追撃：パワーの15 + 50%の【水】属性ダメージを与え、【浮遊】にする。対象の【毒】が3以上なら、さらに【沈黙】1サイクル。",null,null],["毒の開花","敵全員に【毒】3。すでに【毒】が5以上あった敵は【沈黙】2サイクル。",40,3]]},"aranha_tecela":{"a":{"hp_max":1107,"power":97,"speed":105,"defense":48,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":10.5},"r":{"trevas":15},"h":[["毒牙","対象に【毒】を3スタック付与する。",null,null],["疫病の巣網","クモの【毒】は【マーク】を受けた敵に50%多くダメージを与える。",null,null],["昇る巣網","【打ち上げ】状態の敵を追撃：パワーの15 + 50%の【闇】属性ダメージを与え、空中に留めて【浮遊】にする。",null,null],["穢れた巣","【敵全員】に【毒】を3スタック付与する。",40,4]]},"baiacu_inflavel":{"a":{"hp_max":757,"power":88,"speed":104,"defense":49,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":11.5},"r":{"agua":15},"h":[["トゲ","パワーの17 + 63%の【水】属性ダメージと【毒】1。対象を【ノックバック】にする。",null,null],["膨張","攻撃を受けたとき、30%の確率で攻撃者に【毒】2。",null,null],["膨らみアタック","【打ち上げ】状態の敵を追撃：パワーの21 + 70%の【水】属性ダメージを与え、【ノックバック】にする。",null,null],["破裂","敵全員にパワーの94 + 238%の【水】属性ダメージと【毒】3。フグは自分のHPの15%を失う。メインの対象は【ノックバック】。",100,5]]},"beija_flor_fulgurante":{"a":{"hp_max":672,"power":101,"speed":127,"defense":38,"crit_chance":0.16,"crit_damage":0.64,"heal_power":1,"resist_efeitos":6},"r":{"luz":15},"h":[["稲妻のくちばし","素早いひと突き：パワーの17 + 91%の【光】属性ダメージ、【会心】率+20%。対象を【ノックバック】にする。",null,null],["完璧なリズム","直前の通常攻撃と同じ敵への通常攻撃ごとに【リズム】1を得る（新しい対象への最初の攻撃も数える）。【リズム】3で次の通常攻撃が確定【会心】になり、すべて消費する。対象を変えるとカウントは最初から。アルティメットを使うとリセット。",null,null],["きらめく突き","【ダウン】状態の敵を追撃：パワーの21 + 84%の【光】属性ダメージを与え、押し返して【ノックバック】にする。",null,null],["翼の超活性","ハチドリが全エネルギーを解き放つ：3サイクルの間スピード+60%。",30,3]]},"bisao_brasado":{"a":{"hp_max":965,"power":61,"speed":82,"defense":158,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1,"resist_efeitos":1},"r":{"fogo":15},"h":[["くすぶる角","パワーの18 + 55%の【火】属性ダメージと【燃焼】。対象を【ノックバック】にする。",null,null],["内なる炉","【燃焼】状態の敵1体につき防御+3%（最大4体）。",null,null],["踏みつけ","【ダウン】状態の敵を追撃：パワーの15 + 50%の【火】属性ダメージを与え、【ノックバック】にする。",null,null],["深紅の暴走","対象の列全体を踏み荒らす：全員にパワーの47 + 140%の【火】属性ダメージと【燃焼】。すでに燃えていた敵は【疲弊】を受ける。メインの対象は【ノックバック】。",60,4]]},"bode_do_farol":{"a":{"hp_max":1288,"power":75,"speed":97,"defense":28,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.71,"resist_efeitos":91.5},"r":{"luz":15},"h":[["光る頭突き","パワーの16 + 50%の【光】属性ダメージ。さらにHP割合が最も低い味方が、最大HPの5%の【シールド】を2サイクル得る。対象を【打ち上げ】にする。",null,null],["群れの守り手","戦闘開始時、【味方全員】（ヤギを含む）が最大HPの30%の【シールド】を得る。尽きるまで持続する。",null,null],["崖跳び","【ダウン】状態の敵を追撃：パワーの15 + 50%の【光】属性ダメージを与え、崖から放り出して【打ち上げ】にする。",null,null],["守られた群れ","ヤギが灯台の光を掲げる：【味方全員】が最大HPの21%の【シールド】を2サイクル得る。",55,6]]},"camaleao_prismatico":{"a":{"hp_max":712,"power":103,"speed":107,"defense":42,"crit_chance":0.1,"crit_damage":0.57,"heal_power":1,"resist_efeitos":6},"r":{"luz":15},"h":[["プリズムバースト","エネルギーの球：パワーの20 + 98%のダメージを【火】【水】【土】【風】【光】【闇】に均等に分けて与える（各部分は、その属性に対する対象の相性と耐性を反映する）。",null,null],["属性モザイク","味方がまだ記録されていない属性で敵に命中するたび、カメレオンはその属性を【カラー】として保存する（最大3種類）。【カラー】1つにつき与ダメージ+5%。カメレオンのアルティメットは【カラー】をすべて消費する。",null,null],["万華鏡の跳躍","【浮遊】状態の敵を追撃：パワーの21 + 84%のダメージを6属性に分けて与え、対象を【ダウン】にする。",null,null],["プリズムの大災厄","全属性を一度に爆発させる：【敵全員】にパワーの87 + 245%のダメージを6属性に分けて与え、保存した【カラー】1つにつき+10%。【カラー】を消費する。メインの対象は【ダウン】。",70,4]]},"capivara_herbalista":{"a":{"hp_max":1273,"power":76,"speed":98,"defense":42,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.99,"resist_efeitos":91.5},"r":{"terra":15},"h":[["活力の葉","HPが最も低い味方に【活力の葉】を置く（味方1人につき最大3枚）：葉1枚ごとに毎秒最大HPの1.5%を回復し、新しい葉を置くたびに10秒が更新される。",null,null],["分け合う薬草","カピバラが立っている間、チームのサポート全員（自身を含む）の回復力+25%。",null,null],["跳ねる根","【ダウン】状態の敵を追撃：パワーの21 + 70%の【土】属性ダメージを与え、打ち上げて【打ち上げ】にする。",null,null],["自然の爆発","選んだ味方の【活力の葉】をすべて弾けさせる：葉1枚につき210回復（210、420、630）。",30,2]]},"caranguejo_ermitao":{"a":{"hp_max":912,"power":60,"speed":85,"defense":164,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1},"r":{"agua":15},"h":[["ハサミ","パワーの16 + 55%の【水】属性ダメージ。対象を【浮遊】にする。",null,null],["取り替えた殻","HPの20%の【シールド】を持って戦闘を開始する。シールドが壊れると、攻撃者が【ノックバック】になる（コンボを開く）。",null,null],["流れの中のハサミ","【打ち上げ】状態の敵を追撃：パワーの15 + 50%の【水】属性ダメージを与え、【浮遊】にする。",null,null],["新しい家","HPの13%の【シールド】を張り直し、2サイクルの間防御+20%。",25,3]]},"carneiro_montes":{"a":{"hp_max":923,"power":61,"speed":88,"defense":155,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1},"r":{"ar":15},"h":[["頭突き","パワーの25 + 77%の【風】属性ダメージと【ノックバック】。",null,null],["厚い羊毛","ヒツジが【ノックバック】を与えるたび、HPの6%の【シールド】を得る（1サイクルに最大3回）。",null,null],["山の突進","【打ち上げ】状態の敵を追撃：パワーの21 + 70%の【風】属性ダメージを与え、【ノックバック】にする。",null,null],["角の雪崩","対象とその列の全員がパワーの38 + 105%の【風】属性ダメージを受け、【ダウン】になる。",40,3]]},"cervo_pactuado":{"a":{"hp_max":759,"power":97,"speed":100,"defense":45,"crit_chance":0.09,"crit_damage":0.57,"heal_power":1,"resist_efeitos":8},"r":{"terra":15},"h":[["共同の狩り","シカが角で攻撃し（パワーの10 + 40%の【土】属性ダメージ）、【オオカミ】が生きていれば同じ対象に噛みついてとどめを刺す（パワーの12 + 55%）。オオカミがいなければ角のみ。",null,null],["群れの盟約","シカは相棒の【オオカミ】を自分の前のマス（または最も近い空きマス）に置いて戦闘を開始する。オオカミは独自のHP（シカの最大HPの50%）を持ち、自分の手番はなくシカと一緒に攻撃する。マスを占めるため、列で後ろにいる者を守る。HPが0になると消える。",null,null],["連携の飛びかかり","【浮遊】状態の敵を追撃：シカが角で攻撃し（パワーの10 + 35%の【土】属性ダメージ）、【オオカミ】が生きていれば噛みつき（パワーの8 + 35%）、対象を【ダウン】にする。",null,null],["盟約の呼び声","場に【オオカミ】がいなければ、シカの前のマスか最も近い空きマスに相棒を再召喚する（HP満タン）。オオカミが場にいれば、両者で選んだ敵を同時に攻撃する：シカからパワーの26 + 70%の【土】属性ダメージ、オオカミから26 + 70%。対象を【ダウン】にする。",35,2]]},"coruja_acolita":{"a":{"hp_max":1200,"power":82,"speed":110,"defense":25,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.99,"resist_efeitos":91.5},"r":{"luz":15},"h":[["癒しの羽根","HP割合が最も低い味方を回復力の35 + 40%回復する。",null,null],["祖先の知恵","フクロウの回復は3回に1回、50%強くなる。",null,null],["天空ダイブ","【ノックバック】状態の敵を追撃：パワーの15 + 50%の【光】属性ダメージを与え、宙に持ち上げて【打ち上げ】にする。",null,null],["月の祝福","選んだ味方の弱体を【すべて】解除する。",25,2]]},"coruja_bibliotecaria":{"a":{"hp_max":1179,"power":88,"speed":109,"defense":24,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.71,"resist_efeitos":91.5},"r":{"ar":15},"h":[["知識の奪取","パワーの14 + 50%の【風】属性ダメージを与え、敵チームからマナを20奪って自チームに加える。対象を【打ち上げ】にする。",null,null],["血統","チームはマナ+30で戦闘を開始する。",null,null],["ついばみ","【ダウン】状態の敵を追撃：パワーの15 + 50%の【風】属性ダメージを与え、放り上げて【打ち上げ】にする。",null,null],["祖先の学識","選んだ味方のアルティメットがすぐに使用可能になる：クールダウンがリセットされる（マナは引き続き必要）。",25,3]]},"doninha_incendiaria":{"a":{"hp_max":723,"power":88,"speed":110,"defense":48,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":11.5},"r":{"fogo":15},"h":[["熱い噛みつき","パワーの20 + 70%の【火】属性ダメージと【燃焼】。対象を【打ち上げ】にする。",null,null],["跳ねる火花","イタチの【燃焼】が終わると、別の敵に飛び移る。",null,null],["残り火の跳躍","【ノックバック】状態の敵を追撃：パワーの21 + 70%の【火】属性ダメージを与え、【打ち上げ】にする。",null,null],["残り火の軌跡","敵の前列に【燃焼】。すでに燃えていた敵は1サイクル【拘束】される。",45,4]]},"dragao_de_komodo":{"a":{"hp_max":935,"power":63,"speed":85,"defense":153,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1},"r":{"terra":15},"h":[["敗血の噛みつき","パワーの16 + 50%の【土】属性ダメージと【毒】2。対象を【ダウン】にする。",null,null],["腐臭の唾液","【毒】を受けた敵がコモドに与えるダメージ-10%。",null,null],["足払い","【浮遊】状態の敵を追撃：パワーの15 + 50%の【土】属性ダメージを与え、【ダウン】にする。",null,null],["忍耐の一撃","パワーの84 + 225%の【土】属性ダメージと【毒】3。コモドは対象の【毒】1つにつき最大HPの3%を回復する。対象を【ダウン】にする。",80,5]]},"escorpiao_necrosante":{"a":{"hp_max":1134,"power":100,"speed":106,"defense":44,"crit_chance":0.1,"crit_damage":0.57,"heal_power":1,"resist_efeitos":6},"r":{"trevas":15},"h":[["注入針","直接ダメージなしで、敵に【毒】を2スタック注入する。",null,null],["濃縮毒素","サソリがすでに毒状態の敵に【毒】を与えると、追加で1スタック入る（対象ごと、スキルごとに1回）。",null,null],["貫く尾","【ダウン】状態の敵を追撃：【毒】を2スタック与え、尾で払いのけて【ノックバック】にする。",null,null],["毒の起爆","【敵全員】の【毒】を起爆する：各スタックが毒1サイクル分（3秒）のダメージを即座に与え、消費される。直接ダメージなし。メインの対象は【ノックバック】。",30,2]]},"esquilo_estoquista":{"a":{"hp_max":1181,"power":92,"speed":102,"defense":24,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.84,"resist_efeitos":87.5},"r":{"terra":15},"h":[["投げクルミ","パワーの12 + 40%の【土】属性ダメージ。チームはマナを3得る。対象を【ダウン】にする。",null,null],["食料庫","上限を超えるマナは【クルミ】になり（最大30）、マナが30%を下回ると自動で戻る。",null,null],["枝跳び","【ノックバック】状態の敵を追撃：パワーの15 + 50%の【土】属性ダメージを与え、【ダウン】にする。",null,null],["冬の宴","【クルミ】を消費する：【クルミ】1つにつきチームのHPを2%回復し、半分をマナとして戻す。",35,3]]},"fenix_cinerea":{"a":{"hp_max":713,"power":113,"speed":100,"defense":41,"crit_chance":0.12,"crit_damage":0.57,"heal_power":1,"resist_efeitos":12},"r":{"fogo":15},"h":[["残り火の羽根","パワーの14 + 85%の【火】属性ダメージ。フェニックスは最大HPの2%を支払い、それが【蓄えた残り火】になる。対象を【打ち上げ】にする。",null,null],["灰からの再生","ウェーブごとに1回、倒れるとフェニックスは同じマスで【灰の卵】になる：最大HPの20%、防御2倍、状態異常と弱体に無効。卵の3回目の行動で、HP30%と満タンのゲージで復活する。卵が壊されると完全に倒れる。",null,null],["二面の滑空","【ダウン】と【打ち上げ】状態の敵を、コンボごとにそれぞれ1回追撃する（自分自身に連鎖可能）。【ダウン】に対して：パワーの15 + 60%の【火】属性ダメージを与え、対象を【打ち上げ】にする。【打ち上げ】に対して：同じダメージで対象を叩き落とし【ダウン】にする。",null,null],["第八の飛翔","【任意】の敵を選ぶ（前列を貫通）。フェニックスは1を超えるHPをすべて消費して【蓄えた残り火】に変え、パワーの132 + 475% + 【蓄えた残り火】の2.5倍の【火】属性ダメージを与える（ボス相手は残り火の効果が半分）。その後HP1で2サイクルの間【生ける灰】になる：回復もシールドも受けられない。対象を【打ち上げ】にする。",100,5]]},"formiga_rainha":{"a":{"hp_max":1041,"power":56,"speed":81,"defense":161,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1,"resist_efeitos":2},"r":{"trevas":15},"h":[["コロニーの号令","パワーの18 + 55%の【闇】属性ダメージ。通常攻撃3回ごとに空きマスで【働きアリ】が孵化する。守り手のいない列の前衛を優先（生存は最大3体）。対象を【ダウン】にする。",null,null],["コロニー","女王は各ウェーブを最も手薄な列に【働きアリ】2体を置いて開始する。働きアリ：女王のHPの25%、女王の防御、スピードの80%。自ら攻撃・追撃し、列をふさぐ。働きアリが倒れると、女王は最大HPの4%を回復する。",null,null],["うごめく群れ","女王が【ノックバック】状態の敵を追撃：パワーの15 + 50%の【闇】属性ダメージを与え、叩き伏せて【ダウン】にする。各【働きアリ】は【ダウン】状態の敵を追撃し（女王のパワーの6 + 25%）、【ノックバック】にする。コンボごとに各1回。",null,null],["生ける橋","コロニーを【働きアリ】3体まで補充する。3サイクルの間（【生ける橋】）、味方が受けるはずの攻撃はすべて女王と生存中の働きアリで均等に分担され、女王は防御+30%。",45,4]]},"galo_pugilista":{"a":{"hp_max":908,"power":64,"speed":91,"defense":144,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1},"r":{"ar":15},"h":[["挑発ジャブ","パワーの22 + 77%の【風】属性ダメージを与え、オンドリは【怒り】を1スタック得る。対象を【ノックバック】にする。",null,null],["闘鶏の血","敵から直接ダメージを受けるたびに【怒り】を1スタック得る：1スタックにつきパワー+5%、防御+5%、最大5スタック（+25%）。",null,null],["カウンター","【ダウン】状態の敵を追撃：パワーの21 + 70%の【風】属性ダメージ、【怒り】1スタックにつきダメージ+10%。対象を【ノックバック】にする。",null,null],["ノックアウト！","選んだ敵への強烈な一撃：パワーの122 + 364%の【風】属性ダメージ、【怒り】1スタックにつきダメージ+20%（最大+100%）。【怒り】をすべて消費する。対象を【ノックバック】にする。",60,4]]},"gamba_fedorento":{"a":{"hp_max":733,"power":89,"speed":105,"defense":49,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":11.5},"r":{"trevas":15},"h":[["悪臭の雲","パワーの12 + 45%の【闇】属性ダメージと【悪臭】：対象は10%の確率で攻撃を外す。対象を【浮遊】にする。",null,null],["残り香","【悪臭】を受けた敵がアルティメットを使うと、1サイクル【沈黙】する（敵ごとに1回）。",null,null],["臭い尻尾","【ダウン】状態の敵を追撃：パワーの15 + 50%の【闇】属性ダメージを与え、【浮遊】にする。",null,null],["悪臭爆弾","敵の前列に【沈黙】2サイクル。",40,4]]},"garca_do_santuario":{"a":{"hp_max":1225,"power":87,"speed":101,"defense":25,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":2.09,"resist_efeitos":91.5},"r":{"agua":15},"h":[["蓮のしずく","HP割合が最も低い味方を回復力の30 + 40%回復する。自身の聖域内では、さらに弱体を1つ解除する。",null,null],["片足立ち","前回の行動以降に攻撃を受けていなければ、次の回復量+25%。",null,null],["静かなついばみ","【ダウン】状態の敵を追撃：パワーの15 + 50%の【水】属性ダメージを与え、【浮遊】にする。",null,null],["展開：蓮の聖域","【領域】。持続中：味方は【必中】（攻撃は外れず、状態異常は耐性を無視する）、味方は毎秒HPの1%を再生し、敵はスピード-20%。再使用すると【終の開花】で終了する（チームを回復力の100 + 80%回復し、敵全員に20 + 60%の【水】属性ダメージ、1サイクルごとに+10%、最大+50%。最初に命中した敵は【浮遊】）。他の領域が有効なら【領域の衝突】になる。",45,3]]},"gaviao_mergulhador":{"a":{"hp_max":608,"power":125,"speed":121,"defense":36,"crit_chance":0.16,"crit_damage":0.64,"penetration":0.04,"heal_power":1,"resist_efeitos":6},"r":{},"h":[["精密なくちばし","前列を無視：パワーの10 + 90%の【風】属性ダメージと2サイクルの【マーク】（対象はあらゆる攻撃者から受けるダメージ+10%）。",null,null],["捕食者の眼","タカの攻撃はすべて、【マーク】を受けた敵に+25%のダメージを与える。",null,null],["獰猛な滑空","【浮遊】状態の敵を追撃：パワーの15 + 70%の【風】属性ダメージを与え、叩き落として【ダウン】にする。",null,null],["必殺の急降下","選んだ敵（前列の後ろでも可）に急降下する：パワーの168 + 615%の【風】属性ダメージ。対象を【ダウン】にする。",80,5]]},"golfinho_brincalhao":{"a":{"hp_max":694,"power":105,"speed":111,"defense":41,"crit_chance":0.1,"crit_damage":0.57,"heal_power":1,"resist_efeitos":6},"r":{"agua":15},"h":[["高圧ジェット","高圧の水流を放つ：パワーの20 + 98%の【水】属性ダメージ。",null,null],["キャッチ＆リリース","イルカの与ダメージ+40%。ただし攻撃で敵のHPを1未満にはしない：とどめはチームの仲間が刺す。",null,null],["潮の跳躍","【浮遊】状態の敵を追撃：パワーの21 + 84%の【水】属性ダメージを与え、叩き落として【ダウン】にする。",null,null],["領域：プライベートオーシャン","アリーナを宙に浮かぶ海に変える。領域の持続中、【水】属性の味方はパワー+40%、【回避】+15。再使用すると領域は【大海の爆発】で終了する（最大4体の敵にダメージ。選んだ敵は【浮遊】）。他の領域が有効なら【領域の衝突】になる：3秒後、持ち主のHP割合が高い方の領域が残り、もう一方は爆発せずに消える。イルカが倒れると領域は終了する。",30,3]]},"gralha_imitadora":{"a":{"hp_max":738,"power":90,"speed":107,"defense":47,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":13.5},"r":{"ar":15},"h":[["模倣の鳴き声","パワーの14 + 50%の【風】属性ダメージ。対象は【型】になる（カラスは最大2つ保持。古いものから外れる）。対象を【浮遊】にする。",null,null],["レパートリー","戦闘開始時、カラスの前にいる味方が【型】になる。",null,null],["模倣のダイブ","【打ち上げ】状態の敵を追撃：パワーの15 + 50%の【風】属性ダメージを与え、【浮遊】にする。",null,null],["皮をまとう","3サイクルの間、カラスは最新の【型】（味方でも敵でも）になる：その属性、通常攻撃、追撃、アルティメットを、そのパワーの80%で使う。HPと防御は自分のまま。コピーしたアルティメットは1回だけコストなしで発動し、その後カラスは元に戻る。レジェンドとボスはコピーできない。",40,4]]},"grilo_bardo":{"a":{"hp_max":1207,"power":82,"speed":108,"defense":25,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":2.09,"resist_efeitos":91.5},"r":{"ar":15},"h":[["甲高い音色","パワーの14 + 50%の【風】属性ダメージを与え、まだ受け取っていない味方1人に戦闘終了までスピード+8%を与える（各味方1回まで）。対象を【浮遊】にする。",null,null],["伝染するリズム","【伝染するリズム】を持って戦闘開始：最初の3サイクルの間スピード+30%。",null,null],["調和の跳躍","【ノックバック】状態の敵を追撃：パワーの15 + 50%の【風】属性ダメージを与え、【浮遊】にする。",null,null],["疾風の交響曲","味方全員が3サイクルの間スピード+25%。",25,2]]},"javali_ferrabras":{"a":{"hp_max":937,"power":62,"speed":83,"defense":158,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1},"r":{"terra":15},"h":[["ギザギザの牙","パワーの18 + 60%の【土】属性ダメージと2サイクルの【マーク】：対象はあらゆる攻撃者から受けるダメージ+10%。対象を【ダウン】にする。",null,null],["石頭","敵の攻撃でダメージを受けるたびに【石頭】を得る：1スタックにつき防御+6%、最大5スタック（+30%）、戦闘終了まで。",null,null],["野生の突進","【ダウン】状態の敵を追撃：パワーの15 + 50%の【土】属性ダメージを与え、押し返して【ノックバック】にする。",null,null],["怒りの爆発","選んだ敵にパワーの47 + 130%の【土】属性ダメージを与え、3サイクル挑発する（【挑発】）：イノシシが立っている間、その敵の単体攻撃はすべてイノシシに向かう。対象を【ダウン】にする。",35,3]]},"lemure_sonambulo":{"a":{"hp_max":1179,"power":86,"speed":108,"defense":24,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.99,"resist_efeitos":90.5},"r":{"trevas":15},"h":[["小唄","ダメージなし：最も傷ついた味方を回復力の25 + 35%回復する。",null,null],["月の瞳","敵がアルティメットの詠唱を始めると、チームはマナを8得る。",null,null],["夜の跳躍","【打ち上げ】状態の敵を追撃：パワーの15 + 50%の【闇】属性ダメージを与え、【ダウン】にする。",null,null],["子守歌のささやき","選んだ敵に短い詠唱で【中断】。アルティメットを詠唱中なら：それを断ち切り、【沈黙】2サイクル、消費したマナの半分がキツネザルのチームに移る。そうでなければ：パワーの16 + 50%の【闇】属性ダメージのみ。対象を【ダウン】にする。",35,2]]},"lince_das_brasas":{"a":{"hp_max":675,"power":109,"speed":113,"defense":40,"crit_chance":0.12,"crit_damage":0.57,"heal_power":1,"resist_efeitos":10},"r":{"fogo":15},"h":[["炎の爪","パワーの14 + 80%の【火】属性ダメージと【燃焼】。",null,null],["煙の狩人","【燃焼】状態の敵1体につき与ダメージ+6%（最大4体）。",null,null],["ネコの跳びかかり","【浮遊】状態の敵を追撃：パワーの15 + 50%の【火】属性ダメージを与え、【ノックバック】にする。",null,null],["火付けの跳躍","任意の敵に飛びかかる（列を貫通）：パワーの45 + 125%の【火】属性ダメージと【燃焼】。対象を倒したら、HPが最も低い敵にもう1回飛びかかる。対象を【ノックバック】にする。",40,3]]},"louva_a_deus_ceifador":{"a":{"hp_max":633,"power":121,"speed":114,"defense":38,"crit_chance":0.14,"crit_damage":0.57,"heal_power":1,"resist_efeitos":12},"r":{"ar":15},"h":[["忍耐の大鎌","パワーの12 + 80%の【風】属性ダメージ。詠唱中の相手には：ダメージ+50%。",null,null],["複眼","敵がアルティメットの詠唱を始めると、カマキリはそれが発動するか中断されるまでスピード+30%。",null,null],["折りたたみの一撃","【浮遊】状態の敵を追撃：パワーの15 + 60%の【風】属性ダメージを与え、【ダウン】にする。",null,null],["先制の斬撃","任意の敵（列を貫通）に短い詠唱で【中断】。対象がアルティメットを詠唱中なら：詠唱を断ち切り（マナは戻らない）、2倍のダメージと【沈黙】1サイクル。そうでなければ：パワーの39 + 125%の【風】属性ダメージのみ。対象を【ダウン】にする。",35,2]]},"mariposa_noturna":{"a":{"hp_max":1201,"power":84,"speed":108,"defense":24,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.84,"resist_efeitos":87.5},"r":{"trevas":15},"h":[["翅の鱗粉","最も傷ついた味方を回復力の20 + 30%回復し、1サイクルの間【回避】+10を与える。",null,null],["目玉模様の翅","味方は【回避】+8を得る。",null,null],["不規則な飛行","【打ち上げ】状態の敵を追撃：パワーの15 + 50%の【闇】属性ダメージを与え、【浮遊】にする。",null,null],["眠りの鱗粉","最も速い敵に【沈黙】2サイクル、味方全員に2サイクルの間【回避】+15。",40,4]]},"morcego_abafador":{"a":{"hp_max":733,"power":84,"speed":115,"defense":48,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":14.5},"r":{"ar":15},"h":[["かく乱の反響","パワーの14 + 50%の【風】属性ダメージを与え、2サイクルの間対象のスピードを10%下げる。対象を【ダウン】にする。",null,null],["途切れた周波数","敵がアルティメットを使うたび、30%の確率で2サイクル【沈黙】させる。",null,null],["夜の滑空","【打ち上げ】状態の敵を追撃：パワーの15 + 50%の【風】属性ダメージを与え、叩き落として【ダウン】にする。",null,null],["沈黙の領域","【敵全員】を2サイクル【沈黙】させる周波数を放つ。",45,6]]},"ourico_abissal":{"a":{"hp_max":934,"power":62,"speed":85,"defense":154,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1,"resist_efeitos":2},"r":{"trevas":15},"h":[["抜け落ちた針","パワーの16 + 55%の【闇】属性ダメージと【針】：対象の次の攻撃のダメージ-15%。対象を【ダウン】にする。",null,null],["逆立つ鎧","HPが50%未満のとき、アルティメットから受けるダメージ-40%。",null,null],["トゲの転がり","【打ち上げ】状態の敵を追撃：パワーの15 + 50%の【闇】属性ダメージを与え、【ダウン】にする。",null,null],["トゲボール","選んだ敵に短い詠唱で【中断】。アルティメットを詠唱中なら：詠唱を断ち切り【沈黙】2サイクル。そうでなければ：パワーの28 + 70%の【闇】属性ダメージのみ。対象を【ダウン】にする。",35,2]]},"pangolim_inviolavel":{"a":{"hp_max":985,"power":59,"speed":83,"defense":157,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1,"resist_efeitos":2},"r":{"luz":15},"h":[["ウロコの転がり","パワーの18 + 55%の【光】属性ダメージ、【ウロコ】1枚につきダメージ+8%。対象を【打ち上げ】にする。",null,null],["聖なるウロコ","すべての弱体に無効（毒、燃焼、出血、沈黙、拘束、疲弊、重荷、マーク、挑発、混乱など）。防いだ弱体1つにつき【ウロコ】1枚になる（最大5枚）。代償：受ける回復量-25%。",null,null],["天空の転がり","【ノックバック】状態の敵を追撃：パワーの15 + 50%の【光】属性ダメージを与え、【打ち上げ】にする。",null,null],["ウロコの壁","【ウロコ】を消費する。同じ列の味方は1サイクル + 【ウロコ】1枚につき1サイクル（最大3）の間弱体に無効になり、センザンコウは【ウロコ】1枚につきHPの6%の【シールド】を得る。",35,4]]},"pavao_ilusionista":{"a":{"hp_max":734,"power":86,"speed":107,"defense":50,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":10.5},"r":{"luz":15},"h":[["鏡の羽根","パワーの31 + 119%の【光】属性ダメージを与え、自陣グリッドの空きマスに【幻影】を作る（羽根からは最大1体）。敵の通常攻撃は【幻影】に当たることがあり、幻影はダメージなしで消える。対象を【打ち上げ】にする。",null,null],["偽りの目","クジャクが生きている間、【幻影】は通常攻撃だけでなく敵の追撃と単体アルティメットも引きつける。",null,null],["合唱のついばみ","【ダウン】状態の敵を追撃：パワーの21 + 70%の【光】属性ダメージを与え、放り上げて【打ち上げ】にする。",null,null],["鏡のパレード","自陣グリッドの空きマスに【幻影】を2体作る。攻撃を受けるまで残る。",25,2]]},"pinguim_enfermeiro":{"a":{"hp_max":1213,"power":85,"speed":105,"defense":40,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.84,"resist_efeitos":87.5},"r":{"agua":15},"h":[["冷湿布","最も傷ついた味方を回復力の40 + 55%回復する。",null,null],["スライド","HPが30%未満の味方を回復すると、HPの5%の【シールド】を与える。",null,null],["腹すべり","【ダウン】状態の敵を追撃：パワーの15 + 50%の【水】属性ダメージを与え、【打ち上げ】にする。",null,null],["イグルー","ペンギンの列の味方に2サイクルの間HPの15%の【シールド】を与え、【燃焼】を解除する。",35,2]]},"polvo_relojoeiro":{"a":{"hp_max":758,"power":86,"speed":97,"defense":54,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":14.5},"r":{"agua":15},"h":[["チクタク","パワーの14 + 50%の【水】属性ダメージ。対象は【エコー】を受ける：3秒後、その攻撃がダメージ50%で自動的に繰り返される。対象を【ノックバック】にする。",null,null],["盗まれた一秒","戦闘ごとに1回、味方が致命の一撃を受けそうになると、その時間が3秒巻き戻る：HP、シールド、弱体、行動ゲージが3秒前の状態に戻る。",null,null],["逆行する針","【浮遊】状態の敵を追撃：パワーの15 + 50%の【水】属性ダメージを与え、【ノックバック】にする。このコンボで最後に追撃した味方がもう一度追撃できる（コンボごとに1回）。",null,null],["死の刻","敵チームの時間を4秒間止める（ボス相手は2.5秒）：行動ゲージ、継続ダメージ、状態の持続時間、マナ、中断が凍結する（【時間停止】）。その間に与えたダメージは蓄積され、時間が戻ったときに+20%で一気に入る。死の刻の間は誰も倒れない。",60,5]]},"raposa_nove_planos":{"a":{"hp_max":1143,"power":94,"speed":104,"defense":24,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.99,"resist_efeitos":91.5},"r":{"luz":15},"h":[["光る餌","パワーの12 + 45%の【光】属性ダメージと2サイクルの【餌】：最初に対象を攻撃した味方が最大HPの5%を回復する。対象を【ダウン】にする。",null,null],["すべては計画どおり","戦闘開始時、キツネは3段階の【策略】を立てる：各段階は1つの目標（追撃2回のコンボ、敵1体の撃破、属性有利で3回命中など）。段階1：マナ+20。段階2：15%の【シールド】と各味方の弱体1つを解除。段階3：味方全員が即座に行動し、それぞれの次のアルティメットはマナ不要。その後、より難しい新たな策略が始まる。",null,null],["読みどおりの罠","【ダウン】または【ノックバック】状態の敵を追撃：パワーの15 + 50%の【光】属性ダメージを与え、このコンボでまだ追撃していない味方の追撃を【最も多く】開く状態を与える（同数なら、パワーが最も高い味方のもの）。",null,null],["突拍子もない計画","現在の【策略】の段階を報酬付きで即座に達成する。次の段階は3つの目標から選ばれる：最も成功しやすいもの。",45,4]]},"rinoceronte_implacavel":{"a":{"hp_max":978,"power":58,"speed":77,"defense":175,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1},"r":{"terra":15},"h":[["角の突撃","列全体を突き抜ける：列の【敵全員】に前から後ろへパワーの14 + 45%の【土】属性ダメージ。",null,null],["貫けぬ皮膚","追撃に無効：【ダウン】【打ち上げ】【浮遊】【ノックバック】に決してならないため、どのコンボも届かない。",null,null],["ハンマーの一撃","【ダウン】状態の敵を追撃：パワーの15 + 50%の【土】属性ダメージを与え、地面に押さえつけて【ダウン】のままにする。",null,null],["気絶の踏みつけ","選んだ敵にパワーの28 + 70%の【土】属性ダメージ。対象は【ダウン】になり1サイクル【拘束】される。",25,2]]},"salamandra_incendiaria":{"a":{"hp_max":622,"power":125,"speed":113,"defense":38,"crit_chance":0.14,"crit_damage":0.64,"penetration":0.04,"heal_power":1,"resist_efeitos":6},"r":{},"h":[["炎の舌","炎のムチ：パワーの10 + 90%の【火】属性ダメージと【燃焼】。",null,null],["火山の血","サラマンダーの攻撃はすべて、【燃焼】中の敵に+25%のダメージを与える。",null,null],["残り火の跳躍","【ダウン】状態の敵を追撃：パワーの15 + 70%の【火】属性ダメージを与え、弾き飛ばして【ノックバック】にする。",null,null],["灼熱の噴火","【敵全員】の足元で大地が噴火する：パワーの119 + 330%の【火】属性ダメージと【燃焼】。メインの対象は【ノックバック】。",80,5]]},"sapo_pestilento":{"a":{"hp_max":766,"power":89,"speed":97,"defense":51,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":14.5},"r":{"trevas":15},"h":[["粘つく舌","パワーの20 + 70%の【闇】属性ダメージと【ハエ】2。",null,null],["広がる疫病","敵に付いた【ハエ】：1匹では追加効果なし。2〜4匹で対象の防御-15%。5匹でさらに【疲弊】。",null,null],["疫病の跳躍","【ダウン】状態の敵を追撃：パワーの21 + 70%の【闇】属性ダメージを与え、【打ち上げ】にする。さらに【ハエ】1。",null,null],["群れを喰らう","対象の【ハエ】を消費する：【ハエ】1匹につきパワーの31 + 40%の【闇】属性ダメージ（最大5匹）。いずれかの敵に【ハエ】がいるときのみ使用可能。【ハエ】が最も多い敵を狙う。対象を【打ち上げ】にする。",35,2]]},"tartaruga_guardia":{"a":{"hp_max":930,"power":57,"speed":84,"defense":173,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1,"resist_efeitos":4},"r":{"agua":15},"h":[["甲羅アタック","パワーの14 + 60%の【水】属性ダメージを与え、対象を放り上げる：【打ち上げ】。",null,null],["わが甲羅の下に","味方が直接攻撃を受けるたび、カメがそのダメージの20%を肩代わりする。",null,null],["装甲突進","【ダウン】状態の敵を追撃：パワーの15 + 50%の【水】属性ダメージを与え、押し返して【ノックバック】にする。",null,null],["祖先の避難所","2サイクルの間甲羅にこもる（【祖先の避難所】）：防御2倍（+100%）、毎秒最大HPの2%を回復。",25,3]]},"tatu_escudeiro":{"a":{"hp_max":960,"power":55,"speed":84,"defense":170,"crit_chance":0.05,"crit_damage":0.5,"heal_power":1},"r":{"terra":15},"h":[["甲羅の一撃","パワーの18 + 60%の【土】属性ダメージを与え、アルマジロは2サイクルの間自分のHPの6%の【シールド】を得る。対象を【ノックバック】にする。",null,null],["強化された甲羅","HPが50%を超えている間、アルマジロの防御が2倍になる（+100%）。",null,null],["岩の突進","【ダウン】状態の敵を追撃：パワーの15 + 50%の【土】属性ダメージを与え、押し返して【ノックバック】にする。",null,null],["巣穴の挑発","【敵全員】を2サイクル挑発する（【挑発】）：アルマジロが立っている間、敵の単体攻撃はすべてアルマジロに向かう。",30,2]]},"texugo_do_mel":{"a":{"hp_max":698,"power":105,"speed":108,"defense":41,"crit_chance":0.12,"crit_damage":0.57,"heal_power":1,"resist_efeitos":10},"r":{"terra":15},"h":[["掘る爪","パワーの16 + 75%の【土】属性ダメージ。",null,null],["頑固","ラーテルにかかった弱体1つにつき与ダメージ+5%（最大5）。",null,null],["穴掘り","【ノックバック】状態の敵を追撃：パワーの15 + 50%の【土】属性ダメージを与え、【ダウン】にする。",null,null],["恐れ知らずの怒り","ラーテルの弱体をすべて解除し、パワーの61 + 185%の【土】属性ダメージを与える。解除した弱体1つにつき+20%。対象を【ダウン】にする。",50,4]]},"toupeira_escavadora":{"a":{"hp_max":734,"power":86,"speed":98,"defense":55,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":10.5},"r":{"terra":15},"h":[["待ち伏せシャベル","パワーの22 + 77%の【土】属性ダメージを与え、対象を隣の空きマスへ押し出す（別の列を優先）。対象を【打ち上げ】にする。",null,null],["不安定な地面","モグラのスキルでマスから動かされた敵は、戦闘終了まで列ボーナスを失う。",null,null],["地中からの出現","【ダウン】状態の敵を追撃：パワーの21 + 70%の【土】属性ダメージを与え、放り上げて【打ち上げ】にする。",null,null],["盤面返し","選んだ敵にパワーの42 + 126%の【土】属性ダメージ。対象は最も後ろにいる味方とマスを入れ替える（すでに最後尾なら最前列と）。対象を【打ち上げ】にする。",25,2]]},"tubarao_abissal":{"a":{"hp_max":699,"power":113,"speed":103,"defense":40,"crit_chance":0.12,"crit_damage":0.64,"penetration":0.03,"heal_power":1,"resist_efeitos":6,"lifesteal":0.12},"r":{},"h":[["深い噛みつき","深く噛みつく：パワーの10 + 90%の【水】属性ダメージと【出血】。",null,null],["血の匂い","サメの攻撃はすべて、【出血】中の敵に+25%のダメージを与える。",null,null],["昇る噛みつき","【ダウン】状態の敵を追撃：パワーの15 + 70%の【水】属性ダメージを与え、上へ放り投げて【打ち上げ】にする。",null,null],["深淵の狂乱","選んだ敵に3回噛みつき、それぞれパワーの36 + 105%の【水】属性ダメージ。【出血】中なら、【出血】が今後与えるはずのダメージがすべて一度に入り、【出血】は終了する。対象を【打ち上げ】にする。",60,4]]},"vaca_cozinheira":{"a":{"hp_max":782,"power":82,"speed":98,"defense":54,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.8,"heal_power":1,"resist_efeitos":10.5},"r":{"fogo":15},"h":[["焼きたて","3人の異なる味方にランダムな味の【チーズパン】を投げる：戦闘終了までアルティメット、通常攻撃、または追撃のダメージ+10%（重複可）。",null,null],["煮えたぎるミルク","ウシの各行動の前に、ランダムな敵1体が【燃焼】を受ける。",null,null],["フライパン打ち","【ダウン】状態の敵を追撃：パワーの21 + 70%の【火】属性ダメージを与え、宙に放り上げて【浮遊】にする。",null,null],["圧力鍋","選んだ敵に蒸気を噴射：パワーの49 + 140%の【火】属性ダメージ、行動ゲージを40%削り、2サイクルの間スピードを20%下げる。対象を【ダウン】にする。",30,2]]},"vaga_lume_lanterneiro":{"a":{"hp_max":1175,"power":91,"speed":104,"defense":24,"crit_chance":0.05,"crit_damage":0.5,"penetration":0.4,"heal_power":1.91,"resist_efeitos":89.5},"r":{"fogo":15},"h":[["やさしい火花","パワーの10 + 40%の【火】属性ダメージと【燃焼】。HPが最も低い味方が回復力の15 + 20%回復する。対象を【ノックバック】にする。",null,null],["温もりの光","【燃焼】状態の敵1体につきチームの回復量+5%（最大4体）。",null,null],["かすめ飛び","【浮遊】状態の敵を追撃：パワーの15 + 50%の【火】属性ダメージを与え、【ノックバック】にする。",null,null],["ランタンの夜","各敵の【燃焼】を消費する。1つにつき味方全員を回復力の112 + 85%回復する。",80,5]]},"vespa_assassina":{"a":{"hp_max":666,"power":108,"speed":118,"defense":39,"crit_chance":0.12,"crit_damage":0.57,"heal_power":1,"resist_efeitos":10},"r":{"ar":15},"h":[["毒針","パワーの12 + 80%の【風】属性ダメージと【毒】1。",null,null],["二連の毒針","会心の一撃ごとに【毒】+2。",null,null],["かすめ刺し","【ダウン】状態の敵を追撃：パワーの15 + 50%の【風】属性ダメージを与え、【浮遊】にする。",null,null],["怒れる群れ","ランダムな敵に4回刺し、それぞれパワーの12 + 35%の【風】属性ダメージと【毒】1。メインの対象は【浮遊】。",30,2]]}},"forja":{"titulo":"深淵の鍛冶場","texto":"レベル80の剣でゲームのクラフトを試してみよう。カレンシーはそれぞれ一つのことだけをします：追加、リロール、削除、保護、ティア上昇。レアリティを変えるものはありません。","item":"剣","slot":"メインハンド","nivel":"Lv. {n}","rotulo_raridade":"ドロップのレアリティ","novo":"新しいドロップ","prefixos":"プレフィックス","sufixos":"サフィックス","livre":"空きスロット","abissal":"深淵","protegido":"保護中","qualidade":"{raridade}：すべてのアフィックスが +{n}%","refino":"精錬 +{n}：アイテムのすべてが +{p}%","poderes":"鍛冶場の力","gastas":"使ったカレンシー：{n}","inicio":"カレンシーを選んでアイテムに使おう。","pede_afixo":"{moeda}：アイテムのアフィックスをクリック。","pede_grupo":"{moeda}：力をどこに芽吹かせる？","prefixo":"プレフィックス","sufixo":"サフィックス","cancelar":"キャンセル","nota":"サイト用の簡易版：レベル80の剣1本、12種のカレンシーのうち8種、在庫は無限。ゲームではハントでドロップし、精錬には鉱山の鉱石を使います。","msg":{"brotou":"芽吹いた：{afixo}","destruido":"破壊：{afixo}","sangue":"新しいティアと値：{afixo}","icor":"新しい値：{afixo}","selo":"保護：{afixo}","reforja":"アイテム全体が再鍛造された。","brasao":"ティア +1：{afixo}","abissal":"深淵になった：{afixo}","abissal_falha":"紋章は失敗して崩れた。何も変わらない。","cheio":"そのグループに空きスロットがない。","nada":"対象にできるアフィックスがない。","um_selo":"保護できるアフィックスは一度に1つだけ。","um_abissal":"深淵アフィックスはアイテムに1つまで。","so_valor":"深淵アフィックスはティアが変わらない：イコルを使おう。","gasta":"封印の保護が消費された。"},"moeda":{"cinza":["地獄の灰","選んだグループにアフィックスを1つ追加。"],"sangue":["凝縮した血","アフィックス1つのティア（上下1まで）と値をリロール。"],"icor":["沸き立つイコル","アフィックス1つの値だけを同じティアでリロール。"],"garra":["深淵の爪","ランダムなプレフィックスを1つ削除。"],"lingua":["深淵の舌","ランダムなサフィックスを1つ削除。"],"selo":["深淵の封印","アフィックス1つを、そのグループの次の削除や再鍛造から守る。"],"essencia":["深淵のエッセンス","アイテム全体を再鍛造。保護中のアフィックスは残る。"],"brasao":["昇華の紋章","選んだアフィックスのティアが1上がる。T9なら25%で深淵になる。"]},"afixo":{"poder":"{v} パワー","dano_critico":"{v} クリティカルダメージ","penetracao":"{v} 貫通","dano_elemental":"{v} 属性ダメージ","dot":"{v} 継続ダメージ","add_fogo":"{a}～{b} の火ダメージを追加","add_trevas":"{a}～{b} の闇ダメージを追加","poder_fogo":"{v} 火のパワー","chance_critico":"{v} クリティカル率","roubo":"{v} ライフスティール","velocidade":"{v} スピード","mana":"{v} マナ効率","c_queimadura":"{v} 火傷中の敵へのダメージ","c_sangramento":"{v} 出血中の敵へのダメージ","c_veneno":"{v} 毒状態の敵へのダメージ","c_imobilizado":"{v} 拘束中の敵へのダメージ"},"bigorna":{"titulo":"金床","texto":"精錬1段階ごとにアイテムのすべてが +3%。レアリティの安全ラインまではリスクなし。それを超えると、失敗で1段階下がります。","martelar":"叩く","seguro":"+{n} まで安全","chance":"成功率：{p}%","sem_risco":"リスクなし","maximo":"精錬上限","sucesso":"鋼が受け入れた","falha":"残り火が消えた"}}};
 /* idioma escolhido no seletor fica salvo para a raiz do site */
 document.querySelectorAll(".lang li a").forEach(a=>a.addEventListener("click",()=>{try{localStorage.setItem("ht_idioma",a.dataset.codigo)}catch(e){}}));
 document.addEventListener("click",e=>{const d=document.querySelector(".lang");if(d.open&&!d.contains(e.target))d.open=false});
@@ -542,12 +657,53 @@ const order=Object.keys(RA);
 const plural=new Intl.PluralRules(LANG);
 function renderRoster(){
   const list=C.filter(c=>(!F.el||c.el===F.el)&&(!F.ra||c.ra===F.ra)).sort((a,b)=>order.indexOf(b.ra)-order.indexOf(a.ra)||a.nome.localeCompare(b.nome,LANG));
-  document.getElementById("roster").innerHTML=list.map(c=>`<div class="card" style="--r:${RA[c.ra][1]}">${spr(c.id)}<b>${c.nome}</b><small><span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span></small></div>`).join("");
+  document.getElementById("roster").innerHTML=list.map(c=>`<button type="button" class="card" data-id="${c.id}" style="--r:${RA[c.ra][1]}" aria-haspopup="dialog" aria-label="${fmt(T.ficha.abrir,{nome:c.nome})}">${spr(c.id)}<b>${c.nome}</b><small><span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span></small></button>`).join("");
+  visiveis=list;
   const forma=T.ui.contagem[plural.select(list.length)]||T.ui.contagem.other;
   document.getElementById("count").textContent=fmt(forma,{n:list.length});
 }
+let visiveis=[];
 fl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;F[b.dataset.k]=b.dataset.v;fl.querySelectorAll(`[data-k=${b.dataset.k}]`).forEach(x=>x.setAttribute("aria-pressed",x===b));renderRoster()});
 renderRoster();
+
+/* ficha da criatura: atributos base e as 4 habilidades (dados do jogo, ver importar-do-jogo.mjs) */
+const fi=document.getElementById("ficha"),FT=T.ficha;let fiAtual=0;
+const MAXA=k=>Math.max(...Object.values(T.fichas).map(f=>f.a[k]||0));
+const BARRAS=[["hp_max",FT.vida,"var(--hp)"],["power",FT.poder,"var(--fl)"],["speed",FT.velocidade,"#f1d36b"],["defense",FT.defesa,"var(--mp)"]].map(([k,n,c])=>[k,n,c,MAXA(k)]);
+const num=(v,d=0)=>v.toLocaleString(LANG,{maximumFractionDigits:d});
+const pct=v=>num(v*100,1)+"%";
+const SLOT=[FT.basico,FT.passiva,FT.perseguicao,FT.ultimate],COR_SLOT=["#cfc8c8","#b06bff","var(--tq)","var(--leg)"];
+const escH=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+/* palavras-chave em MAIÚSCULAS (FOGO, CAÍDO, BURN...) ou, em chinês, japonês e coreano, entre 【】 ficam em destaque;
+   nomes de elemento ganham a cor do elemento */
+const KW_EL=Object.fromEntries(Object.entries(T.el).flatMap(([k,n])=>[[n.toLocaleUpperCase(LANG),k],[`【${n}】`,k]]));
+const destaca=s=>escH(s).replace(/【[^】]+】|(?<!\p{L})\p{Lu}{2,}(?:[ -]\p{Lu}{2,})*(?!\p{L})/gu,w=>`<span class="kw"${KW_EL[w]?` style="color:${COR_EL[KW_EL[w]]}"`:""}>${w}</span>`);
+function abrirFicha(i){
+  if(!visiveis.length)return;fiAtual=(i+visiveis.length)%visiveis.length;
+  const c=visiveis[fiAtual],f=T.fichas[c.id];if(!f)return;
+  fi.style.setProperty("--r",RA[c.ra][1]);
+  document.getElementById("fiSpr").style.backgroundImage=`url(${R}img/cri/${c.id}.png)`;
+  document.getElementById("fiNome").textContent=c.nome;
+  document.getElementById("fiTags").innerHTML=`<span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span>`;
+  const a=f.a,lin=[[FT.critico,pct(a.crit_chance||0)],[FT.dano_critico,"+"+pct(a.crit_damage||0)]];
+  if(a.penetration)lin.push([FT.penetracao,pct(a.penetration)]);
+  lin.push([FT.cura,pct(a.heal_power||1)],[FT.resist_efeitos,num(a.resist_efeitos||0,1)]);
+  if(a.lifesteal)lin.push([FT.roubo,pct(a.lifesteal)]);
+  const res=Object.entries(f.r).map(([el,v])=>`<dt style="color:${COR_EL[el]}">${T.el[el]}</dt><dd>${v>0?"+":""}${num(v,1)}%</dd>`).join("");
+  document.getElementById("fiAtr").innerHTML=BARRAS.map(([k,n,cor,mx])=>`<div class="barra"><span>${n}</span><b>${num(a[k]||0)}</b><i style="--p:${Math.round((a[k]||0)/mx*100)}%;--c:${cor}"></i></div>`).join("")
+    +`<dl class="fi-lista">${lin.map(([n,v])=>`<dt>${n}</dt><dd>${v}</dd>`).join("")}</dl>`
+    +(res?`<h4 style="margin-top:16px">${FT.resistencias}</h4><dl class="fi-lista" style="margin-top:0">${res}</dl>`:"");
+  document.getElementById("fiHab").innerHTML=f.h.map(([nome,desc,mana,cd],i)=>{
+    const custo=mana!=null?[fmt(FT.mana,{n:num(mana)}),cd!=null?fmt(FT.recarga,{n:cd}):""].filter(Boolean).join(" · "):"";
+    return`<article class="hab" style="--hc:${COR_SLOT[i]}"><header><span class="slot">${SLOT[i]}</span><b>${escH(nome)}</b>${custo?`<span class="custo">${custo}</span>`:""}</header><p>${destaca(desc)}</p></article>`}).join("");
+  fi.scrollTop=0;if(!fi.open)fi.showModal();
+}
+document.getElementById("roster").addEventListener("click",e=>{const b=e.target.closest(".card");if(b)abrirFicha(visiveis.findIndex(c=>c.id===b.dataset.id))});
+document.getElementById("fiPrev").onclick=()=>abrirFicha(fiAtual-1);document.getElementById("fiNext").onclick=()=>abrirFicha(fiAtual+1);
+document.getElementById("fiClose").onclick=()=>fi.close();
+fi.addEventListener("click",e=>{if(e.target===fi)fi.close()});
+fi.addEventListener("keydown",e=>{if(e.key==="ArrowRight")abrirFicha(fiAtual+1);if(e.key==="ArrowLeft")abrirFicha(fiAtual-1)});
+fi.addEventListener("close",()=>{const b=document.querySelector(`.card[data-id="${visiveis[fiAtual]?.id}"]`);if(b)b.focus({preventScroll:true})});
 
 /* círculos: [numeral, senhor, nível, imagem]; nome, pecado, elemento e condição vêm de T.circulos */
 const CI=[["I",9,"region_limbo"],["II",17,"region_desires"],["III",26,"region_gluttony"],["IV",35,"region_greed"],["V",44,"region_wrath"],["VI",53,"region_heresy"],["VII",62,"region_blood_river"],["VIII",71,"region_fraud"],["IX",80,"region_traitor_lake"]];
@@ -646,6 +802,133 @@ function tick(now){
 }
 init();
 if(reduce)tick(performance.now());else requestAnimationFrame(tick);
+/* forja: mini Forja Abissal + Bigorna, regras e números do jogo (Espada nível 80: tiers T6 a T9) */
+{
+const FT=T.forja,FM=FT.msg;
+/* afixos da Espada: [id, grupo do texto, posição, unidade (n número, f fração, p pontos, a adicionado), peso no sorteio, grupo de exclusão, faixas T6..T9] */
+const S="sufixo",P="prefixo";
+const AF=[
+ ["poder_flat","poder",P,"n",130,"poder_flat",[[111.6,167.4],[180.8,271.1],[292.8,439.2],[474.4,711.6]]],
+ ["poder_pct","poder",P,"f",91,"poder_pct",[[.165,.247],[.194,.292],[.229,.344],[.271,.406]]],
+ ["dano_critico","dano_critico",P,"f",70,"dano_critico",[[.4,.45],[.47,.52],[.54,.59],[.61,.66]]],
+ ["penetracao","penetracao",P,"n",60,"penetracao",[[8.5,9.5],[10,11],[11.5,12.5],[13,14]]],
+ ["dano_elemental","dano_elemental",P,"f",75,"dano_elemental",[[.47,.632],[.508,.682],[.548,.737],[.592,.796]]],
+ ["dot_flat","dot",P,"n",45,"dot_flat",[[200.8,301.3],[325.4,488],[527.1,790.6],[853.9,1280.8]]],
+ ["dot_pct","dot",P,"f",35,"dot_pct",[[.309,.515],[.364,.607],[.43,.717],[.507,.846]]],
+ ["add_fogo","add_fogo",P,"a",10,"add_fogo",[[11.16,22.32,178.5,212],[18.08,36.15,289.2,343.4],[29.28,58.56,468.5,556.4],[47.44,94.87,759,901.3]]],
+ ["add_trevas","add_trevas",P,"a",10,"add_trevas",[[11.16,22.32,178.5,212],[18.08,36.15,289.2,343.4],[29.28,58.56,468.5,556.4],[47.44,94.87,759,901.3]]],
+ ["poder_fogo","poder_fogo",P,"f",10,"poder_fogo",[[.206,.309],[.243,.364],[.287,.43],[.338,.507]]],
+ ["chance_critico","chance_critico",S,"p",80,"chance_critico",[[4.1,4.7],[4.8,5.4],[5.5,6.1],[6.2,6.8]]],
+ ["roubo","roubo",S,"p",55,"roubo",[[2.3,2.6],[2.7,3],[3.1,3.4],[3.5,3.8]]],
+ ["velocidade","velocidade",S,"n",50,"velocidade",[[8.5,9.5],[10,11],[11.5,12.5],[13,14]]],
+ ["mana","mana",S,"p",70,"mana",[[2.3,2.6],[2.7,3],[3.1,3.4],[3.5,3.8]]],
+ ["c_queimadura","c_queimadura",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_sangramento","c_sangramento",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_veneno","c_veneno",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_imobilizado","c_imobilizado",S,"f",18,"condicional",[[.103,.176],[.111,.19],[.12,.206],[.13,.222]]]
+].map(([id,txt,pos,un,peso,gr,fx])=>({id,txt,pos,un,peso,gr,fx}));
+const DEF=Object.fromEntries(AF.map(a=>[a.id,a]));
+/* raridade: espaços por grupo, mínimo no drop, qualidade (x no valor), seguro da Bigorna (balance.json e mina.json) */
+const RAR={comum:{cap:1,min:0,q:1,seg:7},incomum:{cap:[2,1],min:[1,0],q:1.05,seg:6},raro:{cap:2,min:1,q:1.1,seg:5},epico:{cap:3,min:2,q:1.15,seg:4},lendario:{cap:4,min:3,q:1.2,seg:3}};
+const cap=(r,pos)=>{const c=RAR[r].cap;return Array.isArray(c)?c[pos===P?0:1]:c};
+const mini=(r,pos)=>{const c=RAR[r].min;return Array.isArray(c)?c[pos===P?0:1]:c};
+const CHANCE={4:.8,5:.7,6:.6,7:.5,8:.4,9:.3,10:.2},REFINO_MAX=10,ABISSAL_X=1.4,ABISSAL_CHANCE=.25;
+const TIER_PESO={6:4,7:3,8:2,9:1}; /* janela de 4 tiers no nível 80, pesos contados do teto */
+const MOEDAS=["cinza","sangue","icor","garra","lingua","selo","essencia","brasao"];
+const ICONE={cinza:"cinza_infernal",sangue:"sangue_condensado",icor:"icor_fervente",garra:"garra_abissal",lingua:"lingua_abissal",selo:"selo_abissal",essencia:"essencia_abissal",brasao:"brasao_da_ascensao"};
+const PEDE_AFIXO={sangue:1,icor:1,selo:1,brasao:1};
+const rnd=Math.random,pick=a=>a[Math.floor(rnd()*a.length)];
+const sorteio=(itens,peso)=>{let t=itens.reduce((s,x)=>s+peso(x),0),r=rnd()*t;for(const x of itens){r-=peso(x);if(r<0)return x}return itens[itens.length-1]};
+const nf=new Intl.NumberFormat(LANG,{maximumFractionDigits:1});
+let item,refino=0,sel=null,gastas=0,novos=new Set();
+
+function novoAfixo(id,tier){return{id,tier:tier||sorteio([6,7,8,9],t=>TIER_PESO[t]),pos:rnd(),prot:false,ab:false}}
+function candidatos(pos,itemAf){const usados=new Set(itemAf.map(a=>DEF[a.id].gr));return AF.filter(a=>a.pos===pos&&!usados.has(a.gr))}
+function sortearAfixo(pos,itemAf){const c=candidatos(pos,itemAf);return c.length?novoAfixo(sorteio(c,a=>a.peso).id):null}
+function quantos(r,pos,pesos,piso){const lo=Math.max(mini(r,pos),piso||0),hi=cap(r,pos),ns=[];for(let n=lo;n<=hi;n++)ns.push(n);return sorteio(ns,n=>pesos[Math.min(n-lo,pesos.length-1)])}
+function preencher(af,pos,n){for(let i=af.filter(a=>DEF[a.id].pos===pos).length;i<n;i++){const a=sortearAfixo(pos,af);if(a)af.push(a)}}
+function drop(r){const pesos=r==="comum"?[1,1]:[1,2,4,8],af=[];preencher(af,P,quantos(r,P,pesos));preencher(af,S,quantos(r,S,pesos));item={r,af};refino=0;sel=null;novos=new Set()}
+function grupo(pos){return item.af.filter(a=>DEF[a.id].pos===pos)}
+
+function faixa(a){const f=DEF[a.id].fx[(a.ab?9:a.tier)-6];return a.ab?f.map(x=>x*ABISSAL_X):f}
+function num(v,un){const m=RAR[item.r].q*(1+.03*refino);v*=m;if(un==="f")return"+"+nf.format(v*100)+"%";if(un==="p")return"+"+nf.format(v)+"%";return"+"+(v>=10?Math.round(v).toLocaleString(LANG):nf.format(v))}
+function texto(a){const d=DEF[a.id],f=faixa(a),m=RAR[item.r].q*(1+.03*refino),tpl=FT.afixo[d.txt];
+  if(d.un==="a"){const lo=(f[0]+(f[1]-f[0])*a.pos)*m,hi=(f[2]+(f[3]-f[2])*a.pos)*m;return fmt(tpl,{a:Math.round(lo),b:Math.round(hi)})}
+  return fmt(tpl,{v:num(f[0]+(f[1]-f[0])*a.pos,d.un)})}
+
+const $=id=>document.getElementById(id);
+function log(html,esc){$("fjLog").innerHTML=`<p>${html}</p>`+(esc||"")}
+function msg(chave,o,cls){log(`<span class="${cls||""}">${fmt(FM[chave],o||{})}</span>`)}
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+
+function render(){
+  const ra=RAR[item.r],cor=COR_RA[item.r];
+  const el=$("fjItem");el.style.setProperty("--cr",cor);
+  const linha=a=>{const alvo=sel&&podeAlvo(sel,a),cls=["fj-af",a.ab?"ab":"",alvo?"alvo":"",novos.has(a)?"novo":""].join(" "),
+    tag=a.ab?`<span class="t ab">${FT.abissal}</span>`:`<span class="t t${a.tier}">T${a.tier}</span>`,
+    q=Math.round(a.pos*100),corb=a.ab?"var(--tq)":a.tier>=9?"var(--fl)":a.tier>=8?"#1E8FDE":"#9A9A9A",
+    attrs=alvo?`type="button" data-i="${item.af.indexOf(a)}"`:`type="button" disabled`;
+    return`<button class="${cls}" ${attrs}><span class="v">${esc(texto(a))}</span>${tag}<span class="bar" style="color:${corb}"><i><b style="width:${q}%"></b></i>${q}%${a.prot?` · <span class="pr">${FT.protegido}</span>`:""}</span></button>`};
+  const bloco=(pos,tit)=>{const g=grupo(pos),c=cap(item.r,pos);let h=`<div class="fj-gr"><h3><span>${tit}</span><span>${g.length}/${c}</span></h3>`+g.map(linha).join("");for(let i=g.length;i<c;i++)h+=`<div class="fj-af vazio">${FT.livre}</div>`;return h+"</div>"};
+  const seg=ra.seg,prox=refino+1,ch=prox<=seg?1:CHANCE[prox];
+  let trilha="";for(let n=1;n<=REFINO_MAX;n++)trilha+=`<span class="${n<=refino?"on":n<=seg?"seg":""}"></span>`;
+  el.innerHTML=`<div class="fj-head"><div class="fj-ico" id="fjIco"><img src="${R}img/forja/espada.png" alt="">${refino?`<span class="rf">+${refino}</span>`:""}</div><div>
+    <h3 class="fj-nome">${FT.item}${refino?" +"+refino:""}</h3>
+    <div class="fj-sub">${T.raridade[item.r]} · ${FT.slot} · ${fmt(FT.nivel,{n:80})}</div>
+    ${ra.q>1?`<div class="fj-q">${fmt(FT.qualidade,{raridade:T.raridade[item.r],n:Math.round((ra.q-1)*100)})}</div>`:""}
+    ${refino?`<div class="fj-q rfq">${fmt(FT.refino,{n:refino,p:refino*3})}</div>`:""}</div></div>`
+    +bloco(P,FT.prefixos)+bloco(S,FT.sufixos)
+    +`<div class="fj-big"><div class="n">+${refino}</div><div><h3>${FT.bigorna.titulo}</h3><p>${FT.bigorna.texto}</p><p>${fmt(FT.bigorna.seguro,{n:seg})} · ${refino>=REFINO_MAX?FT.bigorna.maximo:prox<=seg?FT.bigorna.sem_risco:fmt(FT.bigorna.chance,{p:Math.round(ch*100)})}</p><div class="trilha">${trilha}</div></div>
+    <button type="button" class="btn" id="fjMartelo"${refino>=REFINO_MAX?" disabled":""}>${FT.bigorna.martelar}</button></div>`;
+  $("fjRar").querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===item.r));
+  $("fjMoedas").querySelectorAll(".fj-m").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===sel));
+  $("fjGast").textContent=fmt(FT.gastas,{n:gastas});
+  novos=new Set();
+}
+
+/* quem pode ser alvo de cada currency que pede afixo */
+function podeAlvo(m,a){if(m==="sangue")return!a.ab;if(m==="brasao")return!a.ab;return true}
+function gastaProtecao(pos){const p=item.af.find(a=>a.prot&&DEF[a.id].pos===pos);if(p){p.prot=false;return true}return false}
+function usar(m,arg){
+  const af=item.af;let extra="";
+  if(m==="cinza"){const pos=arg;if(grupo(pos).length>=cap(item.r,pos))return msg("cheio",{},"ruim");const a=sortearAfixo(pos,af);if(!a)return msg("nada",{},"ruim");af.push(a);novos.add(a);gastas++;sel=null;render();return msg("brotou",{afixo:esc(texto(a))},"bom")}
+  if(m==="garra"||m==="lingua"){const pos=m==="garra"?P:S,c=grupo(pos).filter(a=>!a.prot);if(!c.length)return msg("nada",{},"ruim");const a=pick(c),t=texto(a);item.af=af.filter(x=>x!==a);if(gastaProtecao(pos))extra=" "+FM.gasta;gastas++;render();return log(`<span class="ruim">${fmt(FM.destruido,{afixo:esc(t)})}</span>${extra}`)}
+  if(m==="essencia"){if(!af.length)return msg("nada",{},"ruim");const pr=af.find(a=>a.prot),total=cap(item.r,P)+cap(item.r,S),piso=Math.ceil(total/2);let nv,ok=false;
+    for(let tent=0;tent<50&&!ok;tent++){nv=pr?[pr]:[];const nP=quantos(item.r,P,[1,2,4,8],pr&&DEF[pr.id].pos===P?1:0),nS=quantos(item.r,S,[1,2,4,8],pr&&DEF[pr.id].pos===S?1:0);preencher(nv,P,nP);preencher(nv,S,nS);ok=nv.length>=piso&&nv.length>0}
+    if(pr)pr.prot=false;item.af=nv;nv.forEach(a=>a!==pr&&novos.add(a));gastas++;render();return log(`<span class="bom">${FM.reforja}</span>${pr?" "+FM.gasta:""}`)}
+  const a=af[arg];if(!a)return;
+  if(m==="sangue"){if(a.ab)return msg("so_valor",{},"ruim");const ts=[a.tier-1,a.tier,a.tier+1].filter(t=>t>=6&&t<=9);a.tier=pick(ts);a.pos=rnd();novos.add(a);gastas++;render();return msg("sangue",{afixo:esc(texto(a))},"bom")}
+  if(m==="icor"){a.pos=rnd();novos.add(a);gastas++;render();return msg("icor",{afixo:esc(texto(a))},"bom")}
+  if(m==="selo"){if(af.some(x=>x.prot))return msg("um_selo",{},"ruim");a.prot=true;gastas++;sel=null;render();return msg("selo",{afixo:esc(texto(a))},"bom")}
+  if(m==="brasao"){if(a.ab)return msg("so_valor",{},"ruim");
+    if(a.tier<9){a.tier++;a.pos=rnd();novos.add(a);gastas++;render();return msg("brasao",{afixo:esc(texto(a))},"bom")}
+    if(af.some(x=>x.ab))return msg("um_abissal",{},"ruim");
+    gastas++;if(rnd()<ABISSAL_CHANCE){a.ab=true;novos.add(a);render();return log(`<span class="ab">${fmt(FM.abissal,{afixo:esc(texto(a))})}</span>`)}
+    render();return msg("abissal_falha",{},"ruim")}
+}
+function escolher(m){
+  sel=sel===m?null:m;render();
+  if(!sel)return log(FT.inicio);
+  const nome=FT.moeda[m][0],desc=`<span class="mute">${FT.moeda[m][1]}</span><br>`;
+  if(m==="cinza")return log(desc+fmt(FT.pede_grupo,{moeda:`<b>${nome}</b>`}),`<div class="esc"><button type="button" class="chip" data-g="${P}">${FT.prefixo}</button><button type="button" class="chip" data-g="${S}">${FT.sufixo}</button><button type="button" class="chip" data-g="">${FT.cancelar}</button></div>`);
+  if(PEDE_AFIXO[m])return log(desc+fmt(FT.pede_afixo,{moeda:`<b>${nome}</b>`}),`<div class="esc"><button type="button" class="chip" data-g="">${FT.cancelar}</button></div>`);
+  usar(m);
+}
+$("fjRar").insertAdjacentHTML("beforeend",Object.keys(RAR).map(r=>`<button type="button" class="chip" data-r="${r}" style="--cr:${COR_RA[r]}" aria-pressed="false">${T.raridade[r]}</button>`).join("")+`<button type="button" class="chip" data-r="">↻ ${FT.novo}</button>`);
+$("fjRar").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;drop(b.dataset.r||item.r);render();log(FT.inicio)});
+$("fjMoedas").innerHTML=MOEDAS.map(m=>`<button type="button" class="fj-m" data-m="${m}" aria-pressed="false"><img src="${R}img/forja/${ICONE[m]}.png" alt="" loading="lazy"><b>${FT.moeda[m][0]}</b><span>${FT.moeda[m][1]}</span></button>`).join("");
+$("fjMoedas").addEventListener("click",e=>{const b=e.target.closest(".fj-m");if(b)escolher(b.dataset.m)});
+$("fjLog").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;if(!b.dataset.g){sel=null;render();return log(FT.inicio)}usar("cinza",b.dataset.g)});
+$("fjItem").addEventListener("click",e=>{
+  if(e.target.closest("#fjMartelo")){
+    if(refino>=REFINO_MAX)return;const seg=RAR[item.r].seg,alvo=refino+1,ch=alvo<=seg?1:CHANCE[alvo],ok=rnd()<ch;
+    if(ok)refino=alvo;else refino=Math.max(seg,refino-1);sel=null;
+    render();const ico=$("fjIco");ico.classList.add("bate");
+    return log(`<span class="${ok?"bom":"ruim"}"><b>+${refino} · ${ok?FT.bigorna.sucesso:FT.bigorna.falha}</b></span>`)}
+  const b=e.target.closest(".fj-af.alvo");if(b&&sel)usar(sel,+b.dataset.i);
+});
+drop("raro");render();log(FT.inicio);
+}
 }
 </script>
 <script>

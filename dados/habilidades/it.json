@@ -1,0 +1,1083 @@
+{
+ "_aviso": "Traducao do site (sem revisao nativa) das habilidades, feita a partir do ingles do jogo. Cada item: [nome, texto, marca]. A marca e um resumo do ingles de origem: se o jogo mudar o texto, o gerar.mjs avisa que a traducao ficou desatualizada.",
+ "criaturas": {
+  "agua_viva_errante": [
+   [
+    "Filamento",
+    "12 + 45% del Potere come danno da ACQUA e 2 VELENO. Lascia il bersaglio FLUTTUANTE.",
+    "fc361977"
+   ],
+   [
+    "Corpo Traslucido",
+    "I nemici con VELENO hanno il 25% di probabilità di mancarla.",
+    "c1382762"
+   ],
+   [
+    "Abbraccio Urticante",
+    "Insegue i nemici RESPINTI: 15 + 50% del Potere come danno da ACQUA e li lascia FLUTTUANTI. Se il bersaglio ha 3 o più VELENO, anche SILENZIO per 1 ciclo.",
+    "87fb6dfa"
+   ],
+   [
+    "Fioritura Tossica",
+    "3 VELENO a tutti i nemici. Chi aveva già 5 o più VELENO subisce SILENZIO per 2 cicli.",
+    "d1638198"
+   ]
+  ],
+  "aranha_tecela": [
+   [
+    "Zanna Tossica",
+    "Applica 3 cumuli di VELENO al bersaglio.",
+    "778e70a7"
+   ],
+   [
+    "Tela Pestilente",
+    "Il VELENO del Ragno infligge il 50% di danno in più ai nemici con MARCHIO.",
+    "1cb8ff73"
+   ],
+   [
+    "Tela Ascendente",
+    "Insegue i nemici IN VOLO: 15 + 50% del Potere come danno da TENEBRE e li tiene sospesi, FLUTTUANTI.",
+    "624b9292"
+   ],
+   [
+    "Nido Corrotto",
+    "Applica 3 cumuli di VELENO a TUTTI i nemici.",
+    "4ae0f726"
+   ]
+  ],
+  "baiacu_inflavel": [
+   [
+    "Aculeo",
+    "17 + 63% del Potere come danno da ACQUA e 1 VELENO. Lascia il bersaglio RESPINTO.",
+    "cd8aa482"
+   ],
+   [
+    "Gonfiarsi",
+    "Quando viene colpito, 30% di probabilità che l'attaccante riceva 2 VELENO.",
+    "628db51c"
+   ],
+   [
+    "Colpo Gonfio",
+    "Insegue i nemici IN VOLO: 21 + 70% del Potere come danno da ACQUA e li lascia RESPINTI.",
+    "a77779b6"
+   ],
+   [
+    "Scoppio",
+    "94 + 238% del Potere come danno da ACQUA a tutti i nemici e 3 VELENO. Il Pesce Palla perde il 15% della sua vita. Il bersaglio principale resta RESPINTO.",
+    "6f23281c"
+   ]
+  ],
+  "beija_flor_fulgurante": [
+   [
+    "Becco Fulmineo",
+    "Una beccata rapida: 17 + 91% del Potere come danno da LUCE, con +20% di probabilità di CRITICO. Lascia il bersaglio RESPINTO.",
+    "076ba062"
+   ],
+   [
+    "Cadenza Perfetta",
+    "Ogni Attacco Base sullo stesso nemico del precedente aggiunge 1 RITMO (il primo su un nuovo bersaglio conta già). A 3 RITMO, il prossimo Attacco Base è un CRITICO garantito e li consuma tutti. Cambiare bersaglio fa ripartire il conteggio; usare l'Ultimate lo azzera.",
+    "d9d623e6"
+   ],
+   [
+    "Affondo Scintillante",
+    "Insegue i nemici ATTERRATI: 21 + 84% del Potere come danno da LUCE e li spinge indietro, RESPINTI.",
+    "47a73861"
+   ],
+   [
+    "Iperattività Alata",
+    "Il Colibrì scatena tutta la sua energia: +60% di Velocità per 3 cicli.",
+    "522bf2f2"
+   ]
+  ],
+  "bisao_brasado": [
+   [
+    "Corno Fumante",
+    "18 + 55% del Potere come danno da FUOCO e USTIONE. Lascia il bersaglio RESPINTO.",
+    "4a3f4e24"
+   ],
+   [
+    "Fornace Interiore",
+    "+3% di Difesa per ogni nemico con USTIONE (fino a 4).",
+    "ad2b743d"
+   ],
+   [
+    "Calpestio",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da FUOCO e li lascia RESPINTI.",
+    "c8cb49a8"
+   ],
+   [
+    "Carica Cremisi",
+    "Travolge l'intera fila del bersaglio: 47 + 140% del Potere come danno da FUOCO e USTIONE su tutti; chi stava già bruciando riceve SFINIMENTO. Il bersaglio principale resta RESPINTO.",
+    "605ef271"
+   ]
+  ],
+  "bode_do_farol": [
+   [
+    "Testata Luminosa",
+    "16 + 50% del Potere come danno da LUCE, e l'alleato con la percentuale di vita più bassa riceve uno SCUDO pari al 5% della sua vita massima per 2 cicli. Lascia il bersaglio IN VOLO.",
+    "82303fe9"
+   ],
+   [
+    "Guardiano del Gregge",
+    "All'inizio della battaglia, TUTTI gli alleati (il Caprone incluso) ricevono uno SCUDO pari al 30% della loro vita massima, che dura finché non si esaurisce.",
+    "be6badd9"
+   ],
+   [
+    "Salto della Scogliera",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da LUCE e li scaglia giù dalla scogliera, IN VOLO.",
+    "8a7dd841"
+   ],
+   [
+    "Gregge Protetto",
+    "Il Caprone alza il fascio del faro: TUTTI gli alleati ricevono uno SCUDO pari al 21% della loro vita massima per 2 cicli.",
+    "bb9f8836"
+   ]
+  ],
+  "camaleao_prismatico": [
+   [
+    "Raffica Prismatica",
+    "Una sfera di energia: 20 + 98% del Potere come danno, diviso in parti uguali tra FUOCO, ACQUA, TERRA, ARIA, LUCE e TENEBRE (ogni parte tiene conto del vantaggio e della resistenza del bersaglio a quell'elemento).",
+    "7f770677"
+   ],
+   [
+    "Mosaico Elementale",
+    "Ogni volta che un alleato colpisce un nemico con un elemento non ancora registrato, il Camaleonte conserva quell'elemento come COLORE (fino a 3 COLORI diversi). Ogni COLORE dà +5% di danno inflitto. L'Ultimate del Camaleonte consuma tutti i COLORI.",
+    "c719e280"
+   ],
+   [
+    "Balzo Caleidoscopio",
+    "Insegue i nemici FLUTTUANTI: 21 + 84% del Potere come danno diviso tra i sei elementi, e il bersaglio resta ATTERRATO.",
+    "16ef5189"
+   ],
+   [
+    "Cataclisma Prismatico",
+    "Tutti gli elementi in un'unica esplosione: 87 + 245% del Potere come danno a TUTTI i nemici, diviso tra i sei elementi, +10% per ogni COLORE conservato. Consuma i COLORI. Il bersaglio principale resta ATTERRATO.",
+    "2d0bc983"
+   ]
+  ],
+  "capivara_herbalista": [
+   [
+    "Foglia Rinvigorente",
+    "Pone una FOGLIA RINVIGORENTE sull'alleato con meno vita (fino a 3 per alleato): ogni foglia cura l'1,5% della vita massima al secondo, per 10 secondi rinnovati a ogni nuova foglia.",
+    "e0c7a56c"
+   ],
+   [
+    "Erbe Condivise",
+    "Finché il Capibara è in piedi, tutti i supporti della squadra (lui incluso) ottengono +25% di Potere di cura.",
+    "f7569738"
+   ],
+   [
+    "Radice Saltellante",
+    "Insegue i nemici ATTERRATI: 21 + 70% del Potere come danno da TERRA e li lancia in alto, IN VOLO.",
+    "9478e729"
+   ],
+   [
+    "Esplosione Naturale",
+    "Fa esplodere tutte le FOGLIE RINVIGORENTI sull'alleato scelto: cura 210 per foglia (210, 420 o 630).",
+    "50fb1ac7"
+   ]
+  ],
+  "caranguejo_ermitao": [
+   [
+    "Chela",
+    "16 + 55% del Potere come danno da ACQUA. Lascia il bersaglio FLUTTUANTE.",
+    "c96ba432"
+   ],
+   [
+    "Conchiglia Scambiata",
+    "Inizia la battaglia con uno SCUDO pari al 20% della vita. Quando lo scudo si rompe, l'attaccante resta RESPINTO (apre una combo).",
+    "972f4200"
+   ],
+   [
+    "Chela nella Corrente",
+    "Insegue i nemici IN VOLO: 15 + 50% del Potere come danno da ACQUA e li lascia FLUTTUANTI.",
+    "943d87ae"
+   ],
+   [
+    "Nuova Casa",
+    "Ricostruisce lo SCUDO pari al 13% della vita e ottiene +20% di Difesa per 2 cicli.",
+    "6d296791"
+   ]
+  ],
+  "carneiro_montes": [
+   [
+    "Testata",
+    "25 + 77% del Potere come danno da ARIA e RESPINTO.",
+    "b4192ef0"
+   ],
+   [
+    "Lana Spessa",
+    "Ogni RESPINTO applicato dall'Ariete gli dà uno SCUDO pari al 6% della vita (fino a 3 per ciclo).",
+    "f4f873f6"
+   ],
+   [
+    "Carica Montana",
+    "Insegue i nemici IN VOLO: 21 + 70% del Potere come danno da ARIA e li lascia RESPINTI.",
+    "2873036d"
+   ],
+   [
+    "Valanga di Corna",
+    "Il bersaglio e tutti quelli della sua fila subiscono 38 + 105% del Potere come danno da ARIA e restano ATTERRATI.",
+    "aa77da21"
+   ]
+  ],
+  "cervo_pactuado": [
+   [
+    "Caccia Congiunta",
+    "Il Cervo colpisce con le corna (10 + 40% del Potere come danno da TERRA) e, se il LUPO è vivo, il Lupo finisce con un morso lo stesso bersaglio (12 + 55% del Potere). Senza il Lupo, solo le corna.",
+    "ff1e9278"
+   ],
+   [
+    "Patto del Branco",
+    "Il Cervo inizia la battaglia con il LUPO, il suo compagno, nella casella davanti (o la più vicina libera). Il Lupo ha una Vita propria (50% della Vita massima del Cervo), non ha turno e attacca insieme al Cervo; occupando la casella, protegge chi sta dietro di lui nella fila. Scompare quando la sua Vita arriva a zero.",
+    "ba71c509"
+   ],
+   [
+    "Assalto Coordinato",
+    "Insegue i nemici FLUTTUANTI: il Cervo colpisce con le corna (10 + 35% del Potere come danno da TERRA), il LUPO morde se è vivo (8 + 35% del Potere) e il bersaglio resta ATTERRATO.",
+    "0c6cf5de"
+   ],
+   [
+    "Richiamo del Patto",
+    "Senza LUPO in campo, evoca di nuovo il compagno (Vita piena) nella casella davanti al Cervo o nella più vicina libera. Con il Lupo in campo, entrambi colpiscono insieme il nemico scelto: 26 + 70% del Potere come danno da TERRA dal Cervo più 26 + 70% dal Lupo. Lascia il bersaglio ATTERRATO.",
+    "3065ade4"
+   ]
+  ],
+  "coruja_acolita": [
+   [
+    "Piuma Ristoratrice",
+    "Cura l'alleato con la percentuale di vita più bassa di 35 + 40% del Potere di cura.",
+    "a1e65a41"
+   ],
+   [
+    "Saggezza Ancestrale",
+    "Una cura su tre della Civetta è più forte del 50%.",
+    "444e0502"
+   ],
+   [
+    "Picchiata Celeste",
+    "Insegue i nemici RESPINTI: 15 + 50% del Potere come danno da LUCE e li solleva in aria, IN VOLO.",
+    "e642eb4e"
+   ],
+   [
+    "Benedizione Lunare",
+    "Rimuove TUTTI i debuff dall'alleato scelto.",
+    "f610896e"
+   ]
+  ],
+  "coruja_bibliotecaria": [
+   [
+    "Prendere il Sapere",
+    "14 + 50% del Potere come danno da ARIA e ruba 20 di mana alla squadra nemica per la tua. Lascia il bersaglio IN VOLO.",
+    "9a97d45a"
+   ],
+   [
+    "Lignaggio",
+    "La squadra inizia la battaglia con +30 di mana.",
+    "2fd30ac6"
+   ],
+   [
+    "Beccata",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da ARIA e li lancia in alto, IN VOLO.",
+    "60bdf791"
+   ],
+   [
+    "Sapere Ancestrale",
+    "L'Ultimate dell'alleato scelto è subito pronta: la sua ricarica si azzera (il mana resta necessario).",
+    "7ae27fb6"
+   ]
+  ],
+  "doninha_incendiaria": [
+   [
+    "Morso Rovente",
+    "20 + 70% del Potere come danno da FUOCO e USTIONE. Lascia il bersaglio IN VOLO.",
+    "ae241743"
+   ],
+   [
+    "Scintilla Saltellante",
+    "Quando un'USTIONE della Donnola finisce, salta su un altro nemico.",
+    "34dbe620"
+   ],
+   [
+    "Balzo di Brace",
+    "Insegue i nemici RESPINTI: 21 + 70% del Potere come danno da FUOCO e li lascia IN VOLO.",
+    "55405160"
+   ],
+   [
+    "Scia di Brace",
+    "USTIONE sulla colonna anteriore nemica; chi stava già bruciando resta IMMOBILIZZATO per 1 ciclo.",
+    "4251c26e"
+   ]
+  ],
+  "dragao_de_komodo": [
+   [
+    "Morso Settico",
+    "16 + 50% del Potere come danno da TERRA e 2 VELENO. Lascia il bersaglio ATTERRATO.",
+    "8e60888d"
+   ],
+   [
+    "Saliva Fetida",
+    "I nemici con VELENO infliggono il 10% di danno in meno al Komodo.",
+    "28cd59ef"
+   ],
+   [
+    "Colpo Basso",
+    "Insegue i nemici FLUTTUANTI: 15 + 50% del Potere come danno da TERRA e li lascia ATTERRATI.",
+    "e18bab68"
+   ],
+   [
+    "Colpo Paziente",
+    "84 + 225% del Potere come danno da TERRA e 3 VELENO. Il Komodo si cura del 3% della vita massima per ogni carica di VELENO sul bersaglio. Lascia il bersaglio ATTERRATO.",
+    "74a77b57"
+   ]
+  ],
+  "escorpiao_necrosante": [
+   [
+    "Pungiglione Iniettore",
+    "Inietta 2 cumuli di VELENO nel nemico, senza danno diretto.",
+    "45a43213"
+   ],
+   [
+    "Tossina Concentrata",
+    "Quando lo Scorpione applica VELENO a un nemico già avvelenato, entra 1 cumulo extra (una volta per abilità su ogni bersaglio).",
+    "c3181009"
+   ],
+   [
+    "Coda Perforante",
+    "Insegue i nemici ATTERRATI: applica 2 cumuli di VELENO e li allontana con la coda, RESPINTI.",
+    "95063628"
+   ],
+   [
+    "Detonazione Tossica",
+    "Fa detonare il VELENO su TUTTI i nemici: ogni cumulo infligge subito il danno di un ciclo completo di veleno (3 secondi) e viene consumato. Nessun danno diretto. Il bersaglio principale resta RESPINTO.",
+    "91da7733"
+   ]
+  ],
+  "esquilo_estoquista": [
+   [
+    "Noce Lanciata",
+    "12 + 40% del Potere come danno da TERRA; la squadra ottiene 3 di mana. Lascia il bersaglio ATTERRATO.",
+    "47b16acd"
+   ],
+   [
+    "Dispensa",
+    "Il mana che supererebbe il massimo diventa NOCI (fino a 30), che tornano da sole quando il mana scende sotto il 30%.",
+    "2f1279b5"
+   ],
+   [
+    "Salto di Ramo",
+    "Insegue i nemici RESPINTI: 15 + 50% del Potere come danno da TERRA e li lascia ATTERRATI.",
+    "0c8415b6"
+   ],
+   [
+    "Banchetto d'Inverno",
+    "Consuma le NOCI: cura la squadra del 2% della vita per ogni NOCE e ne restituisce metà come mana.",
+    "e380bfa7"
+   ]
+  ],
+  "fenix_cinerea": [
+   [
+    "Piuma di Brace",
+    "14 + 85% del Potere come danno da FUOCO. La Fenice paga il 2% della sua vita massima, che diventa BRACE CONSERVATA. Lascia il bersaglio IN VOLO.",
+    "7a3aabea"
+   ],
+   [
+    "Rinascere dalle Ceneri",
+    "Una volta per ondata, quando cade, la Fenice diventa un UOVO DI CENERE nella stessa casella: 20% della vita massima, Difesa raddoppiata, immune a condizioni e debuff. Alla 3ª attivazione dell'uovo, rinasce con il 30% della vita e la barra piena. Se l'uovo si rompe, cade definitivamente.",
+    "d3ab7386"
+   ],
+   [
+    "Picchiata Bifronte",
+    "Insegue i nemici ATTERRATI e anche IN VOLO, una volta ciascuno per combo (può concatenarsi con sé stessa). Contro ATTERRATO: 15 + 60% del Potere come danno da FUOCO e lancia il bersaglio, IN VOLO. Contro IN VOLO: lo stesso danno e abbatte il bersaglio, ATTERRATO.",
+    "84ada5d9"
+   ],
+   [
+    "Ottavo Volo",
+    "Sceglie QUALSIASI nemico (supera la prima linea). La Fenice consuma tutta la vita sopra 1, che diventa BRACE CONSERVATA, e infligge 132 + 475% del Potere + 2,5x la BRACE CONSERVATA come danno da FUOCO (contro un Boss, la brace vale metà). Poi resta con 1 di vita e CENERE VIVA per 2 cicli: non riceve cure né scudi. Lascia il bersaglio IN VOLO.",
+    "fa9515e2"
+   ]
+  ],
+  "formiga_rainha": [
+   [
+    "Ordine della Colonia",
+    "18 + 55% del Potere come danno da TENEBRE. Ogni 3° Attacco Base nasce un'OPERAIA in una casella vuota, di preferenza nel Fronte di una fila senza difensore (massimo 3 vive). Lascia il bersaglio ATTERRATO.",
+    "4a774cf3"
+   ],
+   [
+    "Colonia",
+    "La Regina inizia ogni ondata con 2 OPERAIE nelle file più esposte. Operaia: 25% della vita della Regina, la sua Difesa, 80% della sua Velocità; attacca e insegue da sola e blocca la fila. Quando un'Operaia cade, la Regina recupera il 4% della vita massima.",
+    "7b1d93d2"
+   ],
+   [
+    "Sciame Brulicante",
+    "La Regina insegue i nemici RESPINTI: 15 + 50% del Potere come danno da TENEBRE e li abbatte, ATTERRATI. Ogni OPERAIA insegue gli ATTERRATI (6 + 25% del Potere della Regina) e li lascia RESPINTI, una volta ciascuna per combo.",
+    "c3910cb6"
+   ],
+   [
+    "Ponte Vivente",
+    "Riempie la Colonia fino a 3 OPERAIE. Per 3 cicli (PONTE VIVENTE), ogni colpo che un alleato subirebbe viene diviso in parti uguali tra la Regina e le Operaie vive, e la Regina ottiene +30% di Difesa.",
+    "f68f5475"
+   ]
+  ],
+  "galo_pugilista": [
+   [
+    "Jab Provocatorio",
+    "22 + 77% del Potere come danno da ARIA e il Gallo ottiene 1 cumulo di RABBIA. Lascia il bersaglio RESPINTO.",
+    "11e599e2"
+   ],
+   [
+    "Sangue di Gallo",
+    "Ogni volta che subisce danno diretto da un nemico, ottiene 1 cumulo di RABBIA: +5% di Potere e +5% di Difesa per cumulo, fino a 5 cumuli (+25%).",
+    "a6f6e854"
+   ],
+   [
+    "Contraccolpo",
+    "Insegue i nemici ATTERRATI: 21 + 70% del Potere come danno da ARIA, +10% di danno per cumulo di RABBIA, e lascia il bersaglio RESPINTO.",
+    "d34d4e71"
+   ],
+   [
+    "K.O.!",
+    "Un pugno potente al nemico scelto: 122 + 364% del Potere come danno da ARIA, +20% di danno per cumulo di RABBIA (fino a +100%). Consuma tutta la RABBIA. Lascia il bersaglio RESPINTO.",
+    "003293ca"
+   ]
+  ],
+  "gamba_fedorento": [
+   [
+    "Nube Fetida",
+    "12 + 45% del Potere come danno da TENEBRE e FETORE: il bersaglio ha il 10% di probabilità di mancare. Lascia il bersaglio FLUTTUANTE.",
+    "b8b6d702"
+   ],
+   [
+    "Odore Persistente",
+    "Un nemico con FETORE che usa la sua Ultimate subisce SILENZIO per 1 ciclo (una volta per nemico).",
+    "5ae9ba18"
+   ],
+   [
+    "Coda Puzzolente",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da TENEBRE e li lascia FLUTTUANTI.",
+    "48f3ca8a"
+   ],
+   [
+    "Bomba Puzzolente",
+    "SILENZIO per 2 cicli sulla colonna anteriore nemica.",
+    "19437780"
+   ]
+  ],
+  "garca_do_santuario": [
+   [
+    "Goccia di Loto",
+    "Cura l'alleato con la % di vita più bassa di 30 + 40% del Potere di cura. Dentro il suo Santuario, rimuove anche 1 debuff.",
+    "8f6f42f1"
+   ],
+   [
+    "Posa su una Zampa",
+    "Se non è stata colpita dalla sua ultima attivazione, la sua prossima cura rende +25%.",
+    "bd5ff08d"
+   ],
+   [
+    "Beccata Serena",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da ACQUA e li lascia FLUTTUANTI.",
+    "ad2fa361"
+   ],
+   [
+    "Espansione: Santuario del Loto",
+    "PIANO. Finché dura: COLPO GARANTITO per gli alleati (i colpi non mancano mai e gli stati ignorano la Resistenza), gli alleati rigenerano l'1% della vita al secondo e i nemici hanno −20% di Velocità. Usarla di nuovo la termina nella FIORITURA FINALE (cura la squadra di 100 + 80% del Potere di cura e infligge 20 + 60% come danno da ACQUA a tutti i nemici, +10% per ciclo, fino a +50%; il primo nemico colpito resta FLUTTUANTE). Con un altro Piano attivo, entra in uno SCONTRO DI PIANI.",
+    "c5ba150b"
+   ]
+  ],
+  "gaviao_mergulhador": [
+   [
+    "Becco Preciso",
+    "Ignora la prima linea: 10 + 90% del Potere come danno da ARIA e MARCHIO per 2 cicli (il bersaglio subisce il 10% di danno in più da qualsiasi attaccante).",
+    "e81a26af"
+   ],
+   [
+    "Vista da Predatore",
+    "Ogni colpo del Falco infligge +25% di danno ai nemici con MARCHIO.",
+    "be90f8d3"
+   ],
+   [
+    "Picchiata Brutale",
+    "Insegue i nemici FLUTTUANTI: 15 + 70% del Potere come danno da ARIA e li abbatte, ATTERRATI.",
+    "18234dad"
+   ],
+   [
+    "Picchiata Letale",
+    "Si tuffa sul nemico scelto (qualsiasi, anche dietro la prima linea): 168 + 615% del Potere come danno da ARIA. Lascia il bersaglio ATTERRATO.",
+    "2a10c95a"
+   ]
+  ],
+  "golfinho_brincalhao": [
+   [
+    "Getto a Pressione",
+    "Spara un getto d'acqua ad alta pressione: 20 + 98% del Potere come danno da ACQUA.",
+    "81d8e529"
+   ],
+   [
+    "Pesca e Rilascia",
+    "Il Delfino infligge il 40% di danno in più, ma i suoi colpi non lasciano mai un nemico sotto 1 di Vita: il resto della squadra finisce il lavoro.",
+    "107fd8d9"
+   ],
+   [
+    "Balzo di Marea",
+    "Insegue i nemici FLUTTUANTI: 21 + 84% del Potere come danno da ACQUA e li abbatte, ATTERRATI.",
+    "303e35de"
+   ],
+   [
+    "Piano: Oceano Privato",
+    "Trasforma l'arena in un oceano sospeso. Finché dura il Piano, gli alleati d'ACQUA ottengono +40% di Potere e +15 punti di SCHIVATA. Usarlo di nuovo termina il Piano in un'ESPLOSIONE OCEANICA (danno fino a 4 nemici; quello scelto resta FLUTTUANTE). Con un altro Piano attivo, entra in uno SCONTRO DI PIANI: dopo 3 secondi resta il Piano il cui proprietario ha più % di vita e l'altro si dissolve senza esplodere; il Piano finisce se il Delfino cade.",
+    "a74554c2"
+   ]
+  ],
+  "gralha_imitadora": [
+   [
+    "Gracchio Copiato",
+    "14 + 50% del Potere come danno da ARIA. Il bersaglio diventa uno STAMPO (la Cornacchia ne tiene fino a 2; esce il più vecchio). Lascia il bersaglio FLUTTUANTE.",
+    "e2deb042"
+   ],
+   [
+    "Repertorio",
+    "All'inizio della battaglia, l'alleato davanti alla Cornacchia diventa uno STAMPO.",
+    "1fe7cff8"
+   ],
+   [
+    "Picchiata Imitata",
+    "Insegue i nemici IN VOLO: 15 + 50% del Potere come danno da ARIA e li lascia FLUTTUANTI.",
+    "f0012239"
+   ],
+   [
+    "Indossare la Pelle",
+    "Per 3 cicli, la Cornacchia diventa lo STAMPO più recente, alleato o nemico: il suo elemento, Attacco Base, Inseguimento e Ultimate, con l'80% del suo Potere. Vita e Difesa restano le sue. L'Ultimate copiata parte una volta senza costo; poi la Cornacchia torna normale. Non può copiare un Leggendario né un Boss.",
+    "26c02229"
+   ]
+  ],
+  "grilo_bardo": [
+   [
+    "Nota Stridula",
+    "14 + 50% del Potere come danno da ARIA e dà +8% di Velocità, fino alla fine della battaglia, a un alleato che non l'ha ancora ricevuta (ogni alleato la riceve una volta). Lascia il bersaglio FLUTTUANTE.",
+    "eb9acc02"
+   ],
+   [
+    "Ritmo Contagioso",
+    "Inizia la battaglia con RITMO CONTAGIOSO: +30% di Velocità per i primi 3 cicli.",
+    "5786a131"
+   ],
+   [
+    "Balzo Armonico",
+    "Insegue i nemici RESPINTI: 15 + 50% del Potere come danno da ARIA e li lascia FLUTTUANTI.",
+    "b94a77e5"
+   ],
+   [
+    "Sinfonia di Burrasca",
+    "Tutti gli alleati ottengono +25% di Velocità per 3 cicli.",
+    "31b72053"
+   ]
+  ],
+  "javali_ferrabras": [
+   [
+    "Zanna Seghettata",
+    "18 + 60% del Potere come danno da TERRA e applica MARCHIO per 2 cicli: il bersaglio subisce il 10% di danno in più da qualsiasi attaccante. Lascia il bersaglio ATTERRATO.",
+    "7a07138a"
+   ],
+   [
+    "Testa Dura",
+    "Ogni volta che subisce danno da un attacco nemico, ottiene TESTA DURA: +6% di Difesa per cumulo, fino a 5 cumuli (+30%), fino alla fine della battaglia.",
+    "40c2ee66"
+   ],
+   [
+    "Carica Selvaggia",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da TERRA e li spinge indietro, RESPINTI.",
+    "68c744ed"
+   ],
+   [
+    "Esplosione di Furia",
+    "47 + 130% del Potere come danno da TERRA al nemico scelto e lo provoca per 3 cicli (PROVOCATO): finché il Cinghiale è in piedi, tutti i suoi colpi a bersaglio singolo vanno sul Cinghiale. Lascia il bersaglio ATTERRATO.",
+    "dc5a5e39"
+   ]
+  ],
+  "lemure_sonambulo": [
+   [
+    "Filastrocca",
+    "Non infligge danno: cura l'alleato più ferito di 25 + 35% del Potere di cura.",
+    "65b23338"
+   ],
+   [
+    "Occhi di Luna",
+    "Quando un nemico inizia a lanciare la sua Ultimate, la squadra ottiene 8 di mana.",
+    "17d34bcd"
+   ],
+   [
+    "Balzo Notturno",
+    "Insegue i nemici IN VOLO: 15 + 50% del Potere come danno da TENEBRE e li lascia ATTERRATI.",
+    "2808ef65"
+   ],
+   [
+    "Sussurro di Ninnananna",
+    "INTERRUZIONE sul nemico scelto, con un lancio breve. Se sta lanciando la sua Ultimate: la interrompe, SILENZIO per 2 cicli e metà del mana speso va alla squadra del Lemure. Altrimenti: solo 16 + 50% del Potere come danno da TENEBRE. Lascia il bersaglio ATTERRATO.",
+    "73dafe91"
+   ]
+  ],
+  "lince_das_brasas": [
+   [
+    "Artiglio Fiammeggiante",
+    "14 + 80% del Potere come danno da FUOCO e USTIONE.",
+    "890c9ac9"
+   ],
+   [
+    "Cacciatore di Fumo",
+    "+6% di danno inflitto per ogni nemico con USTIONE (fino a 4).",
+    "5031e222"
+   ],
+   [
+    "Balzo Felino",
+    "Insegue i nemici FLUTTUANTI: 15 + 50% del Potere come danno da FUOCO e li lascia RESPINTI.",
+    "9b28f597"
+   ],
+   [
+    "Balzo Incendiario",
+    "Balza su qualsiasi nemico (supera la linea): 45 + 125% del Potere come danno da FUOCO e USTIONE. Se abbatte il bersaglio, balza ancora una volta sul nemico con meno vita. Lascia il bersaglio RESPINTO.",
+    "ab964f88"
+   ]
+  ],
+  "louva_a_deus_ceifador": [
+   [
+    "Falce Paziente",
+    "12 + 80% del Potere come danno da ARIA. Contro chi sta lanciando: +50% di danno.",
+    "161e6bf4"
+   ],
+   [
+    "Occhi Composti",
+    "Quando un nemico inizia a lanciare un'Ultimate, la Mantide ottiene +30% di Velocità finché non parte o viene interrotta.",
+    "05c1c920"
+   ],
+   [
+    "Colpo Ripiegato",
+    "Insegue i nemici FLUTTUANTI: 15 + 60% del Potere come danno da ARIA e li lascia ATTERRATI.",
+    "8951d9b0"
+   ],
+   [
+    "Taglio Preventivo",
+    "INTERRUZIONE su qualsiasi nemico (supera la linea), con un lancio breve. Se il bersaglio sta lanciando la sua Ultimate: interrompe il lancio (il suo mana non viene restituito), infligge danno doppio e SILENZIO per 1 ciclo. Altrimenti: solo 39 + 125% del Potere come danno da ARIA. Lascia il bersaglio ATTERRATO.",
+    "c215ce48"
+   ]
+  ],
+  "mariposa_noturna": [
+   [
+    "Polvere d'Ala",
+    "Cura l'alleato più ferito di 20 + 30% del Potere di cura e gli dà +10 di SCHIVATA per 1 ciclo.",
+    "2e454100"
+   ],
+   [
+    "Ali a Occhi",
+    "Gli alleati ottengono +8 di SCHIVATA.",
+    "fd9c80be"
+   ],
+   [
+    "Volo Erratico",
+    "Insegue i nemici IN VOLO: 15 + 50% del Potere come danno da TENEBRE e li lascia FLUTTUANTI.",
+    "ab860f63"
+   ],
+   [
+    "Polvere Soporifera",
+    "SILENZIO per 2 cicli sul nemico più veloce e +15 di SCHIVATA a tutti gli alleati per 2 cicli.",
+    "592bd190"
+   ]
+  ],
+  "morcego_abafador": [
+   [
+    "Eco Disturbante",
+    "14 + 50% del Potere come danno da ARIA e riduce la Velocità del bersaglio del 10% per 2 cicli. Lascia il bersaglio ATTERRATO.",
+    "46a27d8b"
+   ],
+   [
+    "Frequenza Interrotta",
+    "Ogni volta che un nemico usa la sua Ultimate, 30% di probabilità di lasciarlo in SILENZIO per 2 cicli.",
+    "c00ddf8e"
+   ],
+   [
+    "Picchiata Notturna",
+    "Insegue i nemici IN VOLO: 15 + 50% del Potere come danno da ARIA e li abbatte, ATTERRATI.",
+    "f883692d"
+   ],
+   [
+    "Zona di Silenzio",
+    "Emette una frequenza che lascia TUTTI i nemici in SILENZIO per 2 cicli.",
+    "f4be112d"
+   ]
+  ],
+  "ourico_abissal": [
+   [
+    "Aculeo Sciolto",
+    "16 + 55% del Potere come danno da TENEBRE e ACULEO: il prossimo colpo del bersaglio infligge il 15% in meno. Lascia il bersaglio ATTERRATO.",
+    "e7042f71"
+   ],
+   [
+    "Armatura Irta",
+    "Sotto il 50% di vita, subisce il 40% di danno in meno dalle Ultimate.",
+    "0bc2e7ea"
+   ],
+   [
+    "Rotolata Spinosa",
+    "Insegue i nemici IN VOLO: 15 + 50% del Potere come danno da TENEBRE e li lascia ATTERRATI.",
+    "ee3b0faf"
+   ],
+   [
+    "Palla di Aculei",
+    "INTERRUZIONE sul nemico scelto, con un lancio breve. Se sta lanciando la sua Ultimate: interrompe il lancio e SILENZIO per 2 cicli. Altrimenti: solo 28 + 70% del Potere come danno da TENEBRE. Lascia il bersaglio ATTERRATO.",
+    "42a4ba26"
+   ]
+  ],
+  "pangolim_inviolavel": [
+   [
+    "Rotolata di Scaglie",
+    "18 + 55% del Potere come danno da LUCE, +8% di danno per SCAGLIA. Lascia il bersaglio IN VOLO.",
+    "d6351a73"
+   ],
+   [
+    "Scaglie Sacre",
+    "Immune a tutti i debuff (Veleno, Ustione, Sanguinamento, Silenzio, Immobilizzato, Sfinimento, Fardello, Marchio, Provocato, Confuso...). Ogni debuff bloccato diventa 1 SCAGLIA (fino a 5). In cambio: riceve il 25% di cure in meno.",
+    "cf870b25"
+   ],
+   [
+    "Rotolata Celeste",
+    "Insegue i nemici RESPINTI: 15 + 50% del Potere come danno da LUCE e li lascia IN VOLO.",
+    "7b47e9c7"
+   ],
+   [
+    "Muro di Scaglie",
+    "Consuma le SCAGLIE. Gli alleati nella stessa fila diventano immuni ai debuff per 1 ciclo + 1 per SCAGLIA (fino a 3), e il Pangolino ottiene uno SCUDO pari al 6% della vita per SCAGLIA.",
+    "ce30f168"
+   ]
+  ],
+  "pavao_ilusionista": [
+   [
+    "Piuma Specchiata",
+    "31 + 119% del Potere come danno da LUCE e crea un RIFLESSO in una casella vuota della propria griglia (massimo 1 dalla Piuma). Gli Attacchi Base nemici possono colpire il RIFLESSO, che svanisce senza danno. Lascia il bersaglio IN VOLO.",
+    "d8990a67"
+   ],
+   [
+    "Occhi Falsi",
+    "Finché il Pavone vive, i RIFLESSI attirano anche gli inseguimenti nemici e le Ultimate a bersaglio singolo, non solo gli Attacchi Base.",
+    "8c5314bd"
+   ],
+   [
+    "Beccata Corale",
+    "Insegue i nemici ATTERRATI: 21 + 70% del Potere come danno da LUCE e li lancia in alto, IN VOLO.",
+    "661c4ea3"
+   ],
+   [
+    "Parata di Specchi",
+    "Crea 2 RIFLESSI in caselle vuote della propria griglia. Restano finché non vengono colpiti.",
+    "9525c16d"
+   ]
+  ],
+  "pinguim_enfermeiro": [
+   [
+    "Impacco Freddo",
+    "Cura l'alleato più ferito di 40 + 55% del Potere di cura.",
+    "851b0602"
+   ],
+   [
+    "Scivolata",
+    "Curare un alleato sotto il 30% di vita gli dà uno SCUDO pari al 5% della vita.",
+    "3ab9c65e"
+   ],
+   [
+    "Scivolata di Pancia",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da ACQUA e li lascia IN VOLO.",
+    "e58f2f72"
+   ],
+   [
+    "Igloo",
+    "SCUDO pari al 15% della vita sugli alleati nella fila del Pinguino per 2 cicli e rimuove la loro USTIONE.",
+    "33d66a5a"
+   ]
+  ],
+  "polvo_relojoeiro": [
+   [
+    "Tic-Tac",
+    "14 + 50% del Potere come danno da ACQUA. Il bersaglio riceve un'ECO: 3 secondi dopo, il colpo si ripete da solo con il 50% del danno. Lascia il bersaglio RESPINTO.",
+    "b64df6b5"
+   ],
+   [
+    "Secondo Rubato",
+    "Una volta per battaglia, quando un alleato sta per subire un colpo fatale, il suo tempo torna indietro di 3 secondi: vita, scudo, debuff e barra d'azione tornano com'erano 3 s prima.",
+    "1f3741b8"
+   ],
+   [
+    "Lancetta Retrograda",
+    "Insegue i nemici FLUTTUANTI: 15 + 50% del Potere come danno da ACQUA e li lascia RESPINTI. L'ultimo alleato che ha inseguito in questa combo può inseguire di nuovo (una volta per combo).",
+    "e20100fc"
+   ],
+   [
+    "Ora Morta",
+    "Ferma il tempo della squadra nemica per 4 secondi (2,5 s contro un Boss): barra d'azione, danno nel tempo, durata degli stati, mana e interruzione si congelano (TEMPO FERMO). Il danno che subiscono viene accumulato e arriva tutto insieme, +20%, quando il tempo riprende. Nessuno cade durante l'Ora Morta.",
+    "2ba747c3"
+   ]
+  ],
+  "raposa_nove_planos": [
+   [
+    "Esca Luminosa",
+    "12 + 45% del Potere come danno da LUCE ed ESCA per 2 cicli: il primo alleato che colpisce il bersaglio recupera il 5% della vita massima. Lascia il bersaglio ATTERRATO.",
+    "9dfda15d"
+   ],
+   [
+    "Tutto Secondo i Piani",
+    "All'inizio della battaglia, la Volpe traccia una MACCHINAZIONE in 3 fasi: ogni fase è un obiettivo (una combo con 2 inseguimenti, sconfiggere un nemico, 3 colpi con vantaggio elementale...). Fase 1: +20 di mana. Fase 2: SCUDO del 15% e rimuove 1 debuff da ogni alleato. Fase 3: tutti gli alleati agiscono subito e la prossima Ultimate di ciascuno non costa mana. Poi inizia una nuova Macchinazione, più difficile.",
+    "3f7dc688"
+   ],
+   [
+    "Trappola Prevista",
+    "Insegue i nemici ATTERRATI o RESPINTI: 15 + 50% del Potere come danno da LUCE e applica la condizione che apre PIÙ inseguimenti agli alleati che non hanno ancora inseguito in questa combo (pareggio: quella dell'alleato con più Potere).",
+    "ef44a040"
+   ],
+   [
+    "Piano Strampalato",
+    "Completa subito la fase attuale della MACCHINAZIONE, con la sua ricompensa. La fase successiva viene scelta tra 3 obiettivi: quello con più probabilità di successo.",
+    "2f4597c0"
+   ]
+  ],
+  "rinoceronte_implacavel": [
+   [
+    "Carica di Corno",
+    "Carica lungo tutta la fila: 14 + 45% del Potere come danno da TERRA a TUTTI i nemici della fila, dal davanti al retro.",
+    "4960125a"
+   ],
+   [
+    "Pelle Impenetrabile",
+    "Immune agli inseguimenti: mai ATTERRATO, IN VOLO, FLUTTUANTE o RESPINTO, quindi nessuna combo lo raggiunge.",
+    "9cae5894"
+   ],
+   [
+    "Colpo di Martello",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da TERRA e li tiene a terra, ATTERRATI.",
+    "eeed040a"
+   ],
+   [
+    "Pestata Stordente",
+    "28 + 70% del Potere come danno da TERRA al nemico scelto, che resta ATTERRATO e IMMOBILIZZATO per 1 ciclo.",
+    "bc8a0309"
+   ]
+  ],
+  "salamandra_incendiaria": [
+   [
+    "Lingua Fiammeggiante",
+    "Una frustata di fuoco: 10 + 90% del Potere come danno da FUOCO e USTIONE.",
+    "6a3d98e5"
+   ],
+   [
+    "Sangue Vulcanico",
+    "Ogni colpo della Salamandra infligge +25% di danno ai nemici con USTIONE.",
+    "bfa23946"
+   ],
+   [
+    "Balzo di Brace",
+    "Insegue i nemici ATTERRATI: 15 + 70% del Potere come danno da FUOCO e li scaglia lontano, RESPINTI.",
+    "079e03a7"
+   ],
+   [
+    "Eruzione Ardente",
+    "Il suolo erutta sotto TUTTI i nemici: 119 + 330% del Potere come danno da FUOCO e USTIONE. Il bersaglio principale resta RESPINTO.",
+    "756f7f14"
+   ]
+  ],
+  "sapo_pestilento": [
+   [
+    "Lingua Appiccicosa",
+    "20 + 70% del Potere come danno da TENEBRE e 2 MOSCHE.",
+    "1a45fcb9"
+   ],
+   [
+    "Piaga Crescente",
+    "MOSCHE sui nemici: con 1, niente di più. Da 2 a 4, il bersaglio ha −15% di Difesa. Con 5, riceve anche SFINIMENTO.",
+    "47dee1eb"
+   ],
+   [
+    "Balzo Pestilente",
+    "Insegue i nemici ATTERRATI: 21 + 70% del Potere come danno da TENEBRE e li lascia IN VOLO. Anche 1 MOSCA.",
+    "a4597676"
+   ],
+   [
+    "Divorare lo Sciame",
+    "Consuma le MOSCHE del bersaglio: 31 + 40% del Potere come danno da TENEBRE per MOSCA (fino a 5). Si può usare solo con una MOSCA su qualche nemico; prende di mira il nemico con più MOSCHE. Lascia il bersaglio IN VOLO.",
+    "56d26825"
+   ]
+  ],
+  "tartaruga_guardia": [
+   [
+    "Colpo di Guscio",
+    "14 + 60% del Potere come danno da ACQUA e lancia il bersaglio in alto: IN VOLO.",
+    "aec3e7b5"
+   ],
+   [
+    "Sotto il Mio Guscio",
+    "Ogni volta che un alleato subisce un colpo diretto, la Tartaruga prende su di sé il 20% di quel danno.",
+    "210b1c79"
+   ],
+   [
+    "Carica Corazzata",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da ACQUA e li spinge indietro, RESPINTI.",
+    "a3964ee9"
+   ],
+   [
+    "Rifugio Ancestrale",
+    "Si ritira nel guscio per 2 cicli (RIFUGIO ANCESTRALE): Difesa raddoppiata (+100%) e cura il 2% della vita massima al secondo.",
+    "a4299f0e"
+   ]
+  ],
+  "tatu_escudeiro": [
+   [
+    "Colpo di Corazza",
+    "18 + 60% del Potere come danno da TERRA, e l'Armadillo ottiene uno SCUDO pari al 6% della propria vita per 2 cicli. Lascia il bersaglio RESPINTO.",
+    "5dc612ed"
+   ],
+   [
+    "Corazza Rinforzata",
+    "Finché è sopra il 50% di vita, la Difesa dell'Armadillo raddoppia (+100%).",
+    "bdacd0d8"
+   ],
+   [
+    "Carica Rocciosa",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da TERRA e li spinge indietro, RESPINTI.",
+    "42da27c4"
+   ],
+   [
+    "Provocazione della Tana",
+    "Provoca TUTTI i nemici per 2 cicli (PROVOCATO): finché l'Armadillo è in piedi, tutti i loro colpi a bersaglio singolo vanno su di lui.",
+    "edd05f11"
+   ]
+  ],
+  "texugo_do_mel": [
+   [
+    "Artiglio Scavatore",
+    "16 + 75% del Potere come danno da TERRA.",
+    "68087107"
+   ],
+   [
+    "Testardo",
+    "+5% di danno inflitto per ogni debuff sul Tasso (fino a 5).",
+    "548d6983"
+   ],
+   [
+    "Scavare",
+    "Insegue i nemici RESPINTI: 15 + 50% del Potere come danno da TERRA e li lascia ATTERRATI.",
+    "df6dfdfd"
+   ],
+   [
+    "Furia Impavida",
+    "Rimuove tutti i debuff del Tasso e infligge 61 + 185% del Potere come danno da TERRA, +20% per ogni debuff rimosso. Lascia il bersaglio ATTERRATO.",
+    "e6dad771"
+   ]
+  ],
+  "toupeira_escavadora": [
+   [
+    "Pala dell'Agguato",
+    "22 + 77% del Potere come danno da TERRA e spinge il bersaglio in una casella vicina vuota, di preferenza in un'altra colonna. Lascia il bersaglio IN VOLO.",
+    "e1791e8f"
+   ],
+   [
+    "Terreno Instabile",
+    "I nemici spostati dalla loro casella dalle abilità della Talpa perdono il bonus di colonna fino alla fine della battaglia.",
+    "91c5f864"
+   ],
+   [
+    "Emersione Sotterranea",
+    "Insegue i nemici ATTERRATI: 21 + 70% del Potere come danno da TERRA e li lancia in alto, IN VOLO.",
+    "d724a79a"
+   ],
+   [
+    "Ribaltare il Tavolo",
+    "42 + 126% del Potere come danno da TERRA al nemico scelto, che scambia casella con il suo alleato più arretrato (se è già il più arretrato, con il più avanzato). Lascia il bersaglio IN VOLO.",
+    "0e7c0a3d"
+   ]
+  ],
+  "tubarao_abissal": [
+   [
+    "Morso Profondo",
+    "Un morso profondo: 10 + 90% del Potere come danno da ACQUA e SANGUINAMENTO.",
+    "cbb9171a"
+   ],
+   [
+    "Odore di Sangue",
+    "Ogni colpo dello Squalo infligge +25% di danno ai nemici con SANGUINAMENTO.",
+    "571fc27a"
+   ],
+   [
+    "Morso Ascendente",
+    "Insegue i nemici ATTERRATI: 15 + 70% del Potere come danno da ACQUA e li scaglia verso l'alto, IN VOLO.",
+    "448eee0d"
+   ],
+   [
+    "Frenesia Abissale",
+    "Tre morsi sul nemico scelto, ciascuno con 36 + 105% del Potere come danno da ACQUA. Se ha SANGUINAMENTO, tutto il danno che il SANGUINAMENTO infliggerebbe ancora arriva in un colpo solo, e il SANGUINAMENTO finisce. Lascia il bersaglio IN VOLO.",
+    "8b87e7dd"
+   ]
+  ],
+  "vaca_cozinheira": [
+   [
+    "Infornata Fresca",
+    "Lancia PANINI AL FORMAGGIO a 3 alleati diversi, di gusto casuale: +10% di danno dell'Ultimate, dell'Attacco Base o degli inseguimenti, fino alla fine della battaglia (cumulabile).",
+    "5b6e2ee1"
+   ],
+   [
+    "Latte Bollente",
+    "Prima di ogni azione della Mucca, un nemico casuale riceve USTIONE.",
+    "0d427319"
+   ],
+   [
+    "Padellata",
+    "Insegue i nemici ATTERRATI: 21 + 70% del Potere come danno da FUOCO e li lancia in aria, FLUTTUANTI.",
+    "03d2fc03"
+   ],
+   [
+    "Pentola a Pressione",
+    "Getto di vapore sul nemico scelto: 49 + 140% del Potere come danno da FUOCO, toglie il 40% della sua barra d'azione e riduce la sua Velocità del 20% per 2 cicli. Lascia il bersaglio ATTERRATO.",
+    "3df0df42"
+   ]
+  ],
+  "vaga_lume_lanterneiro": [
+   [
+    "Scintilla Gentile",
+    "10 + 40% del Potere come danno da FUOCO e USTIONE. L'alleato con meno vita recupera 15 + 20% del Potere di cura. Lascia il bersaglio RESPINTO.",
+    "2ac8beb7"
+   ],
+   [
+    "Luce Confortante",
+    "+5% di cura di squadra per ogni nemico con USTIONE (fino a 4).",
+    "5c6f1813"
+   ],
+   [
+    "Volo Radente",
+    "Insegue i nemici FLUTTUANTI: 15 + 50% del Potere come danno da FUOCO e li lascia RESPINTI.",
+    "d3c7c383"
+   ],
+   [
+    "Notte delle Lanterne",
+    "Consuma l'USTIONE di ogni nemico; ognuna cura tutti gli alleati di 112 + 85% del Potere di cura.",
+    "7cb98024"
+   ]
+  ],
+  "vespa_assassina": [
+   [
+    "Pungiglione",
+    "12 + 80% del Potere come danno da ARIA e 1 VELENO.",
+    "a848d5be"
+   ],
+   [
+    "Doppio Pungiglione",
+    "Ogni colpo critico applica +2 VELENO.",
+    "d4248bb2"
+   ],
+   [
+    "Puntura Radente",
+    "Insegue i nemici ATTERRATI: 15 + 50% del Potere come danno da ARIA e li lascia FLUTTUANTI.",
+    "93804571"
+   ],
+   [
+    "Sciame Furioso",
+    "4 punture su nemici casuali, ciascuna da 12 + 35% del Potere come danno da ARIA e 1 VELENO. Il bersaglio principale resta FLUTTUANTE.",
+    "b305c10d"
+   ]
+  ]
+ }
+}

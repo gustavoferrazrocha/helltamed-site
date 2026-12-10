@@ -143,7 +143,9 @@ nav .links a:hover{color:#fff}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .sep{width:1px;background:#ffffff22;margin:0 4px}
 .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
-.card{background:var(--shark);border-radius:8px;padding:10px 10px 12px;border:1px solid #ffffff10;border-top:3px solid var(--r,#888);overflow:hidden}
+.card{background:var(--shark);border-radius:8px;padding:10px 10px 12px;border:1px solid #ffffff10;border-top:3px solid var(--r,#888);overflow:hidden;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .15s,border-color .15s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);border-color:#ffffff30;border-top-color:var(--r,#888)}
+.card:focus-visible{outline:2px solid var(--fl);outline-offset:2px}
 .card .spr{width:140px;height:140px;margin:-26px auto -30px}
 .card b{display:block;font-size:14px;line-height:1.25;margin-top:4px}
 .card small{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:4px}
@@ -168,6 +170,65 @@ nav .links a:hover{color:#fff}
 .places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin-top:8px}
 .places b{display:block;color:#fff}
 .places span{font-size:14px;color:#cfc8c8}
+/* forja (mini Forja Abissal + Bigorna) */
+.fj{background:linear-gradient(#0b0b10,var(--bg))}
+.fj-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;margin-top:28px;align-items:start}
+.fj-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
+.fj-top .lbl{font-size:13px;color:var(--mute);font-weight:600;margin-right:4px}
+.fj-top .chip{min-height:36px;font-size:13px;padding:0 12px}
+.fj-top .chip[aria-pressed=true]{background:var(--cr);border-color:var(--cr);color:#101012}
+.fj-item{--cr:#3d9bff;background:radial-gradient(circle at 50% 0,#2a0a0c,var(--shark) 70%);border:2px solid var(--cr);border-radius:10px;padding:18px;box-shadow:0 0 0 1px #000,0 18px 40px #0008}
+.fj-head{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center}
+.fj-ico{width:84px;height:84px;border-radius:8px;background:#0008;border:1px solid #ffffff1a;display:grid;place-items:center;position:relative}
+.fj-ico img{width:72px;height:72px;image-rendering:pixelated}
+.fj-ico .rf{position:absolute;right:-6px;top:-8px;background:var(--leg);color:#101012;font:800 13px Montserrat,sans-serif;border-radius:99px;padding:1px 7px}
+.fj-ico.bate{animation:fjbate .5s}
+@keyframes fjbate{20%{transform:rotate(-8deg) scale(1.05)}45%{transform:rotate(6deg)}70%{transform:rotate(-3deg)}}
+.fj-nome{font-family:"Rubik Dirt",Impact,sans-serif;font-size:30px;color:var(--cr);line-height:1}
+.fj-sub{font-size:13px;color:#cfc8c8;margin-top:4px}
+.fj-q{font-size:12px;color:var(--mute);margin-top:2px}
+.fj-q.rfq{color:var(--leg)}
+.fj-gr{margin-top:14px}
+.fj-gr h3{font:800 12px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 6px;display:flex;justify-content:space-between}
+.fj-af{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:left;background:#0006;border:1px solid #ffffff12;border-radius:6px;padding:8px 10px;margin-bottom:6px;color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:default}
+.fj-af .v{color:#fff}
+.fj-af .t{font:800 11px Montserrat,sans-serif;padding:2px 7px;border-radius:4px;background:#3a3a3a;color:#ddd;justify-self:end}
+.fj-af .t.t8{background:#1E8FDE;color:#fff}.fj-af .t.t9{background:var(--fl);color:#101012}.fj-af .t.ab{background:var(--tq);color:#101012}
+.fj-af .bar{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-size:11px;color:var(--mute)}
+.fj-af .bar i{flex:1;height:4px;background:#ffffff14;border-radius:2px;overflow:hidden}
+.fj-af .bar i b{display:block;height:100%;background:currentColor}
+.fj-af .pr{color:var(--tq);font-weight:800}
+.fj-af.vazio{color:var(--mute);font-style:italic;border-style:dashed;background:transparent;display:block}
+.fj-af.ab{border-color:var(--tq);box-shadow:inset 0 0 18px #64E8D122}
+.fj-af.alvo{cursor:pointer;border-color:var(--leg);box-shadow:0 0 0 1px var(--leg)}
+.fj-af.alvo:hover{background:#ff8a2a1f}
+.fj-af.novo{animation:fjnovo .9s}
+@keyframes fjnovo{from{background:#F25D2755;border-color:var(--fl)}}
+.fj-big{margin-top:16px;padding-top:14px;border-top:1px solid #ffffff14;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.fj-big .n{font-family:"Rubik Dirt",Impact,sans-serif;font-size:40px;color:var(--leg);line-height:1;min-width:64px;text-align:center}
+.fj-big h3{font-size:20px;color:#fff}
+.fj-big p{font-size:12px;color:var(--mute);margin:2px 0 0}
+.fj-big .trilha{display:flex;gap:3px;margin-top:6px}
+.fj-big .trilha span{flex:1;height:6px;border-radius:2px;background:#ffffff18}
+.fj-big .trilha span.seg{background:#3FC86A55}.fj-big .trilha span.on{background:var(--leg)}
+.fj-big .btn{min-height:44px;padding:0 16px}
+.fj-pan h3.tt{font-size:22px;color:#fff;margin-bottom:10px}
+.fj-moedas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fj-m{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 10px;align-items:center;text-align:left;background:var(--shark);border:1px solid #ffffff14;border-radius:8px;padding:8px 10px;color:var(--ink);cursor:pointer;font:600 13px/1.35 Montserrat,sans-serif;min-height:64px}
+.fj-m img{grid-row:span 2;width:40px;height:40px;image-rendering:pixelated}
+.fj-m b{color:#fff;font-size:14px}
+.fj-m span{color:#b9b2b2;font-size:12px;font-weight:400}
+.fj-m:hover{border-color:#ffffff40}
+.fj-m[aria-pressed=true]{border-color:var(--leg);background:#2a1608;box-shadow:0 0 0 1px var(--leg)}
+.fj-log{margin-top:12px;min-height:76px;background:#0008;border:1px solid #ffffff12;border-radius:8px;padding:10px 12px;font-size:14px}
+.fj-log p{margin:0}
+.fj-log .esc{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.fj-log .esc button{min-height:40px}
+.fj-log .ruim{color:#ff8a8a}.fj-log .bom{color:#8ef0a8}.fj-log .ab{color:var(--tq);font-weight:800}
+.fj-gast{font-size:12px;color:var(--mute);margin-top:8px}
+.fj-nota{font-size:13px;color:var(--mute);margin-top:18px;max-width:none}
+@media(max-width:900px){.fj-grid{grid-template-columns:minmax(0,1fr)}.fj-pan{order:-1}}
+@media(max-width:600px){.fj-moedas{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.fj-m{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;min-height:0;padding:8px 4px;gap:4px}.fj-m img{grid-row:auto;width:32px;height:32px}.fj-m b{font-size:11px;line-height:1.2;hyphens:auto;overflow-wrap:break-word}.fj-m span{display:none}.fj-big{grid-template-columns:auto minmax(0,1fr)}.fj-big .btn{grid-column:1/-1;justify-content:center}.fj-head{grid-template-columns:64px minmax(0,1fr)}.fj-ico{width:64px;height:64px}.fj-ico img{width:56px;height:56px}.fj-nome{font-size:26px}.fj-item{padding:14px}}
 /* systems */
 .sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
 .sys article{background:var(--shark);border-radius:8px;padding:20px;border:1px solid #ffffff12}
@@ -200,6 +261,34 @@ nav .links a:hover{color:#fff}
 .lightbox p{text-align:center;margin:10px auto 0;font-weight:600}
 .lightbox .lb-bar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
 .lightbox button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:var(--shark);color:#fff;font-size:20px;cursor:pointer}
+/* ficha da criatura */
+.ficha{max-width:min(980px,94vw);width:100%;max-height:92vh;padding:0;border:1px solid #ffffff1a;border-top:4px solid var(--r,#888);border-radius:12px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.ficha::backdrop{background:#000c}
+.fi-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;gap:8px;padding:10px 10px 0;pointer-events:none}
+.fi-bar button{pointer-events:auto;width:40px;height:40px;border-radius:50%;border:1px solid #ffffff40;background:var(--shark);color:#fff;font-size:18px;cursor:pointer}
+.fi-bar button:hover{border-color:var(--fl)}
+.fi-topo{display:flex;align-items:center;gap:18px;padding:0 24px;margin-top:-30px}
+.fi-topo .spr{flex:0 0 170px;width:170px;height:170px;margin:-8px -12px -18px -20px}
+.fi-topo h3{font-size:clamp(26px,4vw,38px);line-height:1.05;margin:0 0 8px}
+.fi-tags{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;font-weight:600}
+.fi-tags .rar{color:var(--r);font-weight:800}
+.fi-corpo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px;padding:18px 24px 24px}
+.ficha h4{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.barra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin-bottom:10px;font-size:14px}
+.barra b{font-variant-numeric:tabular-nums}
+.barra i{grid-column:1/-1;height:6px;border-radius:3px;background:#ffffff14;overflow:hidden}
+.barra i::before{content:"";display:block;height:100%;width:var(--p);background:var(--c);border-radius:3px}
+.fi-lista{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;margin:16px 0 0;font-size:14px}
+.fi-lista dt{color:#cfc8c8}.fi-lista dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.fi-nota{font-size:12px;color:var(--mute);margin:14px 0 0}
+.hab{background:var(--shark);border-radius:8px;padding:12px 14px;margin-bottom:10px;border-left:3px solid var(--hc,#ffffff30)}
+.hab header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.hab .slot{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--hc,var(--mute))}
+.hab b{font-size:16px}
+.hab .custo{margin-left:auto;font-size:12px;color:var(--mp);font-weight:700}
+.hab p{margin:6px 0 0;font-size:14px;line-height:1.55;color:#d8d2d2}
+.hab .kw{font-weight:700;color:#fff}
+@media(max-width:700px){.fi-corpo{grid-template-columns:minmax(0,1fr);padding:14px 16px 18px}.fi-topo{padding:0 16px;gap:10px}.fi-topo{margin-top:0}.fi-bar{background:linear-gradient(var(--bg) 75%,#10101200);padding-bottom:6px}.fi-topo .spr{flex-basis:120px;width:120px;height:120px;margin:-4px -10px -14px -16px}}
 /* faq */
 .faq details{border-bottom:1px solid #ffffff1a;padding:16px 0}
 .faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -321,12 +410,12 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
   <!-- Para trocar um placeholder: copie o arquivo para img/midia/ e ponha o nome em data-src
        (ex.: data-src="hunt.mp4"). Aceita .png .jpg .webp .gif .mp4 .webm; vídeo toca mudo e em loop. -->
   <div class="media" id="media">
-    <figure class="shot big" data-src="" style="--bgimg:url({{raiz}}img/cir/region_wrath.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{midia.leg_hunt}}</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url({{raiz}}img/cir/region_limbo.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{midia.leg_time}}</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url({{raiz}}img/refugio.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{refugio.titulo}}</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url({{raiz}}img/cir/region_greed.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{sistema2.titulo}}</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url({{raiz}}img/cir/region_heresy.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{local3.nome}}</figcaption></figure>
-    <figure class="shot" data-src="" style="--bgimg:url({{raiz}}img/cir/region_traitor_lake.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{sistema3.titulo}}</figcaption></figure>
+    <figure class="shot big" data-src="hunt.mp4" style="--bgimg:url({{raiz}}img/cir/region_wrath.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{midia.leg_hunt}}</figcaption></figure>
+    <figure class="shot" data-src="time.mp4" style="--bgimg:url({{raiz}}img/cir/region_limbo.jpg)"><span class="kind gif">GIF</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{midia.leg_time}}</figcaption></figure>
+    <figure class="shot" data-src="refugio.jpg" style="--bgimg:url({{raiz}}img/refugio.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{refugio.titulo}}</figcaption></figure>
+    <figure class="shot" data-src="mina.jpg" style="--bgimg:url({{raiz}}img/cir/region_greed.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{sistema2.titulo}}</figcaption></figure>
+    <figure class="shot" data-src="forja.jpg" style="--bgimg:url({{raiz}}img/cir/region_heresy.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{local3.nome}}</figcaption></figure>
+    <figure class="shot" data-src="arvore.jpg" style="--bgimg:url({{raiz}}img/cir/region_traitor_lake.jpg)"><span class="kind">{{midia.captura}}</span><div class="frame"><span class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>{{midia.em_breve}}</span></div><figcaption>{{sistema3.titulo}}</figcaption></figure>
   </div>
   <dialog class="lightbox" id="lightbox" aria-label="{{midia.titulo}}">
     <div class="lb-bar"><button type="button" id="lbPrev" aria-label="{{midia.anterior}}">‹</button><button type="button" id="lbNext" aria-label="{{midia.proximo}}">›</button><button type="button" id="lbClose" aria-label="{{midia.fechar}}">✕</button></div>
@@ -372,6 +461,14 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
   <div class="filters" id="filters"></div>
   <p class="count" id="count"></p>
   <div class="roster" id="roster"></div>
+  <dialog class="ficha" id="ficha" aria-labelledby="fiNome">
+    <div class="fi-bar"><button type="button" id="fiPrev" aria-label="{{midia.anterior}}">‹</button><button type="button" id="fiNext" aria-label="{{midia.proximo}}">›</button><button type="button" id="fiClose" aria-label="{{midia.fechar}}">✕</button></div>
+    <div class="fi-topo"><div class="spr" id="fiSpr"></div><div><h3 id="fiNome"></h3><div class="fi-tags" id="fiTags"></div></div></div>
+    <div class="fi-corpo">
+      <section><h4>{{ficha.atributos}}</h4><div id="fiAtr"></div><p class="fi-nota">{{ficha.nota}}</p></section>
+      <section><h4>{{ficha.habilidades}}</h4><div id="fiHab"></div></section>
+    </div>
+  </dialog>
 </div></section>
 
 <section class="band" id="circulos" style="background:linear-gradient(var(--bg),#0b0b10)"><div class="wrap">
@@ -396,6 +493,24 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
       <div><b>{{local6.nome}}</b><span>{{local6.texto}}</span></div>
     </div>
   </div>
+</div></section>
+
+<section class="band fj" id="forja"><div class="wrap">
+  <h2>{{forja.titulo}}</h2>
+  <p class="lead" style="margin-top:12px">{{forja.texto}}</p>
+  <div class="fj-grid">
+    <div>
+      <div class="fj-top" id="fjRar"><span class="lbl">{{forja.rotulo_raridade}}</span></div>
+      <div class="fj-item" id="fjItem"></div>
+    </div>
+    <div class="fj-pan">
+      <h3 class="tt">{{forja.poderes}}</h3>
+      <div class="fj-moedas" id="fjMoedas"></div>
+      <div class="fj-log" id="fjLog" aria-live="polite"></div>
+      <p class="fj-gast" id="fjGast"></p>
+    </div>
+  </div>
+  <p class="fj-nota">{{forja.nota}}</p>
 </div></section>
 
 <section class="band" id="sistemas"><div class="wrap">
@@ -529,12 +644,53 @@ const order=Object.keys(RA);
 const plural=new Intl.PluralRules(LANG);
 function renderRoster(){
   const list=C.filter(c=>(!F.el||c.el===F.el)&&(!F.ra||c.ra===F.ra)).sort((a,b)=>order.indexOf(b.ra)-order.indexOf(a.ra)||a.nome.localeCompare(b.nome,LANG));
-  document.getElementById("roster").innerHTML=list.map(c=>`<div class="card" style="--r:${RA[c.ra][1]}">${spr(c.id)}<b>${c.nome}</b><small><span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span></small></div>`).join("");
+  document.getElementById("roster").innerHTML=list.map(c=>`<button type="button" class="card" data-id="${c.id}" style="--r:${RA[c.ra][1]}" aria-haspopup="dialog" aria-label="${fmt(T.ficha.abrir,{nome:c.nome})}">${spr(c.id)}<b>${c.nome}</b><small><span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span></small></button>`).join("");
+  visiveis=list;
   const forma=T.ui.contagem[plural.select(list.length)]||T.ui.contagem.other;
   document.getElementById("count").textContent=fmt(forma,{n:list.length});
 }
+let visiveis=[];
 fl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;F[b.dataset.k]=b.dataset.v;fl.querySelectorAll(`[data-k=${b.dataset.k}]`).forEach(x=>x.setAttribute("aria-pressed",x===b));renderRoster()});
 renderRoster();
+
+/* ficha da criatura: atributos base e as 4 habilidades (dados do jogo, ver importar-do-jogo.mjs) */
+const fi=document.getElementById("ficha"),FT=T.ficha;let fiAtual=0;
+const MAXA=k=>Math.max(...Object.values(T.fichas).map(f=>f.a[k]||0));
+const BARRAS=[["hp_max",FT.vida,"var(--hp)"],["power",FT.poder,"var(--fl)"],["speed",FT.velocidade,"#f1d36b"],["defense",FT.defesa,"var(--mp)"]].map(([k,n,c])=>[k,n,c,MAXA(k)]);
+const num=(v,d=0)=>v.toLocaleString(LANG,{maximumFractionDigits:d});
+const pct=v=>num(v*100,1)+"%";
+const SLOT=[FT.basico,FT.passiva,FT.perseguicao,FT.ultimate],COR_SLOT=["#cfc8c8","#b06bff","var(--tq)","var(--leg)"];
+const escH=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+/* palavras-chave em MAIÚSCULAS (FOGO, CAÍDO, BURN...) ou, em chinês, japonês e coreano, entre 【】 ficam em destaque;
+   nomes de elemento ganham a cor do elemento */
+const KW_EL=Object.fromEntries(Object.entries(T.el).flatMap(([k,n])=>[[n.toLocaleUpperCase(LANG),k],[`【${n}】`,k]]));
+const destaca=s=>escH(s).replace(/【[^】]+】|(?<!\p{L})\p{Lu}{2,}(?:[ -]\p{Lu}{2,})*(?!\p{L})/gu,w=>`<span class="kw"${KW_EL[w]?` style="color:${COR_EL[KW_EL[w]]}"`:""}>${w}</span>`);
+function abrirFicha(i){
+  if(!visiveis.length)return;fiAtual=(i+visiveis.length)%visiveis.length;
+  const c=visiveis[fiAtual],f=T.fichas[c.id];if(!f)return;
+  fi.style.setProperty("--r",RA[c.ra][1]);
+  document.getElementById("fiSpr").style.backgroundImage=`url(${R}img/cri/${c.id}.png)`;
+  document.getElementById("fiNome").textContent=c.nome;
+  document.getElementById("fiTags").innerHTML=`<span class="rar">${RA[c.ra][0]}</span><span style="color:${EL[c.el][1]}">${EL[c.el][0]}</span><span>${PA[c.pa]}</span>`;
+  const a=f.a,lin=[[FT.critico,pct(a.crit_chance||0)],[FT.dano_critico,"+"+pct(a.crit_damage||0)]];
+  if(a.penetration)lin.push([FT.penetracao,pct(a.penetration)]);
+  lin.push([FT.cura,pct(a.heal_power||1)],[FT.resist_efeitos,num(a.resist_efeitos||0,1)]);
+  if(a.lifesteal)lin.push([FT.roubo,pct(a.lifesteal)]);
+  const res=Object.entries(f.r).map(([el,v])=>`<dt style="color:${COR_EL[el]}">${T.el[el]}</dt><dd>${v>0?"+":""}${num(v,1)}%</dd>`).join("");
+  document.getElementById("fiAtr").innerHTML=BARRAS.map(([k,n,cor,mx])=>`<div class="barra"><span>${n}</span><b>${num(a[k]||0)}</b><i style="--p:${Math.round((a[k]||0)/mx*100)}%;--c:${cor}"></i></div>`).join("")
+    +`<dl class="fi-lista">${lin.map(([n,v])=>`<dt>${n}</dt><dd>${v}</dd>`).join("")}</dl>`
+    +(res?`<h4 style="margin-top:16px">${FT.resistencias}</h4><dl class="fi-lista" style="margin-top:0">${res}</dl>`:"");
+  document.getElementById("fiHab").innerHTML=f.h.map(([nome,desc,mana,cd],i)=>{
+    const custo=mana!=null?[fmt(FT.mana,{n:num(mana)}),cd!=null?fmt(FT.recarga,{n:cd}):""].filter(Boolean).join(" · "):"";
+    return`<article class="hab" style="--hc:${COR_SLOT[i]}"><header><span class="slot">${SLOT[i]}</span><b>${escH(nome)}</b>${custo?`<span class="custo">${custo}</span>`:""}</header><p>${destaca(desc)}</p></article>`}).join("");
+  fi.scrollTop=0;if(!fi.open)fi.showModal();
+}
+document.getElementById("roster").addEventListener("click",e=>{const b=e.target.closest(".card");if(b)abrirFicha(visiveis.findIndex(c=>c.id===b.dataset.id))});
+document.getElementById("fiPrev").onclick=()=>abrirFicha(fiAtual-1);document.getElementById("fiNext").onclick=()=>abrirFicha(fiAtual+1);
+document.getElementById("fiClose").onclick=()=>fi.close();
+fi.addEventListener("click",e=>{if(e.target===fi)fi.close()});
+fi.addEventListener("keydown",e=>{if(e.key==="ArrowRight")abrirFicha(fiAtual+1);if(e.key==="ArrowLeft")abrirFicha(fiAtual-1)});
+fi.addEventListener("close",()=>{const b=document.querySelector(`.card[data-id="${visiveis[fiAtual]?.id}"]`);if(b)b.focus({preventScroll:true})});
 
 /* círculos: [numeral, senhor, nível, imagem]; nome, pecado, elemento e condição vêm de T.circulos */
 const CI=[["I",9,"region_limbo"],["II",17,"region_desires"],["III",26,"region_gluttony"],["IV",35,"region_greed"],["V",44,"region_wrath"],["VI",53,"region_heresy"],["VII",62,"region_blood_river"],["VIII",71,"region_fraud"],["IX",80,"region_traitor_lake"]];
@@ -633,6 +789,133 @@ function tick(now){
 }
 init();
 if(reduce)tick(performance.now());else requestAnimationFrame(tick);
+/* forja: mini Forja Abissal + Bigorna, regras e números do jogo (Espada nível 80: tiers T6 a T9) */
+{
+const FT=T.forja,FM=FT.msg;
+/* afixos da Espada: [id, grupo do texto, posição, unidade (n número, f fração, p pontos, a adicionado), peso no sorteio, grupo de exclusão, faixas T6..T9] */
+const S="sufixo",P="prefixo";
+const AF=[
+ ["poder_flat","poder",P,"n",130,"poder_flat",[[111.6,167.4],[180.8,271.1],[292.8,439.2],[474.4,711.6]]],
+ ["poder_pct","poder",P,"f",91,"poder_pct",[[.165,.247],[.194,.292],[.229,.344],[.271,.406]]],
+ ["dano_critico","dano_critico",P,"f",70,"dano_critico",[[.4,.45],[.47,.52],[.54,.59],[.61,.66]]],
+ ["penetracao","penetracao",P,"n",60,"penetracao",[[8.5,9.5],[10,11],[11.5,12.5],[13,14]]],
+ ["dano_elemental","dano_elemental",P,"f",75,"dano_elemental",[[.47,.632],[.508,.682],[.548,.737],[.592,.796]]],
+ ["dot_flat","dot",P,"n",45,"dot_flat",[[200.8,301.3],[325.4,488],[527.1,790.6],[853.9,1280.8]]],
+ ["dot_pct","dot",P,"f",35,"dot_pct",[[.309,.515],[.364,.607],[.43,.717],[.507,.846]]],
+ ["add_fogo","add_fogo",P,"a",10,"add_fogo",[[11.16,22.32,178.5,212],[18.08,36.15,289.2,343.4],[29.28,58.56,468.5,556.4],[47.44,94.87,759,901.3]]],
+ ["add_trevas","add_trevas",P,"a",10,"add_trevas",[[11.16,22.32,178.5,212],[18.08,36.15,289.2,343.4],[29.28,58.56,468.5,556.4],[47.44,94.87,759,901.3]]],
+ ["poder_fogo","poder_fogo",P,"f",10,"poder_fogo",[[.206,.309],[.243,.364],[.287,.43],[.338,.507]]],
+ ["chance_critico","chance_critico",S,"p",80,"chance_critico",[[4.1,4.7],[4.8,5.4],[5.5,6.1],[6.2,6.8]]],
+ ["roubo","roubo",S,"p",55,"roubo",[[2.3,2.6],[2.7,3],[3.1,3.4],[3.5,3.8]]],
+ ["velocidade","velocidade",S,"n",50,"velocidade",[[8.5,9.5],[10,11],[11.5,12.5],[13,14]]],
+ ["mana","mana",S,"p",70,"mana",[[2.3,2.6],[2.7,3],[3.1,3.4],[3.5,3.8]]],
+ ["c_queimadura","c_queimadura",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_sangramento","c_sangramento",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_veneno","c_veneno",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_imobilizado","c_imobilizado",S,"f",18,"condicional",[[.103,.176],[.111,.19],[.12,.206],[.13,.222]]]
+].map(([id,txt,pos,un,peso,gr,fx])=>({id,txt,pos,un,peso,gr,fx}));
+const DEF=Object.fromEntries(AF.map(a=>[a.id,a]));
+/* raridade: espaços por grupo, mínimo no drop, qualidade (x no valor), seguro da Bigorna (balance.json e mina.json) */
+const RAR={comum:{cap:1,min:0,q:1,seg:7},incomum:{cap:[2,1],min:[1,0],q:1.05,seg:6},raro:{cap:2,min:1,q:1.1,seg:5},epico:{cap:3,min:2,q:1.15,seg:4},lendario:{cap:4,min:3,q:1.2,seg:3}};
+const cap=(r,pos)=>{const c=RAR[r].cap;return Array.isArray(c)?c[pos===P?0:1]:c};
+const mini=(r,pos)=>{const c=RAR[r].min;return Array.isArray(c)?c[pos===P?0:1]:c};
+const CHANCE={4:.8,5:.7,6:.6,7:.5,8:.4,9:.3,10:.2},REFINO_MAX=10,ABISSAL_X=1.4,ABISSAL_CHANCE=.25;
+const TIER_PESO={6:4,7:3,8:2,9:1}; /* janela de 4 tiers no nível 80, pesos contados do teto */
+const MOEDAS=["cinza","sangue","icor","garra","lingua","selo","essencia","brasao"];
+const ICONE={cinza:"cinza_infernal",sangue:"sangue_condensado",icor:"icor_fervente",garra:"garra_abissal",lingua:"lingua_abissal",selo:"selo_abissal",essencia:"essencia_abissal",brasao:"brasao_da_ascensao"};
+const PEDE_AFIXO={sangue:1,icor:1,selo:1,brasao:1};
+const rnd=Math.random,pick=a=>a[Math.floor(rnd()*a.length)];
+const sorteio=(itens,peso)=>{let t=itens.reduce((s,x)=>s+peso(x),0),r=rnd()*t;for(const x of itens){r-=peso(x);if(r<0)return x}return itens[itens.length-1]};
+const nf=new Intl.NumberFormat(LANG,{maximumFractionDigits:1});
+let item,refino=0,sel=null,gastas=0,novos=new Set();
+
+function novoAfixo(id,tier){return{id,tier:tier||sorteio([6,7,8,9],t=>TIER_PESO[t]),pos:rnd(),prot:false,ab:false}}
+function candidatos(pos,itemAf){const usados=new Set(itemAf.map(a=>DEF[a.id].gr));return AF.filter(a=>a.pos===pos&&!usados.has(a.gr))}
+function sortearAfixo(pos,itemAf){const c=candidatos(pos,itemAf);return c.length?novoAfixo(sorteio(c,a=>a.peso).id):null}
+function quantos(r,pos,pesos,piso){const lo=Math.max(mini(r,pos),piso||0),hi=cap(r,pos),ns=[];for(let n=lo;n<=hi;n++)ns.push(n);return sorteio(ns,n=>pesos[Math.min(n-lo,pesos.length-1)])}
+function preencher(af,pos,n){for(let i=af.filter(a=>DEF[a.id].pos===pos).length;i<n;i++){const a=sortearAfixo(pos,af);if(a)af.push(a)}}
+function drop(r){const pesos=r==="comum"?[1,1]:[1,2,4,8],af=[];preencher(af,P,quantos(r,P,pesos));preencher(af,S,quantos(r,S,pesos));item={r,af};refino=0;sel=null;novos=new Set()}
+function grupo(pos){return item.af.filter(a=>DEF[a.id].pos===pos)}
+
+function faixa(a){const f=DEF[a.id].fx[(a.ab?9:a.tier)-6];return a.ab?f.map(x=>x*ABISSAL_X):f}
+function num(v,un){const m=RAR[item.r].q*(1+.03*refino);v*=m;if(un==="f")return"+"+nf.format(v*100)+"%";if(un==="p")return"+"+nf.format(v)+"%";return"+"+(v>=10?Math.round(v).toLocaleString(LANG):nf.format(v))}
+function texto(a){const d=DEF[a.id],f=faixa(a),m=RAR[item.r].q*(1+.03*refino),tpl=FT.afixo[d.txt];
+  if(d.un==="a"){const lo=(f[0]+(f[1]-f[0])*a.pos)*m,hi=(f[2]+(f[3]-f[2])*a.pos)*m;return fmt(tpl,{a:Math.round(lo),b:Math.round(hi)})}
+  return fmt(tpl,{v:num(f[0]+(f[1]-f[0])*a.pos,d.un)})}
+
+const $=id=>document.getElementById(id);
+function log(html,esc){$("fjLog").innerHTML=`<p>${html}</p>`+(esc||"")}
+function msg(chave,o,cls){log(`<span class="${cls||""}">${fmt(FM[chave],o||{})}</span>`)}
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+
+function render(){
+  const ra=RAR[item.r],cor=COR_RA[item.r];
+  const el=$("fjItem");el.style.setProperty("--cr",cor);
+  const linha=a=>{const alvo=sel&&podeAlvo(sel,a),cls=["fj-af",a.ab?"ab":"",alvo?"alvo":"",novos.has(a)?"novo":""].join(" "),
+    tag=a.ab?`<span class="t ab">${FT.abissal}</span>`:`<span class="t t${a.tier}">T${a.tier}</span>`,
+    q=Math.round(a.pos*100),corb=a.ab?"var(--tq)":a.tier>=9?"var(--fl)":a.tier>=8?"#1E8FDE":"#9A9A9A",
+    attrs=alvo?`type="button" data-i="${item.af.indexOf(a)}"`:`type="button" disabled`;
+    return`<button class="${cls}" ${attrs}><span class="v">${esc(texto(a))}</span>${tag}<span class="bar" style="color:${corb}"><i><b style="width:${q}%"></b></i>${q}%${a.prot?` · <span class="pr">${FT.protegido}</span>`:""}</span></button>`};
+  const bloco=(pos,tit)=>{const g=grupo(pos),c=cap(item.r,pos);let h=`<div class="fj-gr"><h3><span>${tit}</span><span>${g.length}/${c}</span></h3>`+g.map(linha).join("");for(let i=g.length;i<c;i++)h+=`<div class="fj-af vazio">${FT.livre}</div>`;return h+"</div>"};
+  const seg=ra.seg,prox=refino+1,ch=prox<=seg?1:CHANCE[prox];
+  let trilha="";for(let n=1;n<=REFINO_MAX;n++)trilha+=`<span class="${n<=refino?"on":n<=seg?"seg":""}"></span>`;
+  el.innerHTML=`<div class="fj-head"><div class="fj-ico" id="fjIco"><img src="${R}img/forja/espada.png" alt="">${refino?`<span class="rf">+${refino}</span>`:""}</div><div>
+    <h3 class="fj-nome">${FT.item}${refino?" +"+refino:""}</h3>
+    <div class="fj-sub">${T.raridade[item.r]} · ${FT.slot} · ${fmt(FT.nivel,{n:80})}</div>
+    ${ra.q>1?`<div class="fj-q">${fmt(FT.qualidade,{raridade:T.raridade[item.r],n:Math.round((ra.q-1)*100)})}</div>`:""}
+    ${refino?`<div class="fj-q rfq">${fmt(FT.refino,{n:refino,p:refino*3})}</div>`:""}</div></div>`
+    +bloco(P,FT.prefixos)+bloco(S,FT.sufixos)
+    +`<div class="fj-big"><div class="n">+${refino}</div><div><h3>${FT.bigorna.titulo}</h3><p>${FT.bigorna.texto}</p><p>${fmt(FT.bigorna.seguro,{n:seg})} · ${refino>=REFINO_MAX?FT.bigorna.maximo:prox<=seg?FT.bigorna.sem_risco:fmt(FT.bigorna.chance,{p:Math.round(ch*100)})}</p><div class="trilha">${trilha}</div></div>
+    <button type="button" class="btn" id="fjMartelo"${refino>=REFINO_MAX?" disabled":""}>${FT.bigorna.martelar}</button></div>`;
+  $("fjRar").querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===item.r));
+  $("fjMoedas").querySelectorAll(".fj-m").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===sel));
+  $("fjGast").textContent=fmt(FT.gastas,{n:gastas});
+  novos=new Set();
+}
+
+/* quem pode ser alvo de cada currency que pede afixo */
+function podeAlvo(m,a){if(m==="sangue")return!a.ab;if(m==="brasao")return!a.ab;return true}
+function gastaProtecao(pos){const p=item.af.find(a=>a.prot&&DEF[a.id].pos===pos);if(p){p.prot=false;return true}return false}
+function usar(m,arg){
+  const af=item.af;let extra="";
+  if(m==="cinza"){const pos=arg;if(grupo(pos).length>=cap(item.r,pos))return msg("cheio",{},"ruim");const a=sortearAfixo(pos,af);if(!a)return msg("nada",{},"ruim");af.push(a);novos.add(a);gastas++;sel=null;render();return msg("brotou",{afixo:esc(texto(a))},"bom")}
+  if(m==="garra"||m==="lingua"){const pos=m==="garra"?P:S,c=grupo(pos).filter(a=>!a.prot);if(!c.length)return msg("nada",{},"ruim");const a=pick(c),t=texto(a);item.af=af.filter(x=>x!==a);if(gastaProtecao(pos))extra=" "+FM.gasta;gastas++;render();return log(`<span class="ruim">${fmt(FM.destruido,{afixo:esc(t)})}</span>${extra}`)}
+  if(m==="essencia"){if(!af.length)return msg("nada",{},"ruim");const pr=af.find(a=>a.prot),total=cap(item.r,P)+cap(item.r,S),piso=Math.ceil(total/2);let nv,ok=false;
+    for(let tent=0;tent<50&&!ok;tent++){nv=pr?[pr]:[];const nP=quantos(item.r,P,[1,2,4,8],pr&&DEF[pr.id].pos===P?1:0),nS=quantos(item.r,S,[1,2,4,8],pr&&DEF[pr.id].pos===S?1:0);preencher(nv,P,nP);preencher(nv,S,nS);ok=nv.length>=piso&&nv.length>0}
+    if(pr)pr.prot=false;item.af=nv;nv.forEach(a=>a!==pr&&novos.add(a));gastas++;render();return log(`<span class="bom">${FM.reforja}</span>${pr?" "+FM.gasta:""}`)}
+  const a=af[arg];if(!a)return;
+  if(m==="sangue"){if(a.ab)return msg("so_valor",{},"ruim");const ts=[a.tier-1,a.tier,a.tier+1].filter(t=>t>=6&&t<=9);a.tier=pick(ts);a.pos=rnd();novos.add(a);gastas++;render();return msg("sangue",{afixo:esc(texto(a))},"bom")}
+  if(m==="icor"){a.pos=rnd();novos.add(a);gastas++;render();return msg("icor",{afixo:esc(texto(a))},"bom")}
+  if(m==="selo"){if(af.some(x=>x.prot))return msg("um_selo",{},"ruim");a.prot=true;gastas++;sel=null;render();return msg("selo",{afixo:esc(texto(a))},"bom")}
+  if(m==="brasao"){if(a.ab)return msg("so_valor",{},"ruim");
+    if(a.tier<9){a.tier++;a.pos=rnd();novos.add(a);gastas++;render();return msg("brasao",{afixo:esc(texto(a))},"bom")}
+    if(af.some(x=>x.ab))return msg("um_abissal",{},"ruim");
+    gastas++;if(rnd()<ABISSAL_CHANCE){a.ab=true;novos.add(a);render();return log(`<span class="ab">${fmt(FM.abissal,{afixo:esc(texto(a))})}</span>`)}
+    render();return msg("abissal_falha",{},"ruim")}
+}
+function escolher(m){
+  sel=sel===m?null:m;render();
+  if(!sel)return log(FT.inicio);
+  const nome=FT.moeda[m][0],desc=`<span class="mute">${FT.moeda[m][1]}</span><br>`;
+  if(m==="cinza")return log(desc+fmt(FT.pede_grupo,{moeda:`<b>${nome}</b>`}),`<div class="esc"><button type="button" class="chip" data-g="${P}">${FT.prefixo}</button><button type="button" class="chip" data-g="${S}">${FT.sufixo}</button><button type="button" class="chip" data-g="">${FT.cancelar}</button></div>`);
+  if(PEDE_AFIXO[m])return log(desc+fmt(FT.pede_afixo,{moeda:`<b>${nome}</b>`}),`<div class="esc"><button type="button" class="chip" data-g="">${FT.cancelar}</button></div>`);
+  usar(m);
+}
+$("fjRar").insertAdjacentHTML("beforeend",Object.keys(RAR).map(r=>`<button type="button" class="chip" data-r="${r}" style="--cr:${COR_RA[r]}" aria-pressed="false">${T.raridade[r]}</button>`).join("")+`<button type="button" class="chip" data-r="">↻ ${FT.novo}</button>`);
+$("fjRar").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;drop(b.dataset.r||item.r);render();log(FT.inicio)});
+$("fjMoedas").innerHTML=MOEDAS.map(m=>`<button type="button" class="fj-m" data-m="${m}" aria-pressed="false"><img src="${R}img/forja/${ICONE[m]}.png" alt="" loading="lazy"><b>${FT.moeda[m][0]}</b><span>${FT.moeda[m][1]}</span></button>`).join("");
+$("fjMoedas").addEventListener("click",e=>{const b=e.target.closest(".fj-m");if(b)escolher(b.dataset.m)});
+$("fjLog").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;if(!b.dataset.g){sel=null;render();return log(FT.inicio)}usar("cinza",b.dataset.g)});
+$("fjItem").addEventListener("click",e=>{
+  if(e.target.closest("#fjMartelo")){
+    if(refino>=REFINO_MAX)return;const seg=RAR[item.r].seg,alvo=refino+1,ch=alvo<=seg?1:CHANCE[alvo],ok=rnd()<ch;
+    if(ok)refino=alvo;else refino=Math.max(seg,refino-1);sel=null;
+    render();const ico=$("fjIco");ico.classList.add("bate");
+    return log(`<span class="${ok?"bom":"ruim"}"><b>+${refino} · ${ok?FT.bigorna.sucesso:FT.bigorna.falha}</b></span>`)}
+  const b=e.target.closest(".fj-af.alvo");if(b&&sel)usar(sel,+b.dataset.i);
+});
+drop("raro");render();log(FT.inicio);
+}
 }
 </script>
 <script>

@@ -65,6 +65,29 @@
   "duvida6": { "pergunta": "Hangi dillerde?", "resposta": "Oyun Portekizce ve İngilizce olarak çıkacak." },
   "final": { "titulo": "Takımı kur. İn.", "texto": "Cehennem tek bir Terbiyeci için fazla büyük.", "cta": "Yaratıkları seç", "topo": "Başa dön", "steam": "Steam'de istek listesine ekle", "discord": "Discord'a katıl" },
   "rodape": { "texto": "Hell Tamed. Otomatik taktik savaşlı yaratık toplama RPG'si. Oyun görselleriyle hazırlanan tanıtım sayfası yapım aşamasında.", "redes": "Hell Tamed'i takip et", "email": "E-posta" },
+  "ficha": {
+    "abrir": "Ayrıntıları gör: {nome}",
+    "atributos": "Temel nitelikler",
+    "habilidades": "Yetenekler",
+    "nota": "Nadirlik, seviye ve ekipman bonuslarından önceki temel değerler.",
+    "vida": "Can",
+    "poder": "Güç",
+    "velocidade": "Hız",
+    "defesa": "Savunma",
+    "critico": "Kritik şansı",
+    "dano_critico": "Kritik hasar",
+    "penetracao": "Delme",
+    "cura": "İyileştirme gücü",
+    "resist_efeitos": "Etki direnci",
+    "roubo": "Can çalma",
+    "resistencias": "Element dirençleri",
+    "basico": "Temel Saldırı",
+    "passiva": "Pasif",
+    "perseguicao": "Takip",
+    "ultimate": "Ultimate",
+    "mana": "{n} mana",
+    "recarga": "Bekleme: {n} döngü"
+  },
   "el": { "agua": "Su", "fogo": "Ateş", "terra": "Toprak", "ar": "Hava", "luz": "Işık", "trevas": "Karanlık" },
   "raridade": { "comum": "Sıradan", "incomum": "Sıra Dışı", "raro": "Nadir", "epico": "Destansı", "lendario": "Efsanevi" },
   "papel": { "tank": "Tank", "dano": "Hasar", "suporte": "Destek", "controle": "Kontrol", "especial": "Özel" },
@@ -112,6 +135,111 @@
     "glutinho": "Oburcuk", "verme_de_lama": "Çamur Solucanı", "moedinha_mordedora": "Isıran Bozukluk", "bau_faminto": "Aç Sandık",
     "bolha_do_estige": "Styx Baloncuğu", "diabrete_ranzinza": "Huysuz İblisçik", "vela_herege": "Sapkın Mum", "fogo_fatuo": "Dis'in Cinateşi",
     "sanguessuga_rubra": "Kızıl Sülük", "chifrinho": "Boynuzcuk", "mascara_trapaceira": "Düzenbaz Maske", "lagrima_congelada": "Donmuş Gözyaşı"
+  },
+  "forja": {
+    "titulo": "Uçurum Demirhanesi",
+    "texto": "Oyunun üretim sistemini 80. seviye bir Kılıçta dene. Her para birimi tek bir iş yapar: ekler, yeniden atar, siler, korur ya da kademe yükseltir. Hiçbiri nadirliği değiştirmez.",
+    "item": "Kılıç",
+    "slot": "Ana el",
+    "nivel": "Sv. {n}",
+    "rotulo_raridade": "Ganimet nadirliği",
+    "novo": "Yeni ganimet",
+    "prefixos": "Ön ekler",
+    "sufixos": "Son ekler",
+    "livre": "Boş yuva",
+    "abissal": "UÇURUM",
+    "protegido": "KORUMALI",
+    "qualidade": "{raridade}: her ek +{n}% değerinde",
+    "refino": "Geliştirme +{n}: eşyadaki her şey +{p}% değerinde",
+    "poderes": "Demirhanenin güçleri",
+    "gastas": "Harcanan para birimi: {n}",
+    "inicio": "Bir para birimi seç ve eşyada kullan.",
+    "pede_afixo": "{moeda}: eşyadaki bir eke tıkla.",
+    "pede_grupo": "{moeda}: güç nerede filizlensin?",
+    "prefixo": "Ön ek",
+    "sufixo": "Son ek",
+    "cancelar": "İptal",
+    "nota": "Site için basitleştirilmiş sürüm: 80. seviye bir Kılıç, 12 para biriminden 8'i ve sınırsız stok. Oyunda bunlar avlarda düşer, geliştirme de Maden'den cevher harcar.",
+    "msg": {
+      "brotou": "Filizlendi: {afixo}",
+      "destruido": "Yok edildi: {afixo}",
+      "sangue": "Yeni kademe ve değer: {afixo}",
+      "icor": "Yeni değer: {afixo}",
+      "selo": "Korunuyor: {afixo}",
+      "reforja": "Eşyanın tamamı yeniden dövüldü.",
+      "brasao": "1 kademe yükseldi: {afixo}",
+      "abissal": "UÇURUM eki oldu: {afixo}",
+      "abissal_falha": "Arma başarısız oldu ve dağıldı. Hiçbir şey değişmedi.",
+      "cheio": "Bu grupta boş yuva yok.",
+      "nada": "Hiçbir ek bunun hedefi olamaz.",
+      "um_selo": "Aynı anda yalnızca bir ek korunabilir.",
+      "um_abissal": "Bir eşyaya yalnızca 1 Uçurum Eki sığar.",
+      "so_valor": "Uçurum Eki kademe değiştirmez: İkor'u kullan.",
+      "gasta": "Mühür'ün koruması harcandı."
+    },
+    "moeda": {
+      "cinza": [
+        "Cehennem Külü",
+        "Seçtiğin gruba 1 ek ekler."
+      ],
+      "sangue": [
+        "Yoğun Kan",
+        "1 ekin kademesini (en fazla 1 yukarı ya da aşağı) ve değerini yeniden atar."
+      ],
+      "icor": [
+        "Kaynayan İkor",
+        "1 ekin yalnızca değerini aynı kademede yeniden atar."
+      ],
+      "garra": [
+        "Uçurum Pençesi",
+        "Rastgele 1 ön eki siler."
+      ],
+      "lingua": [
+        "Uçurum Dili",
+        "Rastgele 1 son eki siler."
+      ],
+      "selo": [
+        "Uçurum Mührü",
+        "1 eki, grubunun bir sonraki silme ya da yeniden dövmesinden korur."
+      ],
+      "essencia": [
+        "Uçurum Özü",
+        "Eşyanın tamamını yeniden döver. Korunan ek kalır."
+      ],
+      "brasao": [
+        "Yükseliş Arması",
+        "Seçilen ek 1 kademe yükselir. T9'da %25 ihtimalle Uçurum eki olur."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} Güç",
+      "dano_critico": "{v} Kritik Hasar",
+      "penetracao": "{v} Delme",
+      "dano_elemental": "{v} Element Hasarı",
+      "dot": "{v} Zamanla Hasar",
+      "add_fogo": "{a} ile {b} arası Ateş Hasarı ekler",
+      "add_trevas": "{a} ile {b} arası Karanlık Hasarı ekler",
+      "poder_fogo": "{v} Ateş Gücü",
+      "chance_critico": "{v} Kritik Şansı",
+      "roubo": "{v} Can Çalma",
+      "velocidade": "{v} Hız",
+      "mana": "{v} Mana Verimi",
+      "c_queimadura": "{v} Yanığa karşı Hasar",
+      "c_sangramento": "{v} Kanamaya karşı Hasar",
+      "c_veneno": "{v} Zehre karşı Hasar",
+      "c_imobilizado": "{v} Hareketsize karşı Hasar"
+    },
+    "bigorna": {
+      "titulo": "Örs",
+      "texto": "Her geliştirme seviyesi eşyadaki her şeye +%3 ekler. Nadirliğin güvenli seviyesine kadar risk yok; üstünde başarısızlık 1 seviye düşürür.",
+      "martelar": "Çekiçle",
+      "seguro": "+{n} seviyesine kadar güvenli",
+      "chance": "Başarı şansı: %{p}",
+      "sem_risco": "Risk yok",
+      "maximo": "En yüksek geliştirme",
+      "sucesso": "ÇELİK KABUL ETTİ",
+      "falha": "KOR SÖNDÜ"
+    }
   },
   "arvore": {
     "titulo": "İşaretlerini kazı",

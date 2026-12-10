@@ -65,6 +65,29 @@
   "duvida6": { "pergunta": "In welchen Sprachen?", "resposta": "Das Spiel erscheint auf Portugiesisch und Englisch." },
   "final": { "titulo": "Stell das Team auf. Steig hinab.", "texto": "Die Hölle ist zu groß für einen Bändiger allein.", "cta": "Kreaturen wählen", "topo": "Nach oben", "steam": "Auf Steam auf die Wunschliste", "discord": "Dem Discord beitreten" },
   "rodape": { "texto": "Hell Tamed. Sammel-RPG mit automatischen Taktikkämpfen. Präsentationsseite im Aufbau, mit Grafiken aus dem Spiel.", "redes": "Folge Hell Tamed", "email": "E-Mail" },
+  "ficha": {
+    "abrir": "Details ansehen: {nome}",
+    "atributos": "Grundwerte",
+    "habilidades": "Fähigkeiten",
+    "nota": "Grundwerte, vor den Boni durch Seltenheit, Stufe und Ausrüstung.",
+    "vida": "LP",
+    "poder": "Macht",
+    "velocidade": "Tempo",
+    "defesa": "Verteidigung",
+    "critico": "Kritische Chance",
+    "dano_critico": "Kritischer Schaden",
+    "penetracao": "Durchdringung",
+    "cura": "Heilkraft",
+    "resist_efeitos": "Effektresistenz",
+    "roubo": "Lebensraub",
+    "resistencias": "Elementarresistenzen",
+    "basico": "Basisangriff",
+    "passiva": "Passive",
+    "perseguicao": "Verfolgung",
+    "ultimate": "Ultimate",
+    "mana": "{n} Mana",
+    "recarga": "Abklingzeit: {n} Zyklen"
+  },
   "el": { "agua": "Wasser", "fogo": "Feuer", "terra": "Erde", "ar": "Luft", "luz": "Licht", "trevas": "Finsternis" },
   "raridade": { "comum": "Gewöhnlich", "incomum": "Ungewöhnlich", "raro": "Selten", "epico": "Episch", "lendario": "Legendär" },
   "papel": { "tank": "Tank", "dano": "Schaden", "suporte": "Unterstützung", "controle": "Kontrolle", "especial": "Spezial" },
@@ -112,6 +135,111 @@
     "glutinho": "Vielfraß", "verme_de_lama": "Schlammwurm", "moedinha_mordedora": "Beißmünze", "bau_faminto": "Hungrige Truhe",
     "bolha_do_estige": "Styxblase", "diabrete_ranzinza": "Grantiger Kobold", "vela_herege": "Ketzerkerze", "fogo_fatuo": "Irrlicht von Dis",
     "sanguessuga_rubra": "Roter Blutegel", "chifrinho": "Kleinhorn", "mascara_trapaceira": "Gaunermaske", "lagrima_congelada": "Gefrorene Träne"
+  },
+  "forja": {
+    "titulo": "Abyssische Schmiede",
+    "texto": "Probiere das Crafting des Spiels an einem Schwert der Stufe 80. Jede Währung macht genau eins: hinzufügen, neu würfeln, entfernen, schützen oder eine Stufe aufsteigen. Keine ändert die Seltenheit.",
+    "item": "Schwert",
+    "slot": "Haupthand",
+    "nivel": "St. {n}",
+    "rotulo_raridade": "Seltenheit der Beute",
+    "novo": "Neue Beute",
+    "prefixos": "Präfixe",
+    "sufixos": "Suffixe",
+    "livre": "Freier Platz",
+    "abissal": "ABYSSISCH",
+    "protegido": "GESCHÜTZT",
+    "qualidade": "{raridade}: jedes Affix zählt +{n} %",
+    "refino": "Verfeinerung +{n}: alles am Gegenstand zählt +{p} %",
+    "poderes": "Kräfte der Schmiede",
+    "gastas": "Verbrauchte Währungen: {n}",
+    "inicio": "Wähle eine Währung und nutze sie am Gegenstand.",
+    "pede_afixo": "{moeda}: Klicke auf ein Affix des Gegenstands.",
+    "pede_grupo": "{moeda}: Wo soll die Kraft sprießen?",
+    "prefixo": "Präfix",
+    "sufixo": "Suffix",
+    "cancelar": "Abbrechen",
+    "nota": "Vereinfachte Version für die Website: ein Schwert der Stufe 80, 8 der 12 Währungen und unbegrenzter Vorrat. Im Spiel fallen sie bei Jagden, und die Verfeinerung kostet Erz aus der Mine.",
+    "msg": {
+      "brotou": "Gesprossen: {afixo}",
+      "destruido": "Zerstört: {afixo}",
+      "sangue": "Neue Stufe und neuer Wert: {afixo}",
+      "icor": "Neuer Wert: {afixo}",
+      "selo": "Geschützt: {afixo}",
+      "reforja": "Der ganze Gegenstand wurde neu geschmiedet.",
+      "brasao": "1 Stufe höher: {afixo}",
+      "abissal": "Wurde ABYSSISCH: {afixo}",
+      "abissal_falha": "Das Wappen versagte und zerfiel. Nichts hat sich geändert.",
+      "cheio": "Kein freier Platz in dieser Gruppe.",
+      "nada": "Kein Affix kann dafür gewählt werden.",
+      "um_selo": "Nur ein geschütztes Affix zur Zeit.",
+      "um_abissal": "Nur 1 Abyssisches Affix pro Gegenstand.",
+      "so_valor": "Das Abyssische Affix wechselt die Stufe nicht: nutze den Ichor.",
+      "gasta": "Der Schutz des Siegels wurde verbraucht."
+    },
+    "moeda": {
+      "cinza": [
+        "Höllenasche",
+        "Fügt der gewählten Gruppe 1 Affix hinzu."
+      ],
+      "sangue": [
+        "Verdichtetes Blut",
+        "Würfelt die Stufe (bis zu 1 höher oder tiefer) und den Wert eines Affixes neu."
+      ],
+      "icor": [
+        "Siedender Ichor",
+        "Würfelt nur den Wert eines Affixes neu, gleiche Stufe."
+      ],
+      "garra": [
+        "Abyssische Klaue",
+        "Entfernt 1 zufälliges Präfix."
+      ],
+      "lingua": [
+        "Abyssische Zunge",
+        "Entfernt 1 zufälliges Suffix."
+      ],
+      "selo": [
+        "Abyssisches Siegel",
+        "Schützt 1 Affix vor dem nächsten Entfernen oder Neuschmieden seiner Gruppe."
+      ],
+      "essencia": [
+        "Abyssische Essenz",
+        "Schmiedet den ganzen Gegenstand neu. Das geschützte Affix bleibt."
+      ],
+      "brasao": [
+        "Wappen des Aufstiegs",
+        "Das gewählte Affix steigt 1 Stufe. Auf T9: 25 % Chance, abyssisch zu werden."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} Macht",
+      "dano_critico": "{v} Kritischer Schaden",
+      "penetracao": "{v} Durchdringung",
+      "dano_elemental": "{v} Elementarschaden",
+      "dot": "{v} Schaden über Zeit",
+      "add_fogo": "Fügt {a} bis {b} Feuerschaden hinzu",
+      "add_trevas": "Fügt {a} bis {b} Finsternisschaden hinzu",
+      "poder_fogo": "{v} Feuermacht",
+      "chance_critico": "{v} Kritische Chance",
+      "roubo": "{v} Lebensraub",
+      "velocidade": "{v} Tempo",
+      "mana": "{v} Manaeffizienz",
+      "c_queimadura": "{v} Schaden gegen Verbrennung",
+      "c_sangramento": "{v} Schaden gegen Blutung",
+      "c_veneno": "{v} Schaden gegen Gift",
+      "c_imobilizado": "{v} Schaden gegen Festgesetzte"
+    },
+    "bigorna": {
+      "titulo": "Amboss",
+      "texto": "Jede Verfeinerungsstufe gibt +3 % auf alles am Gegenstand. Bis zur sicheren Stufe der Seltenheit gibt es kein Risiko; darüber kostet ein Fehlschlag 1 Stufe.",
+      "martelar": "Hämmern",
+      "seguro": "Sicher bis +{n}",
+      "chance": "Erfolgschance: {p} %",
+      "sem_risco": "Kein Risiko",
+      "maximo": "Maximale Verfeinerung",
+      "sucesso": "DER STAHL HAT ANGENOMMEN",
+      "falha": "DIE GLUT ERLOSCH"
+    }
   },
   "arvore": {
     "titulo": "Brenne deine Marken ein",

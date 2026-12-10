@@ -65,6 +65,29 @@
   "duvida6": { "pergunta": "支持哪些语言？", "resposta": "游戏将以葡萄牙语和英语推出。" },
   "final": { "titulo": "组好队伍，向下深入。", "texto": "地狱太大了，一个驯兽师独自闯不完。", "cta": "挑选生物", "topo": "返回顶部", "steam": "在 Steam 上加入愿望单", "discord": "加入 Discord" },
   "rodape": { "texto": "Hell Tamed。自动战术战斗的收集类角色扮演游戏。介绍页面建设中，使用游戏内美术。", "redes": "关注 Hell Tamed", "email": "电子邮件" },
+  "ficha": {
+    "abrir": "查看详情：{nome}",
+    "atributos": "基础属性",
+    "habilidades": "技能",
+    "nota": "基础数值，未计入稀有度、等级和装备加成。",
+    "vida": "生命",
+    "poder": "力量",
+    "velocidade": "速度",
+    "defesa": "防御",
+    "critico": "暴击率",
+    "dano_critico": "暴击伤害",
+    "penetracao": "穿透",
+    "cura": "治疗强度",
+    "resist_efeitos": "效果抵抗",
+    "roubo": "生命偷取",
+    "resistencias": "元素抗性",
+    "basico": "普通攻击",
+    "passiva": "被动",
+    "perseguicao": "追击",
+    "ultimate": "终极技",
+    "mana": "{n} 法力",
+    "recarga": "冷却：{n} 回合"
+  },
   "el": { "agua": "水", "fogo": "火", "terra": "土", "ar": "风", "luz": "光", "trevas": "暗" },
   "raridade": { "comum": "普通", "incomum": "优秀", "raro": "稀有", "epico": "史诗", "lendario": "传说" },
   "papel": { "tank": "坦克", "dano": "输出", "suporte": "辅助", "controle": "控制", "especial": "特殊" },
@@ -112,6 +135,111 @@
     "glutinho": "小贪吃", "verme_de_lama": "泥虫", "moedinha_mordedora": "咬人硬币", "bau_faminto": "饥饿宝箱",
     "bolha_do_estige": "冥河泡泡", "diabrete_ranzinza": "暴躁小鬼", "vela_herege": "异端蜡烛", "fogo_fatuo": "狄斯鬼火",
     "sanguessuga_rubra": "赤红水蛭", "chifrinho": "小犄角", "mascara_trapaceira": "诡诈面具", "lagrima_congelada": "冰封之泪"
+  },
+  "forja": {
+    "titulo": "深渊锻炉",
+    "texto": "在一把 80 级的剑上体验游戏的打造系统。每种通货只做一件事：添加、重随、移除、保护或提升阶级。没有任何通货会改变稀有度。",
+    "item": "剑",
+    "slot": "主手",
+    "nivel": "{n} 级",
+    "rotulo_raridade": "掉落稀有度",
+    "novo": "新的掉落",
+    "prefixos": "前缀",
+    "sufixos": "后缀",
+    "livre": "空槽位",
+    "abissal": "深渊",
+    "protegido": "已保护",
+    "qualidade": "{raridade}：每条词缀价值 +{n}%",
+    "refino": "精炼 +{n}：物品上的一切价值 +{p}%",
+    "poderes": "锻炉之力",
+    "gastas": "已用通货：{n}",
+    "inicio": "选择一种通货，用在物品上。",
+    "pede_afixo": "{moeda}：点击物品上的一条词缀。",
+    "pede_grupo": "{moeda}：力量在哪里萌生？",
+    "prefixo": "前缀",
+    "sufixo": "后缀",
+    "cancelar": "取消",
+    "nota": "网站简化版：一把 80 级的剑、12 种通货中的 8 种，数量无限。在游戏中它们在狩猎中掉落，精炼则消耗矿场的矿石。",
+    "msg": {
+      "brotou": "萌生：{afixo}",
+      "destruido": "被摧毁：{afixo}",
+      "sangue": "新阶级与数值：{afixo}",
+      "icor": "新数值：{afixo}",
+      "selo": "已保护：{afixo}",
+      "reforja": "整件物品已重铸。",
+      "brasao": "提升 1 阶：{afixo}",
+      "abissal": "成为深渊词缀：{afixo}",
+      "abissal_falha": "纹章失败并碎裂，什么都没有改变。",
+      "cheio": "该组没有空槽位。",
+      "nada": "没有可作为目标的词缀。",
+      "um_selo": "同一时间只能保护一条词缀。",
+      "um_abissal": "每件物品只能有 1 条深渊词缀。",
+      "so_valor": "深渊词缀不会改变阶级：请使用灵液。",
+      "gasta": "封印的保护已被消耗。"
+    },
+    "moeda": {
+      "cinza": [
+        "地狱灰烬",
+        "在你选择的组中添加 1 条词缀。"
+      ],
+      "sangue": [
+        "凝结之血",
+        "重随 1 条词缀的阶级（上下最多 1 阶）和数值。"
+      ],
+      "icor": [
+        "沸腾灵液",
+        "只重随 1 条词缀的数值，阶级不变。"
+      ],
+      "garra": [
+        "深渊之爪",
+        "随机移除 1 条前缀。"
+      ],
+      "lingua": [
+        "深渊之舌",
+        "随机移除 1 条后缀。"
+      ],
+      "selo": [
+        "深渊封印",
+        "保护 1 条词缀，使其不受所在组下一次移除或重铸的影响。"
+      ],
+      "essencia": [
+        "深渊精华",
+        "重铸整件物品。受保护的词缀保留。"
+      ],
+      "brasao": [
+        "飞升纹章",
+        "所选词缀提升 1 阶。在 T9 时有 25% 几率成为深渊词缀。"
+      ]
+    },
+    "afixo": {
+      "poder": "{v} 力量",
+      "dano_critico": "{v} 暴击伤害",
+      "penetracao": "{v} 穿透",
+      "dano_elemental": "{v} 元素伤害",
+      "dot": "{v} 持续伤害",
+      "add_fogo": "附加 {a} 至 {b} 点火焰伤害",
+      "add_trevas": "附加 {a} 至 {b} 点暗伤害",
+      "poder_fogo": "{v} 火焰力量",
+      "chance_critico": "{v} 暴击率",
+      "roubo": "{v} 生命偷取",
+      "velocidade": "{v} 速度",
+      "mana": "{v} 法力效率",
+      "c_queimadura": "{v} 对灼烧目标的伤害",
+      "c_sangramento": "{v} 对流血目标的伤害",
+      "c_veneno": "{v} 对中毒目标的伤害",
+      "c_imobilizado": "{v} 对定身目标的伤害"
+    },
+    "bigorna": {
+      "titulo": "铁砧",
+      "texto": "每级精炼让物品上的一切 +3%。在该稀有度的安全等级以内没有风险；超过后，失败会降 1 级。",
+      "martelar": "锤打",
+      "seguro": "+{n} 以内安全",
+      "chance": "成功率：{p}%",
+      "sem_risco": "无风险",
+      "maximo": "精炼已满",
+      "sucesso": "钢铁接受了",
+      "falha": "余烬熄灭了"
+    }
   },
   "arvore": {
     "titulo": "刻下你的印记",

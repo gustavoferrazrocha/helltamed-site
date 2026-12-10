@@ -65,6 +65,29 @@
   "duvida6": { "pergunta": "¿En qué idiomas?", "resposta": "El juego sale en portugués e inglés." },
   "final": { "titulo": "Arma el equipo. Desciende.", "texto": "El Infierno es demasiado grande para un Domador solo.", "cta": "Elegir las criaturas", "topo": "Volver arriba", "steam": "Añadir a deseados en Steam", "discord": "Unirse al Discord" },
   "rodape": { "texto": "Hell Tamed. RPG de colección con combate táctico automático. Página de presentación en construcción, con arte del juego.", "redes": "Sigue a Hell Tamed", "email": "Correo" },
+  "ficha": {
+    "abrir": "Ver detalles: {nome}",
+    "atributos": "Atributos base",
+    "habilidades": "Habilidades",
+    "nota": "Valores base, antes del bono de rareza, nivel y equipo.",
+    "vida": "Vida",
+    "poder": "Poder",
+    "velocidade": "Velocidad",
+    "defesa": "Defensa",
+    "critico": "Prob. de crítico",
+    "dano_critico": "Daño crítico",
+    "penetracao": "Penetración",
+    "cura": "Poder de curación",
+    "resist_efeitos": "Resistencia a efectos",
+    "roubo": "Robo de vida",
+    "resistencias": "Resistencias elementales",
+    "basico": "Ataque Básico",
+    "passiva": "Pasiva",
+    "perseguicao": "Persecución",
+    "ultimate": "Ultimate",
+    "mana": "{n} de maná",
+    "recarga": "Recarga: {n} ciclos"
+  },
   "el": { "agua": "Agua", "fogo": "Fuego", "terra": "Tierra", "ar": "Aire", "luz": "Luz", "trevas": "Oscuridad" },
   "raridade": { "comum": "Común", "incomum": "Poco común", "raro": "Raro", "epico": "Épico", "lendario": "Legendario" },
   "papel": { "tank": "Tanque", "dano": "Daño", "suporte": "Apoyo", "controle": "Control", "especial": "Especial" },
@@ -112,6 +135,111 @@
     "glutinho": "Glotoncito", "verme_de_lama": "Gusano de Lodo", "moedinha_mordedora": "Monedita Mordedora", "bau_faminto": "Cofre Hambriento",
     "bolha_do_estige": "Burbuja de la Estigia", "diabrete_ranzinza": "Diablillo Gruñón", "vela_herege": "Vela Hereje", "fogo_fatuo": "Fuego Fatuo de Dite",
     "sanguessuga_rubra": "Sanguijuela Roja", "chifrinho": "Cuernito", "mascara_trapaceira": "Máscara Tramposa", "lagrima_congelada": "Lágrima Congelada"
+  },
+  "forja": {
+    "titulo": "Forja Abisal",
+    "texto": "Prueba el crafteo del juego en una Espada de nivel 80. Cada moneda hace una sola cosa: añadir, rerolear, quitar, proteger o subir de tier. Ninguna cambia la rareza.",
+    "item": "Espada",
+    "slot": "Mano principal",
+    "nivel": "Nv. {n}",
+    "rotulo_raridade": "Rareza del botín",
+    "novo": "Nuevo botín",
+    "prefixos": "Prefijos",
+    "sufixos": "Sufijos",
+    "livre": "Espacio libre",
+    "abissal": "ABISAL",
+    "protegido": "PROTEGIDO",
+    "qualidade": "{raridade}: cada afijo vale +{n}%",
+    "refino": "Refinado +{n}: todo en el objeto vale +{p}%",
+    "poderes": "Poderes de la forja",
+    "gastas": "Monedas gastadas: {n}",
+    "inicio": "Elige una moneda y úsala en el objeto.",
+    "pede_afixo": "{moeda}: haz clic en un afijo del objeto.",
+    "pede_grupo": "{moeda}: ¿dónde brota el poder?",
+    "prefixo": "Prefijo",
+    "sufixo": "Sufijo",
+    "cancelar": "Cancelar",
+    "nota": "Versión simplificada para la web: una Espada de nivel 80, 8 de las 12 monedas y existencias infinitas. En el juego caen en las cacerías, y el refinado gasta mineral de la Mina.",
+    "msg": {
+      "brotou": "Brotó: {afixo}",
+      "destruido": "Destruido: {afixo}",
+      "sangue": "Nuevo tier y valor: {afixo}",
+      "icor": "Nuevo valor: {afixo}",
+      "selo": "Protegido: {afixo}",
+      "reforja": "Todo el objeto fue reforjado.",
+      "brasao": "Subió 1 tier: {afixo}",
+      "abissal": "Se volvió ABISAL: {afixo}",
+      "abissal_falha": "El Blasón falló y se deshizo. Nada cambió.",
+      "cheio": "No hay espacio libre en ese grupo.",
+      "nada": "Ningún afijo puede ser objetivo de esto.",
+      "um_selo": "Solo un afijo protegido a la vez.",
+      "um_abissal": "Solo cabe 1 Afijo Abisal por objeto.",
+      "so_valor": "El Afijo Abisal no cambia de tier: usa el Icor.",
+      "gasta": "La protección del Sello se gastó."
+    },
+    "moeda": {
+      "cinza": [
+        "Ceniza Infernal",
+        "Añade 1 afijo en el grupo que elijas."
+      ],
+      "sangue": [
+        "Sangre Condensada",
+        "Vuelve a sortear el tier (hasta 1 arriba o abajo) y el valor de 1 afijo."
+      ],
+      "icor": [
+        "Icor Hirviente",
+        "Vuelve a sortear solo el valor de 1 afijo, en el mismo tier."
+      ],
+      "garra": [
+        "Garra Abisal",
+        "Quita 1 prefijo al azar."
+      ],
+      "lingua": [
+        "Lengua Abisal",
+        "Quita 1 sufijo al azar."
+      ],
+      "selo": [
+        "Sello Abisal",
+        "Protege 1 afijo de la próxima eliminación o reforja de su grupo."
+      ],
+      "essencia": [
+        "Esencia Abisal",
+        "Reforja el objeto entero. El afijo protegido se queda."
+      ],
+      "brasao": [
+        "Blasón de la Ascensión",
+        "El afijo elegido sube 1 tier. En T9, 25% de probabilidad de volverse Abisal."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} Poder",
+      "dano_critico": "{v} Daño crítico",
+      "penetracao": "{v} Penetración",
+      "dano_elemental": "{v} Daño elemental",
+      "dot": "{v} Daño en el tiempo",
+      "add_fogo": "Añade de {a} a {b} de daño de Fuego",
+      "add_trevas": "Añade de {a} a {b} de daño de Oscuridad",
+      "poder_fogo": "{v} Poder de Fuego",
+      "chance_critico": "{v} Prob. de crítico",
+      "roubo": "{v} Robo de vida",
+      "velocidade": "{v} Velocidad",
+      "mana": "{v} Eficiencia de maná",
+      "c_queimadura": "{v} Daño contra Quemadura",
+      "c_sangramento": "{v} Daño contra Sangrado",
+      "c_veneno": "{v} Daño contra Veneno",
+      "c_imobilizado": "{v} Daño contra Inmovilizado"
+    },
+    "bigorna": {
+      "titulo": "Yunque",
+      "texto": "Cada nivel de refinado suma +3% a todo el objeto. Hasta el nivel seguro de la rareza no hay riesgo; por encima, un fallo baja 1 nivel.",
+      "martelar": "Martillar",
+      "seguro": "Seguro hasta +{n}",
+      "chance": "Probabilidad de éxito: {p}%",
+      "sem_risco": "Sin riesgo",
+      "maximo": "Refinado máximo",
+      "sucesso": "EL ACERO CEDIÓ",
+      "falha": "LA BRASA SE APAGÓ"
+    }
   },
   "arvore": {
     "titulo": "Graba tus Marcas",

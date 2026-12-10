@@ -65,6 +65,29 @@
   "duvida6": { "pergunta": "対応言語は？", "resposta": "ゲームはポルトガル語と英語でリリースされます。" },
   "final": { "titulo": "チームを組め。降りろ。", "texto": "地獄は、テイマーひとりには広すぎる。", "cta": "クリーチャーを選ぶ", "topo": "トップへ戻る", "steam": "Steamでウィッシュリストに追加", "discord": "Discordに参加" },
   "rodape": { "texto": "Hell Tamed。オートタクティカルバトルの収集型RPG。ゲーム内アートを使った紹介ページ（制作中）。", "redes": "Hell Tamedをフォロー", "email": "メール" },
+  "ficha": {
+    "abrir": "詳細を見る：{nome}",
+    "atributos": "基本ステータス",
+    "habilidades": "スキル",
+    "nota": "レアリティ・レベル・装備のボーナスを含まない基本値です。",
+    "vida": "HP",
+    "poder": "パワー",
+    "velocidade": "スピード",
+    "defesa": "防御",
+    "critico": "会心率",
+    "dano_critico": "会心ダメージ",
+    "penetracao": "貫通",
+    "cura": "回復力",
+    "resist_efeitos": "効果耐性",
+    "roubo": "ライフスティール",
+    "resistencias": "属性耐性",
+    "basico": "通常攻撃",
+    "passiva": "パッシブ",
+    "perseguicao": "追撃",
+    "ultimate": "アルティメット",
+    "mana": "マナ {n}",
+    "recarga": "クールダウン：{n} サイクル"
+  },
   "el": { "agua": "水", "fogo": "火", "terra": "土", "ar": "風", "luz": "光", "trevas": "闇" },
   "raridade": { "comum": "コモン", "incomum": "アンコモン", "raro": "レア", "epico": "エピック", "lendario": "レジェンダリー" },
   "papel": { "tank": "タンク", "dano": "アタッカー", "suporte": "サポート", "controle": "コントロール", "especial": "特殊" },
@@ -112,6 +135,111 @@
     "glutinho": "くいしんぼ", "verme_de_lama": "泥ミミズ", "moedinha_mordedora": "かみつきコイン", "bau_faminto": "腹ぺこ宝箱",
     "bolha_do_estige": "ステュクスの泡", "diabrete_ranzinza": "ひねくれ小鬼", "vela_herege": "異端のロウソク", "fogo_fatuo": "ディースの鬼火",
     "sanguessuga_rubra": "紅いヒル", "chifrinho": "ちびツノ", "mascara_trapaceira": "いかさま仮面", "lagrima_congelada": "凍った涙"
+  },
+  "forja": {
+    "titulo": "深淵の鍛冶場",
+    "texto": "レベル80の剣でゲームのクラフトを試してみよう。カレンシーはそれぞれ一つのことだけをします：追加、リロール、削除、保護、ティア上昇。レアリティを変えるものはありません。",
+    "item": "剣",
+    "slot": "メインハンド",
+    "nivel": "Lv. {n}",
+    "rotulo_raridade": "ドロップのレアリティ",
+    "novo": "新しいドロップ",
+    "prefixos": "プレフィックス",
+    "sufixos": "サフィックス",
+    "livre": "空きスロット",
+    "abissal": "深淵",
+    "protegido": "保護中",
+    "qualidade": "{raridade}：すべてのアフィックスが +{n}%",
+    "refino": "精錬 +{n}：アイテムのすべてが +{p}%",
+    "poderes": "鍛冶場の力",
+    "gastas": "使ったカレンシー：{n}",
+    "inicio": "カレンシーを選んでアイテムに使おう。",
+    "pede_afixo": "{moeda}：アイテムのアフィックスをクリック。",
+    "pede_grupo": "{moeda}：力をどこに芽吹かせる？",
+    "prefixo": "プレフィックス",
+    "sufixo": "サフィックス",
+    "cancelar": "キャンセル",
+    "nota": "サイト用の簡易版：レベル80の剣1本、12種のカレンシーのうち8種、在庫は無限。ゲームではハントでドロップし、精錬には鉱山の鉱石を使います。",
+    "msg": {
+      "brotou": "芽吹いた：{afixo}",
+      "destruido": "破壊：{afixo}",
+      "sangue": "新しいティアと値：{afixo}",
+      "icor": "新しい値：{afixo}",
+      "selo": "保護：{afixo}",
+      "reforja": "アイテム全体が再鍛造された。",
+      "brasao": "ティア +1：{afixo}",
+      "abissal": "深淵になった：{afixo}",
+      "abissal_falha": "紋章は失敗して崩れた。何も変わらない。",
+      "cheio": "そのグループに空きスロットがない。",
+      "nada": "対象にできるアフィックスがない。",
+      "um_selo": "保護できるアフィックスは一度に1つだけ。",
+      "um_abissal": "深淵アフィックスはアイテムに1つまで。",
+      "so_valor": "深淵アフィックスはティアが変わらない：イコルを使おう。",
+      "gasta": "封印の保護が消費された。"
+    },
+    "moeda": {
+      "cinza": [
+        "地獄の灰",
+        "選んだグループにアフィックスを1つ追加。"
+      ],
+      "sangue": [
+        "凝縮した血",
+        "アフィックス1つのティア（上下1まで）と値をリロール。"
+      ],
+      "icor": [
+        "沸き立つイコル",
+        "アフィックス1つの値だけを同じティアでリロール。"
+      ],
+      "garra": [
+        "深淵の爪",
+        "ランダムなプレフィックスを1つ削除。"
+      ],
+      "lingua": [
+        "深淵の舌",
+        "ランダムなサフィックスを1つ削除。"
+      ],
+      "selo": [
+        "深淵の封印",
+        "アフィックス1つを、そのグループの次の削除や再鍛造から守る。"
+      ],
+      "essencia": [
+        "深淵のエッセンス",
+        "アイテム全体を再鍛造。保護中のアフィックスは残る。"
+      ],
+      "brasao": [
+        "昇華の紋章",
+        "選んだアフィックスのティアが1上がる。T9なら25%で深淵になる。"
+      ]
+    },
+    "afixo": {
+      "poder": "{v} パワー",
+      "dano_critico": "{v} クリティカルダメージ",
+      "penetracao": "{v} 貫通",
+      "dano_elemental": "{v} 属性ダメージ",
+      "dot": "{v} 継続ダメージ",
+      "add_fogo": "{a}～{b} の火ダメージを追加",
+      "add_trevas": "{a}～{b} の闇ダメージを追加",
+      "poder_fogo": "{v} 火のパワー",
+      "chance_critico": "{v} クリティカル率",
+      "roubo": "{v} ライフスティール",
+      "velocidade": "{v} スピード",
+      "mana": "{v} マナ効率",
+      "c_queimadura": "{v} 火傷中の敵へのダメージ",
+      "c_sangramento": "{v} 出血中の敵へのダメージ",
+      "c_veneno": "{v} 毒状態の敵へのダメージ",
+      "c_imobilizado": "{v} 拘束中の敵へのダメージ"
+    },
+    "bigorna": {
+      "titulo": "金床",
+      "texto": "精錬1段階ごとにアイテムのすべてが +3%。レアリティの安全ラインまではリスクなし。それを超えると、失敗で1段階下がります。",
+      "martelar": "叩く",
+      "seguro": "+{n} まで安全",
+      "chance": "成功率：{p}%",
+      "sem_risco": "リスクなし",
+      "maximo": "精錬上限",
+      "sucesso": "鋼が受け入れた",
+      "falha": "残り火が消えた"
+    }
   },
   "arvore": {
     "titulo": "刻印を刻もう",

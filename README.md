@@ -11,6 +11,8 @@ Site estático de apresentação, em 11 idiomas. Não tem framework nem dependê
 | `site.json` | Lista de idiomas, idioma padrão e URL pública do site. |
 | `gerar.mjs` | Gera `/<idioma>/index.html` e a raiz `index.html`. |
 | `img/` | Arte do jogo (sprites, fundos, pets). |
+| `dados/criaturas.json` | Atributos e habilidades das criaturas. **Gerado** por `importar-do-jogo.mjs`. |
+| `importar-do-jogo.mjs` | Lê o jogo e atualiza `dados/criaturas.json`. |
 | `index.html`, `pt-br/`, `en/`… | **Gerados.** Não edite à mão; faça commit deles. |
 
 A raiz (`/`) manda o visitante para o idioma do navegador (ou o último escolhido no seletor); sem correspondência, vai para o inglês.
@@ -48,6 +50,29 @@ o quadro mostra um placeholder "Em breve" sobre arte do jogo desfocada. Para pô
 Vídeo (`.mp4`/`.webm`) toca mudo e em loop, e pesa bem menos que GIF: prefira para gravações do jogo.
 Quadros com mídia abrem ampliados ao clicar. As legendas ficam em `midia.*` nos textos (as das telas reaproveitam
 nomes já traduzidos, como `refugio.titulo`).
+
+## Forja (seção `#forja`)
+
+Mini Forja Abissal + Bigorna, só no navegador. Os números ficam no bloco `forja` do script em `src/modelo.html`
+e vêm do jogo: afixos da Espada nível 80 (T6 a T9) de `data/equipamentos/afixos/`, espaços, mínimo e qualidade por
+raridade de `data/balance.json > equipamento`, Afixo Abissal (x1,4, 25% no Brasão) e refino (`data/mina.json > refino`:
+seguro por raridade, chance acima dele, +3% por nível). Ícones em `img/forja/` (copiados de `assets/currencies/`).
+Textos na chave `forja` dos JSON. Se o jogo mudar esses números, atualize as tabelas `AF` e `RAR` à mão.
+
+## Ficha das criaturas (modal)
+
+Clicar num card da seção Criaturas abre a ficha: atributos base (antes de raridade, nível e equipamento)
+e as 4 habilidades (Ataque Básico, Passiva, Perseguição, Ultimate, com mana e recarga da Ultimate).
+As setas ‹ › e as do teclado passam para a criatura seguinte da lista filtrada.
+
+- Dados: `dados/criaturas.json`, **gerado** a partir do jogo. Não edite à mão. Quando o balanceamento mudar:
+  `node importar-do-jogo.mjs "C:\Users\goeh\Documents\Helltamed"` e depois `node gerar.mjs`.
+  O script só lê o jogo (`data/characters`, `data/skills`, `data/idiomas/en.json`).
+- Texto das habilidades: pt-br e en usam o texto oficial do jogo. Os outros 9 idiomas usam a tradução do site
+  em `dados/habilidades/<idioma>.json` (formato `[nome, texto, marca]`, 4 por criatura; ainda sem revisão nativa).
+  A `marca` é um resumo do texto em inglês do jogo: se a habilidade mudar no jogo, o `gerar.mjs` avisa
+  quais traduções ficaram desatualizadas. Palavras-chave em MAIÚSCULAS (ou 【】 em zh/ja/ko) ficam destacadas.
+  Rótulos da ficha ficam em `ficha.*` nos textos.
 
 ## Adicionar um idioma
 
