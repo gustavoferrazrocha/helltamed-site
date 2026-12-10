@@ -1,0 +1,3107 @@
+{
+ "_aviso": "GERADO por importar-do-jogo.mjs a partir dos dados do jogo. Nao edite a mao: rode o script de novo. Atributos sao os base, antes de raridade, nivel e equipamento.",
+ "criaturas": {
+  "agua_viva_errante": {
+   "atributos": {
+    "hp_max": 733,
+    "power": 90,
+    "speed": 106,
+    "defense": 48,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 13.5
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Filamento",
+      "12 + 45% de Power de dano de ÁGUA e 2 VENENO. Deixa o alvo FLUTUANDO."
+     ],
+     "en": [
+      "Filament",
+      "12 + 45% of Power as WATER damage and 2 POISON. Leaves the target FLOATING."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Corpo Translúcido",
+      "Inimigos com VENENO têm 25% de chance de errar golpes nela."
+     ],
+     "en": [
+      "Translucent Body",
+      "Enemies with POISON have a 25% chance to miss hits on her."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Abraço Urticante",
+      "Persegue inimigos REPELIDOS: 15 + 50% de Power de dano de ÁGUA e os deixa FLUTUANDO. Se o alvo tiver 3 ou mais VENENO, também SILÊNCIO por 1 ciclo."
+     ],
+     "en": [
+      "Stinging Embrace",
+      "Pursues REPELLED enemies: 15 + 50% of Power as WATER damage and leaves them FLOATING. If the target has 3 or more POISON, also SILENCE for 1 cycle."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Floração Tóxica",
+      "3 VENENO em todos os inimigos. Quem já tinha 5 ou mais VENENO fica com SILÊNCIO por 2 ciclos."
+     ],
+     "en": [
+      "Toxic Bloom",
+      "3 POISON on all enemies. Whoever already had 5 or more POISON is under SILENCE for 2 cycles."
+     ],
+     "mana": 40,
+     "recarga": 3
+    }
+   ]
+  },
+  "aranha_tecela": {
+   "atributos": {
+    "hp_max": 1107,
+    "power": 97,
+    "speed": 105,
+    "defense": 48,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 10.5
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Presa Tóxica",
+      "Aplica 3 acúmulos de VENENO no alvo."
+     ],
+     "en": [
+      "Toxic Fang",
+      "Applies 3 stacks of POISON to the target."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Teia Pestilenta",
+      "O VENENO da Aranha causa 50% a mais de dano em inimigos com MARCA."
+     ],
+     "en": [
+      "Pestilent Web",
+      "The Spider's POISON deals 50% more damage to enemies with MARK."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Teia Ascendente",
+      "Persegue inimigos VOANDO: 15 + 50% de Power de dano de TREVAS e os prende no ar, FLUTUANDO."
+     ],
+     "en": [
+      "Rising Web",
+      "Pursues AIRBORNE enemies: 15 + 50% of Power as DARKNESS damage and holds them in the air, FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Ninho Corrompido",
+      "Aplica 3 acúmulos de VENENO em TODOS os inimigos."
+     ],
+     "en": [
+      "Corrupted Nest",
+      "Applies 3 stacks of POISON to ALL enemies."
+     ],
+     "mana": 40,
+     "recarga": 4
+    }
+   ]
+  },
+  "baiacu_inflavel": {
+   "atributos": {
+    "hp_max": 757,
+    "power": 88,
+    "speed": 104,
+    "defense": 49,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 11.5
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Espinhada",
+      "17 + 63% de Power de dano de ÁGUA e 1 VENENO. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Spike",
+      "17 + 63% of Power as WATER damage and 1 POISON. Leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Inflar",
+      "Quando apanha, 30% de chance de o atacante ganhar 2 VENENO."
+     ],
+     "en": [
+      "Inflate",
+      "When hit, 30% chance for the attacker to gain 2 POISON."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bote Inflado",
+      "Persegue inimigos VOANDO: 21 + 70% de Power de dano de ÁGUA e os deixa REPELIDOS."
+     ],
+     "en": [
+      "Puffed Strike",
+      "Pursues AIRBORNE enemies: 21 + 70% of Power as WATER damage and leaves them REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Estourar",
+      "94 + 238% de Power de dano de ÁGUA em todos os inimigos e 3 VENENO. O Baiacu perde 15% da vida. O alvo principal fica REPELIDO."
+     ],
+     "en": [
+      "Burst",
+      "94 + 238% of Power as WATER damage to all enemies and 3 POISON. The Pufferfish loses 15% of its life. The main target is left REPELLED."
+     ],
+     "mana": 100,
+     "recarga": 5
+    }
+   ]
+  },
+  "beija_flor_fulgurante": {
+   "atributos": {
+    "hp_max": 672,
+    "power": 101,
+    "speed": 127,
+    "defense": 38,
+    "crit_chance": 0.16,
+    "crit_damage": 0.64,
+    "heal_power": 1,
+    "resist_efeitos": 6
+   },
+   "resistencias": {
+    "luz": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Bico Relâmpago",
+      "Uma bicada veloz: 17 + 91% de Power de dano de LUZ, com +20% de chance de CRÍTICO. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Lightning Beak",
+      "A swift peck: 17 + 91% of Power as LIGHT damage, with +20% CRITICAL chance. Leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Cadência Perfeita",
+      "Cada Ataque Básico no mesmo inimigo do Básico anterior soma 1 RITMO (o primeiro num alvo novo já conta). Com 3 RITMOS, o próximo Básico é CRÍTICO garantido e gasta todos. Trocar de alvo recomeça a contagem; usar a Ultimate zera."
+     ],
+     "en": [
+      "Perfect Cadence",
+      "Each Basic Attack on the same enemy as the previous Basic adds 1 RHYTHM (the first on a new target already counts). At 3 RHYTHM, the next Basic is a guaranteed CRITICAL and spends them all. Switching targets restarts the count; using the Ultimate resets it."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Estocada Cintilante",
+      "Persegue inimigos CAÍDOS: 21 + 84% de Power de dano de LUZ e os empurra, REPELIDOS."
+     ],
+     "en": [
+      "Glinting Thrust",
+      "Pursues DOWNED enemies: 21 + 84% of Power as LIGHT damage and pushes them back, REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Hiperatividade Alada",
+      "O Beija-flor libera toda a energia: +60% de Velocidade por 3 ciclos."
+     ],
+     "en": [
+      "Winged Hyperactivity",
+      "The Hummingbird unleashes all its energy: +60% Speed for 3 cycles."
+     ],
+     "mana": 30,
+     "recarga": 3
+    }
+   ]
+  },
+  "bisao_brasado": {
+   "atributos": {
+    "hp_max": 965,
+    "power": 61,
+    "speed": 82,
+    "defense": 158,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1,
+    "resist_efeitos": 1
+   },
+   "resistencias": {
+    "fogo": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Chifrada Fumegante",
+      "18 + 55% de Power de dano de FOGO e QUEIMADURA. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Smoking Horn",
+      "18 + 55% of Power as FIRE damage and BURN. Leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Fornalha Interna",
+      "+3% de Defesa por inimigo com QUEIMADURA (até 4)."
+     ],
+     "en": [
+      "Inner Furnace",
+      "+3% Defense per enemy with BURN (up to 4)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Pisoteio",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de FOGO e os deixa REPELIDOS."
+     ],
+     "en": [
+      "Trample",
+      "Pursues DOWNED enemies: 15 + 50% of Power as FIRE damage and leaves them REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Estouro Rubro",
+      "Atropela a linha inteira do alvo: 47 + 140% de Power de dano de FOGO e QUEIMADURA em todos; quem já queimava fica com EXAUSTÃO. O alvo principal fica REPELIDO."
+     ],
+     "en": [
+      "Crimson Stampede",
+      "Tramples the target's whole row: 47 + 140% of Power as FIRE damage and BURN on all; whoever was already burning gains EXHAUSTION. The main target is left REPELLED."
+     ],
+     "mana": 60,
+     "recarga": 4
+    }
+   ]
+  },
+  "bode_do_farol": {
+   "atributos": {
+    "hp_max": 1288,
+    "power": 75,
+    "speed": 97,
+    "defense": 28,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.71,
+    "resist_efeitos": 91.5
+   },
+   "resistencias": {
+    "luz": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Chifrada Luminosa",
+      "16 + 50% de Power de dano de LUZ, e o aliado com a menor porcentagem de vida ganha um ESCUDO de 5% da própria vida máxima por 2 ciclos. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Luminous Headbutt",
+      "16 + 50% of Power as LIGHT damage, and the ally with the lowest health percentage gains a SHIELD of 5% of their own max health for 2 cycles. Leaves the target AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Guardião do Rebanho",
+      "No começo da batalha, TODOS os aliados (o Bode inclusive) ganham um ESCUDO de 30% da própria vida máxima, que dura até ser consumido."
+     ],
+     "en": [
+      "Herd Guardian",
+      "At the start of battle, ALL allies (the Goat included) gain a SHIELD of 30% of their own max health that lasts until it is used up."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Salto do Penhasco",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de LUZ e os lança do penhasco, VOANDO."
+     ],
+     "en": [
+      "Cliff Leap",
+      "Pursues DOWNED enemies: 15 + 50% of Power as LIGHT damage and hurls them off the cliff, AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Rebanho Protegido",
+      "O Bode ergue a luz do farol: TODOS os aliados ganham um ESCUDO de 21% da própria vida máxima por 2 ciclos."
+     ],
+     "en": [
+      "Sheltered Herd",
+      "The Goat raises the lighthouse beam: ALL allies gain a SHIELD of 21% of their own max health for 2 cycles."
+     ],
+     "mana": 55,
+     "recarga": 6
+    }
+   ]
+  },
+  "camaleao_prismatico": {
+   "atributos": {
+    "hp_max": 712,
+    "power": 103,
+    "speed": 107,
+    "defense": 42,
+    "crit_chance": 0.1,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 6
+   },
+   "resistencias": {
+    "luz": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Rajada Prismática",
+      "Uma esfera de energia: 20 + 98% de Power de dano, dividido igualmente entre FOGO, ÁGUA, TERRA, AR, LUZ e TREVAS (cada parte pesa a vantagem e a resistência do alvo àquele elemento)."
+     ],
+     "en": [
+      "Prismatic Burst",
+      "An energy orb: 20 + 98% of Power as damage, split evenly across FIRE, WATER, EARTH, AIR, LIGHT and DARKNESS (each part weighs the target's advantage and resistance to that element)."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Mosaico Elemental",
+      "Sempre que um aliado acerta um inimigo com um elemento ainda não registrado, o Camaleão guarda aquele elemento como uma COR (até 3 CORES diferentes). Cada COR dá +5% de dano causado. A Ultimate do Camaleão gasta todas as CORES."
+     ],
+     "en": [
+      "Elemental Mosaic",
+      "Whenever an ally hits an enemy with an element not yet recorded, the Chameleon keeps that element as a COLOR (up to 3 different COLORS). Each COLOR grants +5% damage dealt. The Chameleon's Ultimate spends all COLORS."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bote Caleidoscópico",
+      "Persegue inimigos FLUTUANDO: 21 + 84% de Power de dano dividido entre os seis elementos, e o alvo fica CAÍDO."
+     ],
+     "en": [
+      "Kaleidoscope Pounce",
+      "Pursues FLOATING enemies: 21 + 84% of Power as damage split across the six elements, and the target is left DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Cataclismo Prismático",
+      "Todos os elementos numa explosão só: 87 + 245% de Power de dano em TODOS os inimigos, dividido entre os seis elementos, +10% por COR acumulada. Gasta as CORES. O alvo principal fica CAÍDO."
+     ],
+     "en": [
+      "Prismatic Cataclysm",
+      "Every element in a single blast: 87 + 245% of Power as damage to ALL enemies, split across the six elements, +10% per stored COLOR. Spends the COLORS. The main target is left DOWNED."
+     ],
+     "mana": 70,
+     "recarga": 4
+    }
+   ]
+  },
+  "capivara_herbalista": {
+   "atributos": {
+    "hp_max": 1273,
+    "power": 76,
+    "speed": 98,
+    "defense": 42,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.99,
+    "resist_efeitos": 91.5
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Folha Revigorante",
+      "Põe uma FOLHA REVIGORANTE no aliado com menos vida (até 3 por aliado): cada folha cura 1,5% da vida máxima por segundo, por 10 segundos renovados a cada folha nova."
+     ],
+     "en": [
+      "Invigorating Leaf",
+      "Places an INVIGORATING LEAF on the ally with the lowest health (up to 3 per ally): each leaf heals 1.5% of max health per second, for 10 seconds renewed with each new leaf."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Ervas Compartilhadas",
+      "Enquanto a Capivara estiver de pé, todos os suportes do time (ela inclusa) ganham +25% de Poder de Cura."
+     ],
+     "en": [
+      "Shared Herbs",
+      "While the Capybara is standing, all supports on the team (herself included) gain +25% Healing Power."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Raiz Saltitante",
+      "Persegue inimigos CAÍDOS: 21 + 70% de Power de dano de TERRA e os lança para o alto, VOANDO."
+     ],
+     "en": [
+      "Leaping Root",
+      "Pursues DOWNED enemies: 21 + 70% of Power as EARTH damage and launches them up, AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Explosão Natural",
+      "Detona todas as FOLHAS REVIGORANTES do aliado escolhido: cura 210 por folha (210, 420 ou 630)."
+     ],
+     "en": [
+      "Nature Burst",
+      "Detonates all INVIGORATING LEAVES on the chosen ally: heals 210 per leaf (210, 420 or 630)."
+     ],
+     "mana": 30,
+     "recarga": 2
+    }
+   ]
+  },
+  "caranguejo_ermitao": {
+   "atributos": {
+    "hp_max": 912,
+    "power": 60,
+    "speed": 85,
+    "defense": 164,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pinça",
+      "16 + 55% de Power de dano de ÁGUA. Deixa o alvo FLUTUANDO."
+     ],
+     "en": [
+      "Pincer",
+      "16 + 55% of Power as WATER damage. Leaves the target FLOATING."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Concha Trocada",
+      "Começa a batalha com ESCUDO de 20% da vida. Quando o escudo quebra, o atacante fica REPELIDO (abre combo)."
+     ],
+     "en": [
+      "Swapped Shell",
+      "Starts the battle with a SHIELD of 20% of life. When the shield breaks, the attacker is REPELLED (opens a combo)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Garra na Correnteza",
+      "Persegue inimigos VOANDO: 15 + 50% de Power de dano de ÁGUA e os deixa FLUTUANDO."
+     ],
+     "en": [
+      "Claw in the Current",
+      "Pursues AIRBORNE enemies: 15 + 50% of Power as WATER damage and leaves them FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Casa Nova",
+      "Refaz o ESCUDO de 13% da vida e ganha +20% de Defesa por 2 ciclos."
+     ],
+     "en": [
+      "New Home",
+      "Rebuilds the SHIELD of 13% of life and gains +20% Defense for 2 cycles."
+     ],
+     "mana": 25,
+     "recarga": 3
+    }
+   ]
+  },
+  "carneiro_montes": {
+   "atributos": {
+    "hp_max": 923,
+    "power": 61,
+    "speed": 88,
+    "defense": 155,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Cabeçada",
+      "25 + 77% de Power de dano de AR e REPELIDO."
+     ],
+     "en": [
+      "Headbutt",
+      "25 + 77% of Power as AIR damage and REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Lã Grossa",
+      "Cada REPELIDO que o Carneiro aplica dá ESCUDO de 6% da vida (até 3 por ciclo)."
+     ],
+     "en": [
+      "Thick Wool",
+      "Each REPELLED the Ram applies grants a SHIELD of 6% of life (up to 3 per cycle)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Investida Montanhesa",
+      "Persegue inimigos VOANDO: 21 + 70% de Power de dano de AR e os deixa REPELIDOS."
+     ],
+     "en": [
+      "Mountain Charge",
+      "Pursues AIRBORNE enemies: 21 + 70% of Power as AIR damage and leaves them REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Avalanche de Chifres",
+      "O alvo e quem está na linha dele levam 38 + 105% de Power de dano de AR e ficam CAÍDOS."
+     ],
+     "en": [
+      "Horn Avalanche",
+      "The target and everyone in its row take 38 + 105% of Power as AIR damage and are DOWNED."
+     ],
+     "mana": 40,
+     "recarga": 3
+    }
+   ]
+  },
+  "cervo_pactuado": {
+   "atributos": {
+    "hp_max": 759,
+    "power": 97,
+    "speed": 100,
+    "defense": 45,
+    "crit_chance": 0.09,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 8
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Caçada Conjunta",
+      "O Cervo ataca com as galhadas (10 + 40% de Power de dano de TERRA) e, com o LOBO vivo, o Lobo completa com uma mordida no mesmo alvo (12 + 55% de Power). Sem o Lobo, só as galhadas."
+     ],
+     "en": [
+      "Joint Hunt",
+      "The Stag strikes with its antlers (10 + 40% of Power as EARTH damage) and, with the WOLF alive, the Wolf finishes with a bite on the same target (12 + 55% of Power). Without the Wolf, only the antlers."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Pacto da Alcateia",
+      "O Cervo começa a batalha com o LOBO, seu companheiro, na casa à frente dele (ou na livre mais próxima). O Lobo tem Vida própria (50% da Vida máxima do Cervo), não tem turno e ataca junto com o Cervo; como ocupa a casa, protege quem estiver atrás dele na linha. Some quando a Vida dele chega a zero."
+     ],
+     "en": [
+      "Pack Pact",
+      "The Stag starts the battle with the WOLF, its companion, on the cell in front of it (or the nearest free one). The Wolf has its own Health (50% of the Stag's max Health), has no turn and attacks alongside the Stag; since it holds the cell, it protects whoever stands behind it on the row. It vanishes when its Health reaches zero."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bote Coordenado",
+      "Persegue inimigos FLUTUANDO: o Cervo ataca com as galhadas (10 + 35% de Power de dano de TERRA), o LOBO morde se estiver vivo (8 + 35% de Power) e o alvo fica CAÍDO."
+     ],
+     "en": [
+      "Coordinated Pounce",
+      "Pursues FLOATING enemies: the Stag strikes with its antlers (10 + 35% of Power as EARTH damage), the WOLF bites if alive (8 + 35% of Power) and the target is left DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Chamado do Pacto",
+      "Sem o LOBO em campo, invoca o companheiro de novo (Vida cheia) na casa à frente do Cervo, ou na livre mais próxima. Com o Lobo em campo, os dois atacam juntos o inimigo escolhido: 26 + 70% de Power de dano de TERRA do Cervo e mais 26 + 70% do Lobo. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Call of the Pact",
+      "With no WOLF on the field, summons the companion again (full Health) on the cell in front of the Stag, or the nearest free one. With the Wolf on the field, both strike the chosen enemy together: 26 + 70% of Power as EARTH damage from the Stag plus 26 + 70% from the Wolf. Leaves the target DOWNED."
+     ],
+     "mana": 35,
+     "recarga": 2
+    }
+   ]
+  },
+  "coruja_acolita": {
+   "atributos": {
+    "hp_max": 1200,
+    "power": 82,
+    "speed": 110,
+    "defense": 25,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.99,
+    "resist_efeitos": 91.5
+   },
+   "resistencias": {
+    "luz": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pena Restauradora",
+      "Cura o aliado com a menor porcentagem de vida em 35 + 40% do Poder de Cura."
+     ],
+     "en": [
+      "Restoring Feather",
+      "Heals the ally with the lowest health percentage for 35 + 40% of Healing Power."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Sabedoria Ancestral",
+      "Toda terceira cura da Coruja rende 50% a mais."
+     ],
+     "en": [
+      "Ancestral Wisdom",
+      "Every third heal from the Owl is 50% stronger."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Mergulho Celeste",
+      "Persegue inimigos REPELIDOS: 15 + 50% de Power de dano de LUZ e os ergue no ar, VOANDO."
+     ],
+     "en": [
+      "Celestial Dive",
+      "Pursues REPELLED enemies: 15 + 50% of Power as LIGHT damage and lifts them into the air, AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Bênção Lunar",
+      "Remove TODOS os debuffs do aliado escolhido."
+     ],
+     "en": [
+      "Lunar Blessing",
+      "Removes ALL debuffs from the chosen ally."
+     ],
+     "mana": 25,
+     "recarga": 2
+    }
+   ]
+  },
+  "coruja_bibliotecaria": {
+   "atributos": {
+    "hp_max": 1179,
+    "power": 88,
+    "speed": 109,
+    "defense": 24,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.71,
+    "resist_efeitos": 91.5
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Tomar Conhecimento",
+      "14 + 50% de Power de dano de AR e rouba 20 de mana do time inimigo para o seu. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Take Knowledge",
+      "14 + 50% of Power as AIR damage and steals 20 mana from the enemy team for your own. Leaves the target AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Ancestralidade",
+      "O time começa a batalha com +30 de mana."
+     ],
+     "en": [
+      "Ancestry",
+      "The team starts the battle with +30 mana."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bicada",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de AR e os joga para o alto, VOANDO."
+     ],
+     "en": [
+      "Peck",
+      "Pursues DOWNED enemies: 15 + 50% of Power as AIR damage and throws them up, AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Conhecimento Ancestral",
+      "A Ultimate do aliado escolhido fica pronta na hora: zera o tempo de recarga dela (a mana continua sendo necessária)."
+     ],
+     "en": [
+      "Ancestral Knowledge",
+      "The chosen ally's Ultimate is ready at once: its cooldown is reset (mana is still required)."
+     ],
+     "mana": 25,
+     "recarga": 3
+    }
+   ]
+  },
+  "doninha_incendiaria": {
+   "atributos": {
+    "hp_max": 723,
+    "power": 88,
+    "speed": 110,
+    "defense": 48,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 11.5
+   },
+   "resistencias": {
+    "fogo": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Mordida Quente",
+      "20 + 70% de Power de dano de FOGO e QUEIMADURA. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Hot Bite",
+      "20 + 70% of Power as FIRE damage and BURN. Leaves the target AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Fagulha Saltitante",
+      "Quando uma QUEIMADURA da Doninha acaba, ela pula para outro inimigo."
+     ],
+     "en": [
+      "Leaping Spark",
+      "When one of the Weasel's BURNS ends, it jumps to another enemy."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Salto em Brasa",
+      "Persegue inimigos REPELIDOS: 21 + 70% de Power de dano de FOGO e os deixa VOANDO."
+     ],
+     "en": [
+      "Ember Leap",
+      "Pursues REPELLED enemies: 21 + 70% of Power as FIRE damage and leaves them AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Rastro de Brasa",
+      "QUEIMADURA na coluna da frente inimiga; quem já queimava fica IMOBILIZADO por 1 ciclo."
+     ],
+     "en": [
+      "Ember Trail",
+      "BURN on the enemy front column; whoever was already burning is IMMOBILIZED for 1 cycle."
+     ],
+     "mana": 45,
+     "recarga": 4
+    }
+   ]
+  },
+  "dragao_de_komodo": {
+   "atributos": {
+    "hp_max": 935,
+    "power": 63,
+    "speed": 85,
+    "defense": 153,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Mordida Séptica",
+      "16 + 50% de Power de dano de TERRA e 2 VENENO. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Septic Bite",
+      "16 + 50% of Power as EARTH damage and 2 POISON. Leaves the target DOWNED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Saliva Fétida",
+      "Inimigos com VENENO causam 10% menos dano no Komodo."
+     ],
+     "en": [
+      "Fetid Saliva",
+      "Enemies with POISON deal 10% less damage to the Komodo."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bote Rasteiro",
+      "Persegue inimigos FLUTUANDO: 15 + 50% de Power de dano de TERRA e os deixa CAÍDOS."
+     ],
+     "en": [
+      "Low Strike",
+      "Pursues FLOATING enemies: 15 + 50% of Power as EARTH damage and leaves them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Bote Paciente",
+      "84 + 225% de Power de dano de TERRA e 3 VENENO. O Komodo cura 3% da vida máxima por carga de VENENO no alvo. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Patient Strike",
+      "84 + 225% of Power as EARTH damage and 3 POISON. The Komodo heals 3% of max life per POISON charge on the target. Leaves the target DOWNED."
+     ],
+     "mana": 80,
+     "recarga": 5
+    }
+   ]
+  },
+  "escorpiao_necrosante": {
+   "atributos": {
+    "hp_max": 1134,
+    "power": 100,
+    "speed": 106,
+    "defense": 44,
+    "crit_chance": 0.1,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 6
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Ferrão Injetor",
+      "Injeta 2 cargas de VENENO no inimigo, sem dano direto."
+     ],
+     "en": [
+      "Injector Stinger",
+      "Injects 2 POISON stacks into the enemy, with no direct damage."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Toxina Concentrada",
+      "Quando o Escorpião aplica VENENO num inimigo que já está envenenado, entra 1 carga a mais (uma vez por habilidade em cada alvo)."
+     ],
+     "en": [
+      "Concentrated Toxin",
+      "When the Scorpion applies POISON to an enemy that is already poisoned, 1 extra stack goes in (once per ability on each target)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Cauda Perfurante",
+      "Persegue inimigos CAÍDOS: aplica 2 cargas de VENENO e os empurra com a cauda, REPELIDOS."
+     ],
+     "en": [
+      "Piercing Tail",
+      "Pursues DOWNED enemies: applies 2 POISON stacks and shoves them away with the tail, REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Detonação Tóxica",
+      "Detona o VENENO de TODOS os inimigos: cada carga causa agora o dano de um ciclo inteiro de envenenamento (3 segundos) e é consumida. Sem dano direto. O alvo principal fica REPELIDO."
+     ],
+     "en": [
+      "Toxic Detonation",
+      "Detonates the POISON on ALL enemies: each stack deals the damage of a full poison cycle (3 seconds) right now and is consumed. No direct damage. The main target is left REPELLED."
+     ],
+     "mana": 30,
+     "recarga": 2
+    }
+   ]
+  },
+  "esquilo_estoquista": {
+   "atributos": {
+    "hp_max": 1181,
+    "power": 92,
+    "speed": 102,
+    "defense": 24,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.84,
+    "resist_efeitos": 87.5
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Noz Arremessada",
+      "12 + 40% de Power de dano de TERRA; o time ganha 3 de mana. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Thrown Nut",
+      "12 + 40% of Power as EARTH damage; the team gains 3 mana. Leaves the target DOWNED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Despensa",
+      "A mana que passaria do máximo vira NOZES (até 30), que voltam sozinhas quando a mana cai abaixo de 30%."
+     ],
+     "en": [
+      "Pantry",
+      "Mana that would go over the maximum becomes NUTS (up to 30), which return on their own when mana drops below 30%."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Pulo de Galho",
+      "Persegue inimigos REPELIDOS: 15 + 50% de Power de dano de TERRA e os deixa CAÍDOS."
+     ],
+     "en": [
+      "Branch Hop",
+      "Pursues REPELLED enemies: 15 + 50% of Power as EARTH damage and leaves them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Banquete de Inverno",
+      "Gasta as NOZES: cura o time em 2% da vida por NOZ e devolve metade delas em mana."
+     ],
+     "en": [
+      "Winter Feast",
+      "Spends the NUTS: heals the team for 2% of life per NUT and returns half of them as mana."
+     ],
+     "mana": 35,
+     "recarga": 3
+    }
+   ]
+  },
+  "fenix_cinerea": {
+   "atributos": {
+    "hp_max": 713,
+    "power": 113,
+    "speed": 100,
+    "defense": 41,
+    "crit_chance": 0.12,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 12
+   },
+   "resistencias": {
+    "fogo": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pena em Brasa",
+      "14 + 85% de Power de dano de FOGO. A Fênix paga 2% da própria vida máxima, que vira BRASA GUARDADA. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Ember Feather",
+      "14 + 85% of Power as FIRE damage. The Phoenix pays 2% of her max HP, which becomes STORED EMBERS. Leaves the target AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Renascer das Cinzas",
+      "Uma vez por wave, ao cair, a Fênix vira um OVO DE CINZAS na mesma casa: 20% da vida máxima, Defesa dobrada, imune a condições e debuffs. Na 3ª ativação do ovo, ela renasce com 30% da vida e a barra cheia. Se o ovo quebrar, ela cai de vez."
+     ],
+     "en": [
+      "Rise from the Ashes",
+      "Once per wave, when she falls, the Phoenix becomes an ASH EGG in the same cell: 20% of max HP, doubled Defense, immune to conditions and debuffs. On the egg's 3rd activation she is reborn with 30% HP and a full bar. If the egg breaks, she falls for good."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Rasante Bifronte",
+      "Persegue inimigos CAÍDOS e também VOANDO, uma vez cada por combo (pode emendar em si mesma). Contra CAÍDO: 15 + 60% de Power de dano de FOGO e lança o alvo, VOANDO. Contra VOANDO: o mesmo dano e derruba o alvo, CAÍDO."
+     ],
+     "en": [
+      "Two-Faced Swoop",
+      "Pursues DOWNED and also AIRBORNE enemies, once each per combo (can chain into herself). Against DOWNED: 15 + 60% of Power as FIRE damage and launches the target, AIRBORNE. Against AIRBORNE: the same damage and knocks the target down, DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Oitavo Voo",
+      "Escolhe QUALQUER inimigo (fura a linha de frente). A Fênix consome toda a vida acima de 1, que vira BRASA GUARDADA, e causa 132 + 475% de Power + 2,5x a BRASA GUARDADA de dano de FOGO (contra Chefe, a brasa vale metade). Depois fica com 1 de vida e CINZA VIVA por 2 ciclos: não recebe cura nem escudo. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Eighth Flight",
+      "Picks ANY enemy (pierces the front line). The Phoenix consumes all HP above 1, which becomes STORED EMBERS, and deals 132 + 475% of Power + 2.5x the STORED EMBERS as FIRE damage (against a Boss, embers count half). Then she is left at 1 HP with LIVING ASH for 2 cycles: no healing or shield. Leaves the target AIRBORNE."
+     ],
+     "mana": 100,
+     "recarga": 5
+    }
+   ]
+  },
+  "formiga_rainha": {
+   "atributos": {
+    "hp_max": 1041,
+    "power": 56,
+    "speed": 81,
+    "defense": 161,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1,
+    "resist_efeitos": 2
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Ordem da Colônia",
+      "18 + 55% de Power de dano de TREVAS. A cada 3º Ataque Básico, nasce uma OPERÁRIA numa casa vazia, de preferência na Frente de uma linha sem defensor (no máximo 3 vivas). Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Colony Order",
+      "18 + 55% of Power as DARK damage. Every 3rd Basic Attack, a WORKER hatches in an empty cell, preferably in the Front of a row with no defender (at most 3 alive). Leaves the target DOWNED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Colônia",
+      "A Rainha começa cada wave com 2 OPERÁRIAS nas linhas mais expostas. Operária: 25% da vida da Rainha, a Defesa dela, 80% da Velocidade; ataca e persegue sozinha e bloqueia a linha. Quando uma Operária cai, a Rainha recupera 4% da vida máxima."
+     ],
+     "en": [
+      "Colony",
+      "The Queen starts each wave with 2 WORKERS on the most exposed rows. Worker: 25% of the Queen's HP, her Defense, 80% of her Speed; attacks and pursues on its own and blocks the row. When a Worker falls, the Queen recovers 4% of max HP."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Enxame Revolto",
+      "A Rainha persegue inimigos REPELIDOS: 15 + 50% de Power de dano de TREVAS e os derruba, CAÍDOS. Cada OPERÁRIA persegue os CAÍDOS (6 + 25% do Power da Rainha) e os deixa REPELIDOS, uma vez cada por combo."
+     ],
+     "en": [
+      "Roiling Swarm",
+      "The Queen pursues REPELLED enemies: 15 + 50% of Power as DARK damage and knocks them down, DOWNED. Each WORKER pursues the DOWNED (6 + 25% of the Queen's Power) and leaves them REPELLED, once each per combo."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Ponte Viva",
+      "Enche a Colônia até 3 OPERÁRIAS. Por 3 ciclos (PONTE VIVA), todo golpe que um aliado sofreria é dividido em partes iguais entre a Rainha e as Operárias vivas, e a Rainha ganha +30% de Defesa."
+     ],
+     "en": [
+      "Living Bridge",
+      "Fills the Colony up to 3 WORKERS. For 3 cycles (LIVING BRIDGE), every hit an ally would take is split evenly between the Queen and the living Workers, and the Queen gains +30% Defense."
+     ],
+     "mana": 45,
+     "recarga": 4
+    }
+   ]
+  },
+  "galo_pugilista": {
+   "atributos": {
+    "hp_max": 908,
+    "power": 64,
+    "speed": 91,
+    "defense": 144,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Jab Desafiador",
+      "22 + 77% de Power de dano de AR e o Galo ganha 1 acúmulo de FÚRIA. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Taunting Jab",
+      "22 + 77% of Power as AIR damage and the Rooster gains 1 RAGE stack. Leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Sangue de Galo",
+      "Sempre que sofre dano direto de um inimigo, ganha 1 acúmulo de FÚRIA: +5% de Poder e +5% de Defesa por acúmulo, até 5 acúmulos (+25%)."
+     ],
+     "en": [
+      "Rooster Blood",
+      "Whenever he takes direct damage from an enemy, gains 1 RAGE stack: +5% Power and +5% Defense per stack, up to 5 stacks (+25%)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Contra-Golpe",
+      "Persegue inimigos CAÍDOS: 21 + 70% de Power de dano de AR, +10% de dano por acúmulo de FÚRIA, e deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Counterpunch",
+      "Pursues DOWNED enemies: 21 + 70% of Power as AIR damage, +10% damage per RAGE stack, and leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Nocaute!",
+      "Um soco poderoso no inimigo escolhido: 122 + 364% de Power de dano de AR, +20% de dano por acúmulo de FÚRIA (até +100%). Consome toda a FÚRIA. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Knockout!",
+      "A powerful punch on the chosen enemy: 122 + 364% of Power as AIR damage, +20% damage per RAGE stack (up to +100%). Consumes all RAGE. Leaves the target REPELLED."
+     ],
+     "mana": 60,
+     "recarga": 4
+    }
+   ]
+  },
+  "gamba_fedorento": {
+   "atributos": {
+    "hp_max": 733,
+    "power": 89,
+    "speed": 105,
+    "defense": 49,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 11.5
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Nuvem Fétida",
+      "12 + 45% de Power de dano de TREVAS e FEDOR: o alvo tem 10% de chance de errar. Deixa o alvo FLUTUANDO."
+     ],
+     "en": [
+      "Fetid Cloud",
+      "12 + 45% of Power as DARKNESS damage and STENCH: the target has a 10% chance to miss. Leaves the target FLOATING."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Cheiro Persistente",
+      "Inimigo com FEDOR que usar a Ultimate fica com SILÊNCIO por 1 ciclo (uma vez por inimigo)."
+     ],
+     "en": [
+      "Lingering Smell",
+      "An enemy with STENCH who uses their Ultimate is under SILENCE for 1 cycle (once per enemy)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Rabo Fedido",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de TREVAS e os deixa FLUTUANDO."
+     ],
+     "en": [
+      "Stinky Tail",
+      "Pursues DOWNED enemies: 15 + 50% of Power as DARKNESS damage and leaves them FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Bomba de Fedor",
+      "SILÊNCIO por 2 ciclos na coluna da frente inimiga."
+     ],
+     "en": [
+      "Stink Bomb",
+      "SILENCE for 2 cycles on the enemy front column."
+     ],
+     "mana": 40,
+     "recarga": 4
+    }
+   ]
+  },
+  "garca_do_santuario": {
+   "atributos": {
+    "hp_max": 1225,
+    "power": 87,
+    "speed": 101,
+    "defense": 25,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 2.09,
+    "resist_efeitos": 91.5
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Gota de Lótus",
+      "Cura o aliado com a menor vida% em 30 + 40% do Poder de Cura. Dentro do Santuário dela, também limpa 1 debuff."
+     ],
+     "en": [
+      "Lotus Drop",
+      "Heals the ally with the lowest life% for 30 + 40% of Healing Power. Inside her Sanctuary, it also cleanses 1 debuff."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Postura de Uma Perna",
+      "Se não foi golpeada desde a última ativação, a próxima cura rende +25%."
+     ],
+     "en": [
+      "One-Legged Stance",
+      "If she has not been hit since her last activation, her next heal yields +25%."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bicada Serena",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de ÁGUA e os deixa FLUTUANDO."
+     ],
+     "en": [
+      "Serene Peck",
+      "Pursues DOWNED enemies: 15 + 50% of Power as WATER damage and leaves them FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Expansão: Santuário de Lótus",
+      "PLANO. Enquanto durar: ACERTO GARANTIDO para os aliados (golpes não erram e status não passam por Resistência), os aliados regeneram 1% da vida por segundo e os inimigos ficam com −20% de Velocidade. Usar de novo encerra no FLORESCER FINAL (cura o time em 100 + 80% do Poder de Cura e causa 20 + 60% de dano de ÁGUA em todos os inimigos, +10% por ciclo, até +50%; o primeiro inimigo atingido fica FLUTUANDO). Com outro Plano ativo, entra em EMBATE DE PLANOS."
+     ],
+     "en": [
+      "Expansion: Lotus Sanctuary",
+      "PLANE. While it lasts: GUARANTEED HIT for allies (hits never miss and statuses ignore Resistance), allies regenerate 1% of life per second and enemies get −20% Speed. Using it again ends it in the FINAL BLOOM (heals the team for 100 + 80% of Healing Power and deals 20 + 60% WATER damage to all enemies, +10% per cycle, up to +50%; the first enemy hit is left FLOATING). With another Plane active, it enters a CLASH OF PLANES."
+     ],
+     "mana": 45,
+     "recarga": 3
+    }
+   ]
+  },
+  "gaviao_mergulhador": {
+   "atributos": {
+    "hp_max": 608,
+    "power": 125,
+    "speed": 121,
+    "defense": 36,
+    "crit_chance": 0.16,
+    "crit_damage": 0.64,
+    "penetration": 0.04,
+    "heal_power": 1,
+    "resist_efeitos": 6
+   },
+   "resistencias": {},
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Bico Preciso",
+      "Ignora a linha de frente: 10 + 90% de Power de dano de AR e MARCA por 2 ciclos (o alvo recebe 10% de dano extra de qualquer atacante)."
+     ],
+     "en": [
+      "Precise Beak",
+      "Ignores the front line: 10 + 90% of Power as AIR damage and MARK for 2 cycles (the target takes 10% extra damage from any attacker)."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Visão Predatória",
+      "Todo golpe do Gavião causa +25% de dano em inimigos com MARCA."
+     ],
+     "en": [
+      "Predatory Sight",
+      "Every hit from the Hawk deals +25% damage to MARKED enemies."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Rasante Brutal",
+      "Persegue inimigos FLUTUANDO: 15 + 70% de Power de dano de AR e os derruba, CAÍDOS."
+     ],
+     "en": [
+      "Brutal Swoop",
+      "Pursues FLOATING enemies: 15 + 70% of Power as AIR damage and knocks them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Mergulho Mortal",
+      "Mergulha sobre o inimigo escolhido (qualquer um, mesmo atrás da linha de frente): 168 + 615% de Power de dano de AR. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Deadly Dive",
+      "Dives onto the chosen enemy (any of them, even behind the front line): 168 + 615% of Power as AIR damage. Leaves the target DOWNED."
+     ],
+     "mana": 80,
+     "recarga": 5
+    }
+   ]
+  },
+  "golfinho_brincalhao": {
+   "atributos": {
+    "hp_max": 694,
+    "power": 105,
+    "speed": 111,
+    "defense": 41,
+    "crit_chance": 0.1,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 6
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Jato Pressurizado",
+      "Dispara um jato de água em alta pressão: 20 + 98% de Power de dano de ÁGUA."
+     ],
+     "en": [
+      "Pressure Jet",
+      "Fires a high-pressure water jet: 20 + 98% of Power as WATER damage."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Captura e Solta",
+      "O Golfinho causa 40% a mais de dano, mas os golpes dele nunca deixam um inimigo com menos de 1 de Vida: quem derruba é o resto do time."
+     ],
+     "en": [
+      "Catch and Release",
+      "The Dolphin deals 40% more damage, but his hits never leave an enemy below 1 Health: the rest of the team does the finishing."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Salto da Maré",
+      "Persegue inimigos FLUTUANDO: 21 + 84% de Power de dano de ÁGUA e os derruba, CAÍDOS."
+     ],
+     "en": [
+      "Tidal Leap",
+      "Pursues FLOATING enemies: 21 + 84% of Power as WATER damage and knocks them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Plano: Oceano Particular",
+      "Transforma a arena num oceano suspenso. Enquanto o Plano durar, os aliados de ÁGUA ganham +40% de Poder e +15 pontos de ESQUIVA. Usar de novo encerra o Plano numa EXPLOSÃO DO OCEANO (dano em até 4 inimigos; o escolhido fica FLUTUANDO). Com outro Plano ativo, entra em EMBATE DE PLANOS: depois de 3 segundos, fica o do dono com mais vida% e o outro se desfaz sem explosão; o Plano acaba se o Golfinho cair."
+     ],
+     "en": [
+      "Plane: Private Ocean",
+      "Turns the arena into a suspended ocean. While the Plane lasts, WATER allies gain +40% Power and +15 points of DODGE. Using it again ends the Plane in an OCEAN EXPLOSION (damage to up to 4 enemies; the chosen one is FLOATING). With another Plane active, it enters a CLASH OF PLANES: after 3 seconds, the Plane whose owner has more life% stays and the other dissolves without exploding; the Plane ends if the Dolphin falls."
+     ],
+     "mana": 30,
+     "recarga": 3
+    }
+   ]
+  },
+  "gralha_imitadora": {
+   "atributos": {
+    "hp_max": 738,
+    "power": 90,
+    "speed": 107,
+    "defense": 47,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 13.5
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Grasnido Copiado",
+      "14 + 50% de Power de dano de AR. O alvo vira MOLDE (a Gralha guarda até 2; o mais antigo sai). Deixa o alvo FLUTUANDO."
+     ],
+     "en": [
+      "Copied Caw",
+      "14 + 50% of Power as AIR damage. The target becomes a MOLD (the Crow keeps up to 2; the oldest leaves). Leaves the target FLOATING."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Repertório",
+      "No início da batalha, o aliado à frente da Gralha vira MOLDE."
+     ],
+     "en": [
+      "Repertoire",
+      "At the start of battle, the ally in front of the Crow becomes a MOLD."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Mergulho Imitado",
+      "Persegue inimigos VOANDO: 15 + 50% de Power de dano de AR e os deixa FLUTUANDO."
+     ],
+     "en": [
+      "Mimicked Dive",
+      "Pursues AIRBORNE enemies: 15 + 50% of Power as AIR damage and leaves them FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Vestir a Pele",
+      "Por 3 ciclos, a Gralha vira o MOLDE mais recente, aliado ou inimigo: elemento, Básico, Perseguição e Ultimate dele, com 80% do Power dele. A vida e a Defesa continuam as dela. A Ultimate copiada sai uma vez sem custo; depois a Gralha volta ao normal. Não copia Lendário nem Chefe."
+     ],
+     "en": [
+      "Wear the Skin",
+      "For 3 cycles, the Crow becomes the most recent MOLD, ally or enemy: their element, Basic, Pursuit and Ultimate, with 80% of their Power. Life and Defense stay hers. The copied Ultimate goes off once at no cost; then the Crow returns to normal. Cannot copy a Legendary or a Boss."
+     ],
+     "mana": 40,
+     "recarga": 4
+    }
+   ]
+  },
+  "grilo_bardo": {
+   "atributos": {
+    "hp_max": 1207,
+    "power": 82,
+    "speed": 108,
+    "defense": 25,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 2.09,
+    "resist_efeitos": 91.5
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Nota Estridente",
+      "14 + 50% de Power de dano de AR e dá +8% de Velocidade, até o fim da batalha, a um aliado que ainda não recebeu (cada aliado recebe uma vez). Deixa o alvo FLUTUANDO."
+     ],
+     "en": [
+      "Shrill Note",
+      "14 + 50% of Power as AIR damage and gives +8% Speed, until the end of the battle, to an ally who hasn't received it yet (each ally receives it once). Leaves the target FLOATING."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Ritmo Contagiante",
+      "Começa a batalha com RITMO CONTAGIANTE: +30% de Velocidade nos primeiros 3 ciclos."
+     ],
+     "en": [
+      "Contagious Rhythm",
+      "Starts the battle with CONTAGIOUS RHYTHM: +30% Speed for the first 3 cycles."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Salto Harmônico",
+      "Persegue inimigos REPELIDOS: 15 + 50% de Power de dano de AR e os deixa FLUTUANDO."
+     ],
+     "en": [
+      "Harmonic Leap",
+      "Pursues REPELLED enemies: 15 + 50% of Power as AIR damage and leaves them FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Sinfonia do Vendaval",
+      "Todos os aliados ganham +25% de Velocidade por 3 ciclos."
+     ],
+     "en": [
+      "Gale Symphony",
+      "All allies gain +25% Speed for 3 cycles."
+     ],
+     "mana": 25,
+     "recarga": 2
+    }
+   ]
+  },
+  "javali_ferrabras": {
+   "atributos": {
+    "hp_max": 937,
+    "power": 62,
+    "speed": 83,
+    "defense": 158,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Presa Serrilhada",
+      "18 + 60% de Power de dano de TERRA e aplica MARCA por 2 ciclos: o alvo recebe 10% de dano extra de qualquer atacante. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Serrated Tusk",
+      "18 + 60% of Power as EARTH damage and applies MARK for 2 cycles: the target takes 10% extra damage from any attacker. Leaves the target DOWNED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Cabeça Dura",
+      "Cada vez que sofre dano de um ataque inimigo, ganha CABEÇA DURA: +6% de Defesa por acúmulo, até 5 acúmulos (+30%), até o fim da batalha."
+     ],
+     "en": [
+      "Hardheaded",
+      "Every time it takes damage from an enemy attack, gains HARDHEADED: +6% Defense per stack, up to 5 stacks (+30%), until the end of the battle."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Carga Selvagem",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de TERRA e os empurra para trás, REPELIDOS."
+     ],
+     "en": [
+      "Wild Charge",
+      "Pursues DOWNED enemies: 15 + 50% of Power as EARTH damage and pushes them back, REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Estouro de Fúria",
+      "47 + 130% de Power de dano de TERRA no inimigo escolhido e o provoca por 3 ciclos (PROVOCADO): enquanto o Javali estiver de pé, todo golpe de alvo único dele vai no Javali. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Fury Burst",
+      "47 + 130% of Power as EARTH damage to the chosen enemy and taunts it for 3 cycles (TAUNTED): while the Boar is standing, all its single-target hits go to the Boar. Leaves the target DOWNED."
+     ],
+     "mana": 35,
+     "recarga": 3
+    }
+   ]
+  },
+  "lemure_sonambulo": {
+   "atributos": {
+    "hp_max": 1179,
+    "power": 86,
+    "speed": 108,
+    "defense": 24,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.99,
+    "resist_efeitos": 90.5
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Cantiga",
+      "Não causa dano: cura o aliado mais ferido em 25 + 35% do Poder de Cura."
+     ],
+     "en": [
+      "Ditty",
+      "Deals no damage: heals the most wounded ally for 25 + 35% of Healing Power."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Olhos de Lua",
+      "Quando um inimigo começa a conjurar a Ultimate, o time ganha 8 de mana."
+     ],
+     "en": [
+      "Moon Eyes",
+      "When an enemy starts casting their Ultimate, the team gains 8 mana."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Pulo Noturno",
+      "Persegue inimigos VOANDO: 15 + 50% de Power de dano de TREVAS e os deixa CAÍDOS."
+     ],
+     "en": [
+      "Night Leap",
+      "Pursues AIRBORNE enemies: 15 + 50% of Power as DARKNESS damage and leaves them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Sussurro de Ninar",
+      "INTERRUPÇÃO no inimigo escolhido, com conjuração curta. Se ele está conjurando a Ultimate: corta, SILÊNCIO por 2 ciclos, e metade da mana que ele gastou vai para o time do Lêmure. Se não: só 16 + 50% de Power de dano de TREVAS. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Lullaby Whisper",
+      "INTERRUPTION on the chosen enemy, with a short cast. If they are casting their Ultimate: cuts it, SILENCE for 2 cycles, and half the mana they spent goes to the Lemur's team. If not: only 16 + 50% of Power as DARKNESS damage. Leaves the target DOWNED."
+     ],
+     "mana": 35,
+     "recarga": 2
+    }
+   ]
+  },
+  "lince_das_brasas": {
+   "atributos": {
+    "hp_max": 675,
+    "power": 109,
+    "speed": 113,
+    "defense": 40,
+    "crit_chance": 0.12,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 10
+   },
+   "resistencias": {
+    "fogo": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Garra Flamejante",
+      "14 + 80% de Power de dano de FOGO e QUEIMADURA."
+     ],
+     "en": [
+      "Flaming Claw",
+      "14 + 80% of Power as FIRE damage and BURN."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Caçador de Fumaça",
+      "+6% de dano causado por inimigo com QUEIMADURA (até 4)."
+     ],
+     "en": [
+      "Smoke Hunter",
+      "+6% damage dealt per enemy with BURN (up to 4)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bote Felino",
+      "Persegue inimigos FLUTUANDO: 15 + 50% de Power de dano de FOGO e os deixa REPELIDOS."
+     ],
+     "en": [
+      "Feline Pounce",
+      "Pursues FLOATING enemies: 15 + 50% of Power as FIRE damage and leaves them REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Salto Incendiário",
+      "Salta em qualquer inimigo (fura a linha): 45 + 125% de Power de dano de FOGO e QUEIMADURA. Se derrubar, salta mais uma vez no inimigo com menos vida. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Incendiary Leap",
+      "Leaps on any enemy (pierces the line): 45 + 125% of Power as FIRE damage and BURN. If it takes the target down, it leaps once more on the enemy with the least life. Leaves the target REPELLED."
+     ],
+     "mana": 40,
+     "recarga": 3
+    }
+   ]
+  },
+  "louva_a_deus_ceifador": {
+   "atributos": {
+    "hp_max": 633,
+    "power": 121,
+    "speed": 114,
+    "defense": 38,
+    "crit_chance": 0.14,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 12
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Foice Paciente",
+      "12 + 80% de Power de dano de AR. Contra quem está conjurando: +50% de dano."
+     ],
+     "en": [
+      "Patient Scythe",
+      "12 + 80% of Power as AIR damage. Against someone casting: +50% damage."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Olhos Compostos",
+      "Quando um inimigo começa a conjurar uma Ultimate, o Louva-a-Deus ganha +30% de Velocidade até ela sair ou ser cortada."
+     ],
+     "en": [
+      "Compound Eyes",
+      "When an enemy starts casting an Ultimate, the Mantis gains +30% Speed until it goes off or is cut."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bote Dobrado",
+      "Persegue inimigos FLUTUANDO: 15 + 60% de Power de dano de AR e os deixa CAÍDOS."
+     ],
+     "en": [
+      "Folded Strike",
+      "Pursues FLOATING enemies: 15 + 60% of Power as AIR damage and leaves them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Corte Antecipado",
+      "INTERRUPÇÃO em qualquer inimigo (fura a linha), com conjuração curta. Se o alvo está conjurando a Ultimate: corta a conjuração (a mana dele não volta), causa o dobro de dano e SILÊNCIO por 1 ciclo. Se não: só 39 + 125% de Power de dano de AR. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Preemptive Cut",
+      "INTERRUPTION on any enemy (pierces the line), with a short cast. If the target is casting their Ultimate: cuts the cast (their mana is not refunded), deals double damage and SILENCE for 1 cycle. If not: only 39 + 125% of Power as AIR damage. Leaves the target DOWNED."
+     ],
+     "mana": 35,
+     "recarga": 2
+    }
+   ]
+  },
+  "mariposa_noturna": {
+   "atributos": {
+    "hp_max": 1201,
+    "power": 84,
+    "speed": 108,
+    "defense": 24,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.84,
+    "resist_efeitos": 87.5
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pó de Asa",
+      "Cura o aliado mais ferido em 20 + 30% do Poder de Cura e dá +10 de ESQUIVA nele por 1 ciclo."
+     ],
+     "en": [
+      "Wing Dust",
+      "Heals the most wounded ally for 20 + 30% of Healing Power and gives them +10 DODGE for 1 cycle."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Asas Ocelares",
+      "Os aliados ganham +8 de ESQUIVA."
+     ],
+     "en": [
+      "Eyespot Wings",
+      "Allies gain +8 DODGE."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Voo Errático",
+      "Persegue inimigos VOANDO: 15 + 50% de Power de dano de TREVAS e os deixa FLUTUANDO."
+     ],
+     "en": [
+      "Erratic Flight",
+      "Pursues AIRBORNE enemies: 15 + 50% of Power as DARKNESS damage and leaves them FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Pó Sonífero",
+      "SILÊNCIO por 2 ciclos no inimigo mais rápido e +15 de ESQUIVA em todos os aliados por 2 ciclos."
+     ],
+     "en": [
+      "Sleeping Dust",
+      "SILENCE for 2 cycles on the fastest enemy and +15 DODGE on all allies for 2 cycles."
+     ],
+     "mana": 40,
+     "recarga": 4
+    }
+   ]
+  },
+  "morcego_abafador": {
+   "atributos": {
+    "hp_max": 733,
+    "power": 84,
+    "speed": 115,
+    "defense": 48,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 14.5
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Eco Disruptivo",
+      "14 + 50% de Power de dano de AR e reduz a Velocidade do alvo em 10% por 2 ciclos. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Disruptive Echo",
+      "14 + 50% of Power as AIR damage and reduces the target's Speed by 10% for 2 cycles. Leaves the target DOWNED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Frequência Interrompida",
+      "Sempre que um inimigo usa a Ultimate, 30% de chance de deixá-lo com SILÊNCIO por 2 ciclos."
+     ],
+     "en": [
+      "Interrupted Frequency",
+      "Whenever an enemy uses its Ultimate, 30% chance to leave it under SILENCE for 2 cycles."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Rasante Noturno",
+      "Persegue inimigos VOANDO: 15 + 50% de Power de dano de AR e os derruba, CAÍDOS."
+     ],
+     "en": [
+      "Night Swoop",
+      "Pursues AIRBORNE enemies: 15 + 50% of Power as AIR damage and knocks them down, DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Zona de Silêncio",
+      "Emite uma frequência que deixa TODOS os inimigos com SILÊNCIO por 2 ciclos."
+     ],
+     "en": [
+      "Silence Zone",
+      "Emits a frequency that leaves ALL enemies under SILENCE for 2 cycles."
+     ],
+     "mana": 45,
+     "recarga": 6
+    }
+   ]
+  },
+  "ourico_abissal": {
+   "atributos": {
+    "hp_max": 934,
+    "power": 62,
+    "speed": 85,
+    "defense": 154,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1,
+    "resist_efeitos": 2
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Espinho Solto",
+      "16 + 55% de Power de dano de TREVAS e ESPINHO: o próximo golpe do alvo causa 15% a menos. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Loose Spine",
+      "16 + 55% of Power as DARKNESS damage and SPINE: the target's next hit deals 15% less. Leaves the target DOWNED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Couraça Arrepiada",
+      "Abaixo de 50% da vida, recebe 40% menos dano de Ultimates."
+     ],
+     "en": [
+      "Bristling Armor",
+      "Below 50% life, takes 40% less damage from Ultimates."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Rolada Espinhosa",
+      "Persegue inimigos VOANDO: 15 + 50% de Power de dano de TREVAS e os deixa CAÍDOS."
+     ],
+     "en": [
+      "Spiny Roll",
+      "Pursues AIRBORNE enemies: 15 + 50% of Power as DARKNESS damage and leaves them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Bola de Espinhos",
+      "INTERRUPÇÃO no inimigo escolhido, com conjuração curta. Se ele está conjurando a Ultimate: corta a conjuração e SILÊNCIO por 2 ciclos. Se não: só 28 + 70% de Power de dano de TREVAS. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Spine Ball",
+      "INTERRUPTION on the chosen enemy, with a short cast. If they are casting their Ultimate: cuts the cast and SILENCE for 2 cycles. If not: only 28 + 70% of Power as DARKNESS damage. Leaves the target DOWNED."
+     ],
+     "mana": 35,
+     "recarga": 2
+    }
+   ]
+  },
+  "pangolim_inviolavel": {
+   "atributos": {
+    "hp_max": 985,
+    "power": 59,
+    "speed": 83,
+    "defense": 157,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1,
+    "resist_efeitos": 2
+   },
+   "resistencias": {
+    "luz": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Rolo de Escamas",
+      "18 + 55% de Power de dano de LUZ, +8% de dano por ESCAMA. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Scale Roll",
+      "18 + 55% of Power as LIGHT damage, +8% damage per SCALE. Leaves the target AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Escamas Sagradas",
+      "Imune a todos os debuffs (Veneno, Queimadura, Sangramento, Silêncio, Imobilizado, Exaustão, Fardo, Marca, Provocado, Confuso...). Cada debuff bloqueado vira 1 ESCAMA (até 5). Contrapeso: recebe 25% menos cura."
+     ],
+     "en": [
+      "Sacred Scales",
+      "Immune to all debuffs (Poison, Burn, Bleed, Silence, Immobilized, Exhaustion, Burden, Mark, Taunted, Confused...). Each blocked debuff becomes 1 SCALE (up to 5). Trade-off: receives 25% less healing."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Rolamento Celeste",
+      "Persegue inimigos REPELIDOS: 15 + 50% de Power de dano de LUZ e os deixa VOANDO."
+     ],
+     "en": [
+      "Celestial Roll",
+      "Pursues REPELLED enemies: 15 + 50% of Power as LIGHT damage and leaves them AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Muralha de Escamas",
+      "Consome as ESCAMAS. Os aliados da mesma linha ficam imunes a debuffs por 1 ciclo + 1 por ESCAMA (até 3), e o Pangolim ganha ESCUDO de 6% da vida por ESCAMA."
+     ],
+     "en": [
+      "Scale Wall",
+      "Consumes the SCALES. Allies in the same row become immune to debuffs for 1 cycle + 1 per SCALE (up to 3), and the Pangolin gains a SHIELD of 6% of life per SCALE."
+     ],
+     "mana": 35,
+     "recarga": 4
+    }
+   ]
+  },
+  "pavao_ilusionista": {
+   "atributos": {
+    "hp_max": 734,
+    "power": 86,
+    "speed": 107,
+    "defense": 50,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 10.5
+   },
+   "resistencias": {
+    "luz": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pena Espelhada",
+      "31 + 119% de Power de dano de LUZ e cria um REFLEXO numa casa vazia do próprio grid (no máximo 1 da Pena). O Ataque Básico inimigo pode acertar o REFLEXO, que se desfaz sem dano. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Mirrored Feather",
+      "31 + 119% of Power as LIGHT damage and creates a REFLECTION in an empty cell of its own grid (at most 1 from the Feather). Enemy Basic Attacks can hit the REFLECTION, which vanishes without damage. Leaves the target AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Olhos Falsos",
+      "Enquanto o Pavão viver, os REFLEXOS atraem também perseguições e Ultimates de alvo único do inimigo, e não só o Ataque Básico."
+     ],
+     "en": [
+      "False Eyes",
+      "While the Peacock lives, REFLECTIONS also attract enemy pursuits and single-target Ultimates, not just Basic Attacks."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Bicada em Coro",
+      "Persegue inimigos CAÍDOS: 21 + 70% de Power de dano de LUZ e os joga para cima, VOANDO."
+     ],
+     "en": [
+      "Chorus Peck",
+      "Pursues DOWNED enemies: 21 + 70% of Power as LIGHT damage and throws them up, AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Desfile de Espelhos",
+      "Cria 2 REFLEXOS em casas vazias do próprio grid. Eles ficam até receberem um golpe."
+     ],
+     "en": [
+      "Mirror Parade",
+      "Creates 2 REFLECTIONS in empty cells of its own grid. They remain until they take a hit."
+     ],
+     "mana": 25,
+     "recarga": 2
+    }
+   ]
+  },
+  "pinguim_enfermeiro": {
+   "atributos": {
+    "hp_max": 1213,
+    "power": 85,
+    "speed": 105,
+    "defense": 40,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.84,
+    "resist_efeitos": 87.5
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Compressa Gelada",
+      "Cura o aliado mais ferido em 40 + 55% do Poder de Cura."
+     ],
+     "en": [
+      "Cold Compress",
+      "Heals the most wounded ally for 40 + 55% of Healing Power."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Deslizar",
+      "Curar um aliado abaixo de 30% da vida dá ESCUDO de 5% da vida nele."
+     ],
+     "en": [
+      "Slide",
+      "Healing an ally below 30% life gives them a SHIELD of 5% of life."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Barrigada",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de ÁGUA e os deixa VOANDO."
+     ],
+     "en": [
+      "Belly Slide",
+      "Pursues DOWNED enemies: 15 + 50% of Power as WATER damage and leaves them AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Iglu",
+      "ESCUDO de 15% da vida nos aliados da linha do Pinguim por 2 ciclos e limpa a QUEIMADURA deles."
+     ],
+     "en": [
+      "Igloo",
+      "SHIELD of 15% of life on allies in the Penguin's row for 2 cycles and cleanses their BURN."
+     ],
+     "mana": 35,
+     "recarga": 2
+    }
+   ]
+  },
+  "polvo_relojoeiro": {
+   "atributos": {
+    "hp_max": 758,
+    "power": 86,
+    "speed": 97,
+    "defense": 54,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 14.5
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Tique-Taque",
+      "14 + 50% de Power de dano de ÁGUA. O alvo ganha um ECO: 3 segundos depois, o golpe se repete sozinho com 50% do dano. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Tick-Tock",
+      "14 + 50% of Power as WATER damage. The target gets an ECHO: 3 seconds later, the hit repeats on its own for 50% of the damage. Leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Segundo Roubado",
+      "Uma vez por batalha, quando um aliado receberia um golpe fatal, o tempo dele volta 3 segundos: vida, escudo, debuffs e barra de ação voltam ao estado de 3 s atrás."
+     ],
+     "en": [
+      "Stolen Second",
+      "Once per battle, when an ally would take a fatal hit, their time rewinds 3 seconds: HP, shield, debuffs and action bar return to how they were 3 s ago."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Ponteiro Retrógrado",
+      "Persegue inimigos FLUTUANDO: 15 + 50% de Power de dano de ÁGUA e os deixa REPELIDOS. O último aliado que perseguiu neste combo pode perseguir de novo (uma vez por combo)."
+     ],
+     "en": [
+      "Retrograde Hand",
+      "Pursues FLOATING enemies: 15 + 50% of Power as WATER damage and leaves them REPELLED. The last ally who pursued in this combo may pursue again (once per combo)."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Hora Morta",
+      "Para o tempo do time inimigo por 4 segundos (2,5 s contra Chefe): barra de ação, dano contínuo, duração de status, mana e interrupção congelam (TEMPO PARADO). O dano causado neles fica guardado e cai de uma vez, com +20%, quando o tempo volta. Ninguém cai durante a Hora Morta."
+     ],
+     "en": [
+      "Dead Hour",
+      "Stops the enemy team's time for 4 seconds (2.5 s against a Boss): action bar, damage over time, status duration, mana and interruption freeze (TIME STOPPED). Damage dealt to them is stored and lands all at once, +20%, when time resumes. No one falls during the Dead Hour."
+     ],
+     "mana": 60,
+     "recarga": 5
+    }
+   ]
+  },
+  "raposa_nove_planos": {
+   "atributos": {
+    "hp_max": 1143,
+    "power": 94,
+    "speed": 104,
+    "defense": 24,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.99,
+    "resist_efeitos": 91.5
+   },
+   "resistencias": {
+    "luz": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Isca Luminosa",
+      "12 + 45% de Power de dano de LUZ e ISCA por 2 ciclos: o primeiro aliado que golpear o alvo recupera 5% da vida máxima. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Luminous Bait",
+      "12 + 45% of Power as LIGHT damage and BAIT for 2 cycles: the first ally to hit the target recovers 5% of max HP. Leaves the target DOWNED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Tudo Conforme o Plano",
+      "No começo da batalha, a Raposa traça um ESQUEMA de 3 etapas: cada uma é um objetivo (um combo com 2 perseguições, derrubar um inimigo, 3 golpes com vantagem elemental...). Etapa 1: +20 de mana. Etapa 2: ESCUDO de 15% e limpa 1 debuff de cada aliado. Etapa 3: todos os aliados agem na hora e a próxima Ultimate de cada um não custa mana. Depois começa outro Esquema, mais difícil."
+     ],
+     "en": [
+      "All According to Plan",
+      "At the start of battle, the Fox draws up a 3-stage SCHEME: each stage is an objective (a combo with 2 pursuits, defeating an enemy, 3 hits with elemental advantage...). Stage 1: +20 mana. Stage 2: 15% SHIELD and cleanses 1 debuff from each ally. Stage 3: every ally acts at once and each one's next Ultimate costs no mana. Then a new, harder Scheme begins."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Armadilha Prevista",
+      "Persegue inimigos CAÍDOS ou REPELIDOS: 15 + 50% de Power de dano de LUZ e aplica a condição que abre MAIS perseguições dos aliados que ainda não perseguiram neste combo (empate: a do aliado com mais Power)."
+     ],
+     "en": [
+      "Foreseen Trap",
+      "Pursues DOWNED or REPELLED enemies: 15 + 50% of Power as LIGHT damage and applies the condition that opens the MOST pursues for allies who have not pursued yet in this combo (tie: the one of the ally with the most Power)."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Plano Mirabolante",
+      "Cumpre na hora a etapa atual do ESQUEMA, com a recompensa. A próxima etapa sai entre 3 objetivos: o mais provável de dar certo."
+     ],
+     "en": [
+      "Outlandish Plan",
+      "Instantly completes the current SCHEME stage, with its reward. The next stage is picked among 3 objectives: the most likely to succeed."
+     ],
+     "mana": 45,
+     "recarga": 4
+    }
+   ]
+  },
+  "rinoceronte_implacavel": {
+   "atributos": {
+    "hp_max": 978,
+    "power": 58,
+    "speed": 77,
+    "defense": 175,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Corrida com Chifre",
+      "Investe pela linha inteira: 14 + 45% de Power de dano de TERRA em TODOS os inimigos da linha, da frente ao fundo."
+     ],
+     "en": [
+      "Horn Rush",
+      "Charges through the whole row: 14 + 45% of Power as EARTH damage to ALL enemies in the row, front to back."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Pele Impenetrável",
+      "Imune a perseguições: nunca fica CAÍDO, VOANDO, FLUTUANDO nem REPELIDO, então nenhum combo o alcança."
+     ],
+     "en": [
+      "Impenetrable Hide",
+      "Immune to pursuits: never DOWNED, AIRBORNE, FLOATING or REPELLED, so no combo can reach it."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Martelada",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de TERRA e os mantém no chão, CAÍDOS."
+     ],
+     "en": [
+      "Hammer Blow",
+      "Pursues DOWNED enemies: 15 + 50% of Power as EARTH damage and keeps them on the ground, DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Pisão Atordoante",
+      "28 + 70% de Power de dano de TERRA no inimigo escolhido, que fica CAÍDO e IMOBILIZADO por 1 ciclo."
+     ],
+     "en": [
+      "Stunning Stomp",
+      "28 + 70% of Power as EARTH damage to the chosen enemy, which is left DOWNED and IMMOBILIZED for 1 cycle."
+     ],
+     "mana": 25,
+     "recarga": 2
+    }
+   ]
+  },
+  "salamandra_incendiaria": {
+   "atributos": {
+    "hp_max": 622,
+    "power": 125,
+    "speed": 113,
+    "defense": 38,
+    "crit_chance": 0.14,
+    "crit_damage": 0.64,
+    "penetration": 0.04,
+    "heal_power": 1,
+    "resist_efeitos": 6
+   },
+   "resistencias": {},
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Língua Flamejante",
+      "Uma lambida de fogo: 10 + 90% de Power de dano de FOGO e QUEIMADURA."
+     ],
+     "en": [
+      "Flaming Tongue",
+      "A lash of fire: 10 + 90% of Power as FIRE damage and BURN."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Sangue Vulcânico",
+      "Todo golpe da Salamandra causa +25% de dano em inimigos com QUEIMADURA."
+     ],
+     "en": [
+      "Volcanic Blood",
+      "Every hit from the Salamander deals +25% damage to BURNING enemies."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Salto de Brasa",
+      "Persegue inimigos CAÍDOS: 15 + 70% de Power de dano de FOGO e os afasta num salto, REPELIDOS."
+     ],
+     "en": [
+      "Ember Leap",
+      "Pursues DOWNED enemies: 15 + 70% of Power as FIRE damage and leaps them away, REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Erupção Ardente",
+      "O chão explode sob TODOS os inimigos: 119 + 330% de Power de dano de FOGO e QUEIMADURA. O alvo principal fica REPELIDO."
+     ],
+     "en": [
+      "Burning Eruption",
+      "The ground erupts under ALL enemies: 119 + 330% of Power as FIRE damage and BURN. The main target is left REPELLED."
+     ],
+     "mana": 80,
+     "recarga": 5
+    }
+   ]
+  },
+  "sapo_pestilento": {
+   "atributos": {
+    "hp_max": 766,
+    "power": 89,
+    "speed": 97,
+    "defense": 51,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 14.5
+   },
+   "resistencias": {
+    "trevas": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Língua Pegajosa",
+      "20 + 70% de Power de dano de TREVAS e 2 MOSCAS."
+     ],
+     "en": [
+      "Sticky Tongue",
+      "20 + 70% of Power as DARKNESS damage and 2 FLIES."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Praga Crescente",
+      "MOSCAS nos inimigos: com 1, nada a mais. Com 2 a 4, o alvo fica com −15% de Defesa. Com 5, também fica com EXAUSTÃO."
+     ],
+     "en": [
+      "Growing Plague",
+      "FLIES on enemies: with 1, nothing extra. With 2 to 4, the target gets −15% Defense. With 5, it also gains EXHAUSTION."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Salto Pestilento",
+      "Persegue inimigos CAÍDOS: 21 + 70% de Power de dano de TREVAS e os deixa VOANDO. Também 1 MOSCA."
+     ],
+     "en": [
+      "Pestilent Leap",
+      "Pursues DOWNED enemies: 21 + 70% of Power as DARKNESS damage and leaves them AIRBORNE. Also 1 FLY."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Devorar o Enxame",
+      "Consome as MOSCAS do alvo: 31 + 40% de Power de dano de TREVAS por MOSCA (até 5). Só pode ser usada com MOSCA em algum inimigo; mira o inimigo com mais MOSCAS. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Devour the Swarm",
+      "Consumes the target's FLIES: 31 + 40% of Power as DARKNESS damage per FLY (up to 5). Can only be used with a FLY on some enemy; targets the enemy with the most FLIES. Leaves the target AIRBORNE."
+     ],
+     "mana": 35,
+     "recarga": 2
+    }
+   ]
+  },
+  "tartaruga_guardia": {
+   "atributos": {
+    "hp_max": 930,
+    "power": 57,
+    "speed": 84,
+    "defense": 173,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1,
+    "resist_efeitos": 4
+   },
+   "resistencias": {
+    "agua": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pancada de Casco",
+      "14 + 60% de Power de dano de ÁGUA e arremessa o alvo para o alto: VOANDO."
+     ],
+     "en": [
+      "Shell Bash",
+      "14 + 60% of Power as WATER damage and tosses the target up: AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Sob Meu Casco",
+      "Sempre que um aliado sofre um golpe direto, a Tartaruga toma para si 20% desse dano."
+     ],
+     "en": [
+      "Under My Shell",
+      "Whenever an ally takes a direct hit, the Turtle takes 20% of that damage for itself."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Investida Blindada",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de ÁGUA e os empurra para trás, REPELIDOS."
+     ],
+     "en": [
+      "Armored Charge",
+      "Pursues DOWNED enemies: 15 + 50% of Power as WATER damage and pushes them back, REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Abrigo Ancestral",
+      "Recolhe-se no casco por 2 ciclos (ABRIGO ANCESTRAL): Defesa dobrada (+100%) e cura 2% da vida máxima por segundo."
+     ],
+     "en": [
+      "Ancestral Shelter",
+      "Withdraws into its shell for 2 cycles (ANCESTRAL SHELTER): Defense doubled (+100%) and heals 2% of max health per second."
+     ],
+     "mana": 25,
+     "recarga": 3
+    }
+   ]
+  },
+  "tatu_escudeiro": {
+   "atributos": {
+    "hp_max": 960,
+    "power": 55,
+    "speed": 84,
+    "defense": 170,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "heal_power": 1
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pancada de Casco",
+      "18 + 60% de Power de dano de TERRA, e o Tatu ganha um ESCUDO de 6% da própria vida por 2 ciclos. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Shell Bash",
+      "18 + 60% of Power as EARTH damage, and the Armadillo gains a SHIELD worth 6% of its own health for 2 cycles. Leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Casco Reforçado",
+      "Enquanto estiver acima de 50% da vida, a Defesa do Tatu dobra (+100%)."
+     ],
+     "en": [
+      "Reinforced Shell",
+      "While above 50% health, the Armadillo's Defense doubles (+100%)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Investida Rochosa",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de TERRA e os empurra para trás, REPELIDOS."
+     ],
+     "en": [
+      "Rocky Charge",
+      "Pursues DOWNED enemies: 15 + 50% of Power as EARTH damage and pushes them back, REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Provocação de Toca",
+      "Provoca TODOS os inimigos por 2 ciclos (PROVOCADO): enquanto o Tatu estiver de pé, todo golpe de alvo único deles vai nele."
+     ],
+     "en": [
+      "Burrow Taunt",
+      "Taunts ALL enemies for 2 cycles (TAUNTED): while the Armadillo is standing, all their single-target hits go to it."
+     ],
+     "mana": 30,
+     "recarga": 2
+    }
+   ]
+  },
+  "texugo_do_mel": {
+   "atributos": {
+    "hp_max": 698,
+    "power": 105,
+    "speed": 108,
+    "defense": 41,
+    "crit_chance": 0.12,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 10
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Garra Escavadora",
+      "16 + 75% de Power de dano de TERRA."
+     ],
+     "en": [
+      "Digging Claw",
+      "16 + 75% of Power as EARTH damage."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Teimoso",
+      "+5% de dano causado por debuff no Texugo (até 5)."
+     ],
+     "en": [
+      "Stubborn",
+      "+5% damage dealt per debuff on the Badger (up to 5)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Escavada",
+      "Persegue inimigos REPELIDOS: 15 + 50% de Power de dano de TERRA e os deixa CAÍDOS."
+     ],
+     "en": [
+      "Dig",
+      "Pursues REPELLED enemies: 15 + 50% of Power as EARTH damage and leaves them DOWNED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Fúria Destemida",
+      "Limpa todos os debuffs do Texugo e causa 61 + 185% de Power de dano de TERRA, +20% por debuff limpo. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Fearless Fury",
+      "Cleanses all of the Badger's debuffs and deals 61 + 185% of Power as EARTH damage, +20% per debuff cleansed. Leaves the target DOWNED."
+     ],
+     "mana": 50,
+     "recarga": 4
+    }
+   ]
+  },
+  "toupeira_escavadora": {
+   "atributos": {
+    "hp_max": 734,
+    "power": 86,
+    "speed": 98,
+    "defense": 55,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 10.5
+   },
+   "resistencias": {
+    "terra": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Pá de Emboscada",
+      "22 + 77% de Power de dano de TERRA e empurra o alvo para uma casa vizinha vazia, de preferência em outra coluna. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Ambush Shovel",
+      "22 + 77% of Power as EARTH damage and pushes the target to an empty neighboring cell, preferably in another column. Leaves the target AIRBORNE."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Solo Instável",
+      "Inimigos tirados de casa pelas habilidades da Toupeira perdem o bônus de coluna até o fim da batalha."
+     ],
+     "en": [
+      "Unstable Ground",
+      "Enemies moved out of their cells by the Mole's abilities lose their column bonus until the end of the battle."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Emergência Subterrânea",
+      "Persegue inimigos CAÍDOS: 21 + 70% de Power de dano de TERRA e os joga para cima, VOANDO."
+     ],
+     "en": [
+      "Underground Emergence",
+      "Pursues DOWNED enemies: 21 + 70% of Power as EARTH damage and throws them up, AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Revirar o Tabuleiro",
+      "42 + 126% de Power de dano de TERRA no inimigo escolhido, que troca de casa com o aliado dele mais ao fundo (se ele já for o mais ao fundo, com o mais à frente). Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Flip the Board",
+      "42 + 126% of Power as EARTH damage to the chosen enemy, which swaps cells with its rearmost ally (if it is already the rearmost, with the frontmost). Leaves the target AIRBORNE."
+     ],
+     "mana": 25,
+     "recarga": 2
+    }
+   ]
+  },
+  "tubarao_abissal": {
+   "atributos": {
+    "hp_max": 699,
+    "power": 113,
+    "speed": 103,
+    "defense": 40,
+    "crit_chance": 0.12,
+    "crit_damage": 0.64,
+    "penetration": 0.03,
+    "heal_power": 1,
+    "resist_efeitos": 6,
+    "lifesteal": 0.12
+   },
+   "resistencias": {},
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Mordida Profunda",
+      "Uma mordida funda: 10 + 90% de Power de dano de ÁGUA e SANGRAMENTO."
+     ],
+     "en": [
+      "Deep Bite",
+      "A deep bite: 10 + 90% of Power as WATER damage and BLEED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Faro de Sangue",
+      "Todo golpe do Tubarão causa +25% de dano em inimigos com SANGRAMENTO."
+     ],
+     "en": [
+      "Scent of Blood",
+      "Every hit from the Shark deals +25% damage to BLEEDING enemies."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Mordida Ascendente",
+      "Persegue inimigos CAÍDOS: 15 + 70% de Power de dano de ÁGUA e os arremessa para cima, VOANDO."
+     ],
+     "en": [
+      "Rising Bite",
+      "Pursues DOWNED enemies: 15 + 70% of Power as WATER damage and hurls them upward, AIRBORNE."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Frenesi Abissal",
+      "Três mordidas no inimigo escolhido, cada uma com 36 + 105% de Power de dano de ÁGUA. Se ele estiver com SANGRAMENTO, todo o dano que o SANGRAMENTO ainda causaria sai de uma vez, e o SANGRAMENTO acaba. Deixa o alvo VOANDO."
+     ],
+     "en": [
+      "Abyssal Frenzy",
+      "Three bites on the chosen enemy, each dealing 36 + 105% of Power as WATER damage. If they are BLEEDING, all the damage the BLEED would still deal lands at once, and the BLEED ends. Leaves the target AIRBORNE."
+     ],
+     "mana": 60,
+     "recarga": 4
+    }
+   ]
+  },
+  "vaca_cozinheira": {
+   "atributos": {
+    "hp_max": 782,
+    "power": 82,
+    "speed": 98,
+    "defense": 54,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.8,
+    "heal_power": 1,
+    "resist_efeitos": 10.5
+   },
+   "resistencias": {
+    "fogo": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Nova Fornada",
+      "Lança PÃES DE QUEIJO em 3 aliados diferentes, de sabor sorteado: +10% de dano da Ultimate, do Ataque Básico ou das perseguições, até o fim da batalha (acumula)."
+     ],
+     "en": [
+      "Fresh Batch",
+      "Throws CHEESE BREADS at 3 different allies, of random flavor: +10% Ultimate, Basic Attack or pursuit damage, until the end of the battle (stacks)."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Leite Fervente",
+      "Antes de cada ação da Vaca, um inimigo aleatório leva QUEIMADURA."
+     ],
+     "en": [
+      "Boiling Milk",
+      "Before each of the Cow's actions, a random enemy gets BURN."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Panelada",
+      "Persegue inimigos CAÍDOS: 21 + 70% de Power de dano de FOGO e os joga no ar, FLUTUANDO."
+     ],
+     "en": [
+      "Pan Smack",
+      "Pursues DOWNED enemies: 21 + 70% of Power as FIRE damage and tosses them into the air, FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Panela de Pressão",
+      "Explosão de vapor no inimigo escolhido: 49 + 140% de Power de dano de FOGO, tira 40% da barra de ação dele e reduz sua Velocidade em 20% por 2 ciclos. Deixa o alvo CAÍDO."
+     ],
+     "en": [
+      "Pressure Cooker",
+      "Steam blast on the chosen enemy: 49 + 140% of Power as FIRE damage, removes 40% of its action bar and reduces its Speed by 20% for 2 cycles. Leaves the target DOWNED."
+     ],
+     "mana": 30,
+     "recarga": 2
+    }
+   ]
+  },
+  "vaga_lume_lanterneiro": {
+   "atributos": {
+    "hp_max": 1175,
+    "power": 91,
+    "speed": 104,
+    "defense": 24,
+    "crit_chance": 0.05,
+    "crit_damage": 0.5,
+    "penetration": 0.4,
+    "heal_power": 1.91,
+    "resist_efeitos": 89.5
+   },
+   "resistencias": {
+    "fogo": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Faísca Gentil",
+      "10 + 40% de Power de dano de FOGO e QUEIMADURA. O aliado com menos vida recupera 15 + 20% do Poder de Cura. Deixa o alvo REPELIDO."
+     ],
+     "en": [
+      "Gentle Spark",
+      "10 + 40% of Power as FIRE damage and BURN. The ally with the least life recovers 15 + 20% of Healing Power. Leaves the target REPELLED."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Luz Que Aquece",
+      "+5% de cura para o time por inimigo com QUEIMADURA (até 4)."
+     ],
+     "en": [
+      "Warming Light",
+      "+5% team healing per enemy with BURN (up to 4)."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Voo Rasante",
+      "Persegue inimigos FLUTUANDO: 15 + 50% de Power de dano de FOGO e os deixa REPELIDOS."
+     ],
+     "en": [
+      "Skimming Flight",
+      "Pursues FLOATING enemies: 15 + 50% of Power as FIRE damage and leaves them REPELLED."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Noite de Lanternas",
+      "Consome a QUEIMADURA de cada inimigo; cada uma cura todos os aliados em 112 + 85% do Poder de Cura."
+     ],
+     "en": [
+      "Night of Lanterns",
+      "Consumes each enemy's BURN; each one heals all allies for 112 + 85% of Healing Power."
+     ],
+     "mana": 80,
+     "recarga": 5
+    }
+   ]
+  },
+  "vespa_assassina": {
+   "atributos": {
+    "hp_max": 666,
+    "power": 108,
+    "speed": 118,
+    "defense": 39,
+    "crit_chance": 0.12,
+    "crit_damage": 0.57,
+    "heal_power": 1,
+    "resist_efeitos": 10
+   },
+   "resistencias": {
+    "ar": 15
+   },
+   "habilidades": [
+    {
+     "slot": "ataque_basico",
+     "pt": [
+      "Ferrão",
+      "12 + 80% de Power de dano de AR e 1 VENENO."
+     ],
+     "en": [
+      "Stinger",
+      "12 + 80% of Power as AIR damage and 1 POISON."
+     ]
+    },
+    {
+     "slot": "passiva",
+     "pt": [
+      "Ferrão Duplo",
+      "Todo golpe crítico aplica +2 VENENO."
+     ],
+     "en": [
+      "Double Stinger",
+      "Every critical hit applies +2 POISON."
+     ]
+    },
+    {
+     "slot": "perseguicao",
+     "pt": [
+      "Ferroada Rasante",
+      "Persegue inimigos CAÍDOS: 15 + 50% de Power de dano de AR e os deixa FLUTUANDO."
+     ],
+     "en": [
+      "Skimming Sting",
+      "Pursues DOWNED enemies: 15 + 50% of Power as AIR damage and leaves them FLOATING."
+     ]
+    },
+    {
+     "slot": "ativa",
+     "pt": [
+      "Enxame Furioso",
+      "4 ferroadas em inimigos aleatórios, cada uma com 12 + 35% de Power de dano de AR e 1 VENENO. O alvo principal fica FLUTUANDO."
+     ],
+     "en": [
+      "Furious Swarm",
+      "4 stings on random enemies, each for 12 + 35% of Power as AIR damage and 1 POISON. The main target is left FLOATING."
+     ],
+     "mana": 30,
+     "recarga": 2
+    }
+   ]
+  }
+ }
+}

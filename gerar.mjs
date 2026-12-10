@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
 
 const RAIZ = path.dirname(fileURLToPath(import.meta.url));
 const ler = (p) => fs.readFileSync(path.join(RAIZ, p), "utf8");
@@ -80,11 +81,35 @@ function redes(j) {
   return `<div class="redes"><p id="redes-titulo">${esc(j.rodape.redes)}</p><ul aria-labelledby="redes-titulo">${itens.join("")}</ul></div>`;
 }
 
+// ---------- fichas das criaturas (dados/criaturas.json, gerado por importar-do-jogo.mjs) ----------
+// pt-br e en usam o texto oficial do jogo. Os outros idiomas usam dados/habilidades/<codigo>.json, traduzido
+// a partir do ingles; cada item guarda uma marca do ingles de origem para avisar quando o jogo mudar o texto.
+const FICHAS = JSON.parse(ler("dados/criaturas.json")).criaturas;
+const marca = (en) => createHash("sha1").update(`${en[0]}\n${en[1]}`).digest("hex").slice(0, 8);
+const traducoes = {};
+for (const { codigo } of idiomas) {
+  if (codigo === "pt-br" || codigo === "en") continue;
+  const arq = `dados/habilidades/${codigo}.json`;
+  if (!fs.existsSync(path.join(RAIZ, arq))) { console.error(`[${codigo}] falta ${arq}`); erros++; continue; }
+  const tr = JSON.parse(ler(arq)).criaturas;
+  for (const [id, c] of Object.entries(FICHAS)) c.habilidades.forEach((h, i) => {
+    const t = tr[id]?.[i];
+    if (!t?.[0]?.trim() || !t?.[1]?.trim()) { console.error(`[${codigo}] falta habilidade ${id} #${i + 1}`); erros++; }
+    else if (t[2] !== marca(h.en)) console.warn(`[${codigo}] habilidade desatualizada (o jogo mudou o texto): ${id} #${i + 1} ${h.en[0]}`);
+  });
+  traducoes[codigo] = tr;
+}
+if (erros) { console.error(`\n${erros} problema(s). Nada foi gerado.`); process.exit(1); }
+const fichas = (codigo) => Object.fromEntries(Object.entries(FICHAS).map(([id, c]) => [id, {
+  a: c.atributos, r: c.resistencias,
+  h: c.habilidades.map((h, i) => [...(codigo === "pt-br" ? h.pt : codigo === "en" ? h.en : traducoes[codigo][id][i].slice(0, 2)), h.mana ?? null, h.recarga ?? null]),
+}]));
+
 const modelo = ler("src/modelo.html");
 function pagina({ codigo, j }) {
   const lang = j._idioma.html_lang;
   const lista = idiomas.map((o) => `<li><a href="../${o.codigo}/" hreflang="${o.j._idioma.html_lang}" lang="${o.j._idioma.html_lang}" data-codigo="${o.codigo}"${o.codigo === codigo ? ' aria-current="page"' : ""}>${esc(o.j._idioma.nome)}</a></li>`).join("");
-  const dados = JSON.stringify({ el: j.el, raridade: j.raridade, papel: j.papel, criatura: j.criatura, pet: j.pet, circulos: j.lista_circulos, ui: j.ui }).replace(/</g, "\\u003c");
+  const dados = JSON.stringify({ el: j.el, raridade: j.raridade, papel: j.papel, criatura: j.criatura, pet: j.pet, circulos: j.lista_circulos, ui: j.ui, ficha: j.ficha, fichas: fichas(codigo) }).replace(/</g, "\\u003c");
   const especiais = {
     raiz: "../",
     // og:image e twitter:image precisam de endereço absoluto; sem "url" no site.json, caem para relativo
