@@ -135,5 +135,110 @@
     "glutinho": "Glutinho", "verme_de_lama": "Verme de Lama", "moedinha_mordedora": "Moedinha Mordedora", "bau_faminto": "Baú Faminto",
     "bolha_do_estige": "Bolha do Estige", "diabrete_ranzinza": "Diabrete Ranzinza", "vela_herege": "Vela Herege", "fogo_fatuo": "Fogo-Fátuo de Dis",
     "sanguessuga_rubra": "Sanguessuga Rubra", "chifrinho": "Chifrinho", "mascara_trapaceira": "Máscara Trapaceira", "lagrima_congelada": "Lágrima Congelada"
+  },
+  "forja": {
+    "titulo": "Forja Abissal",
+    "texto": "Experimente o crafting do jogo numa Espada nível 80. Cada currency faz uma coisa só: adicionar, rerolar, remover, proteger ou subir tier. Nenhuma muda a raridade.",
+    "item": "Espada",
+    "slot": "Mão Principal",
+    "nivel": "Nv. {n}",
+    "rotulo_raridade": "Raridade do drop",
+    "novo": "Novo drop",
+    "prefixos": "Prefixos",
+    "sufixos": "Sufixos",
+    "livre": "Espaço livre",
+    "abissal": "ABISSAL",
+    "protegido": "PROTEGIDO",
+    "qualidade": "{raridade}: todo afixo vale +{n}%",
+    "refino": "Refino +{n}: tudo no item vale +{p}%",
+    "poderes": "Poderes da forja",
+    "gastas": "Currencies gastas: {n}",
+    "inicio": "Escolha uma currency e use no item.",
+    "pede_afixo": "{moeda}: clique num afixo do item.",
+    "pede_grupo": "{moeda}: onde o poder brota?",
+    "prefixo": "Prefixo",
+    "sufixo": "Sufixo",
+    "cancelar": "Cancelar",
+    "nota": "Versão simplificada para o site: uma Espada nível 80, 8 das 12 currencies e estoque infinito. No jogo elas caem nas hunts, e o refino gasta minério da Mina.",
+    "msg": {
+      "brotou": "Brotou: {afixo}",
+      "destruido": "Destruído: {afixo}",
+      "sangue": "Novo tier e valor: {afixo}",
+      "icor": "Novo valor: {afixo}",
+      "selo": "Protegido: {afixo}",
+      "reforja": "O item inteiro foi reforjado.",
+      "brasao": "Subiu 1 tier: {afixo}",
+      "abissal": "Virou ABISSAL: {afixo}",
+      "abissal_falha": "O Brasão falhou e se desfez. Nada mudou.",
+      "cheio": "Não há espaço livre nesse grupo.",
+      "nada": "Nenhum afixo pode ser alvo disso.",
+      "um_selo": "Só um afixo protegido por vez.",
+      "um_abissal": "Só cabe 1 Afixo Abissal por item.",
+      "so_valor": "O Afixo Abissal não muda de tier: use o Ícor.",
+      "gasta": "A proteção do Selo foi gasta."
+    },
+    "moeda": {
+      "cinza": [
+        "Cinza Infernal",
+        "Adiciona 1 afixo no grupo que você escolher."
+      ],
+      "sangue": [
+        "Sangue Condensado",
+        "Sorteia de novo o tier (até 1 acima ou abaixo) e o valor de 1 afixo."
+      ],
+      "icor": [
+        "Ícor Fervente",
+        "Sorteia de novo só o valor de 1 afixo, no mesmo tier."
+      ],
+      "garra": [
+        "Garra Abissal",
+        "Remove 1 prefixo aleatório."
+      ],
+      "lingua": [
+        "Língua Abissal",
+        "Remove 1 sufixo aleatório."
+      ],
+      "selo": [
+        "Selo Abissal",
+        "Protege 1 afixo da próxima remoção ou reforja do grupo dele."
+      ],
+      "essencia": [
+        "Essência Abissal",
+        "Reforja o item inteiro. O afixo protegido fica."
+      ],
+      "brasao": [
+        "Brasão da Ascensão",
+        "O afixo escolhido sobe 1 tier. No T9, 25% de chance de virar Abissal."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} Poder",
+      "dano_critico": "{v} Dano Crítico",
+      "penetracao": "{v} Penetração",
+      "dano_elemental": "{v} Dano Elemental",
+      "dot": "{v} Dano ao Longo do Tempo",
+      "add_fogo": "Adiciona {a} a {b} de Dano de Fogo",
+      "add_trevas": "Adiciona {a} a {b} de Dano de Trevas",
+      "poder_fogo": "{v} Poder de Fogo",
+      "chance_critico": "{v} Chance de Crítico",
+      "roubo": "{v} Roubo de Vida",
+      "velocidade": "{v} Velocidade",
+      "mana": "{v} Eficiência de Mana",
+      "c_queimadura": "{v} Dano contra Queimadura",
+      "c_sangramento": "{v} Dano contra Sangramento",
+      "c_veneno": "{v} Dano contra Veneno",
+      "c_imobilizado": "{v} Dano contra Imobilizado"
+    },
+    "bigorna": {
+      "titulo": "Bigorna",
+      "texto": "Cada nível de refino soma +3% em tudo no item. Até o seguro da raridade não há risco; acima dele, a falha derruba 1 nível.",
+      "martelar": "Martelar",
+      "seguro": "Seguro até +{n}",
+      "chance": "Chance de sucesso: {p}%",
+      "sem_risco": "Sem risco",
+      "maximo": "Refino máximo",
+      "sucesso": "O AÇO ACEITOU",
+      "falha": "A BRASA APAGOU"
+    }
   }
 }

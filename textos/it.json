@@ -135,5 +135,110 @@
     "glutinho": "Golosino", "verme_de_lama": "Verme di Fango", "moedinha_mordedora": "Monetina Mordace", "bau_faminto": "Baule Affamato",
     "bolha_do_estige": "Bolla dello Stige", "diabrete_ranzinza": "Diavoletto Brontolone", "vela_herege": "Candela Eretica", "fogo_fatuo": "Fuoco Fatuo di Dite",
     "sanguessuga_rubra": "Sanguisuga Rossa", "chifrinho": "Cornino", "mascara_trapaceira": "Maschera Imbrogliona", "lagrima_congelada": "Lacrima Gelata"
+  },
+  "forja": {
+    "titulo": "Forgia Abissale",
+    "texto": "Prova il crafting del gioco su una Spada di livello 80. Ogni valuta fa una cosa sola: aggiungere, ritirare, rimuovere, proteggere o salire di tier. Nessuna cambia la rarità.",
+    "item": "Spada",
+    "slot": "Mano principale",
+    "nivel": "Liv. {n}",
+    "rotulo_raridade": "Rarità del bottino",
+    "novo": "Nuovo bottino",
+    "prefixos": "Prefissi",
+    "sufixos": "Suffissi",
+    "livre": "Spazio libero",
+    "abissal": "ABISSALE",
+    "protegido": "PROTETTO",
+    "qualidade": "{raridade}: ogni affisso vale +{n}%",
+    "refino": "Affinamento +{n}: tutto l'oggetto vale +{p}%",
+    "poderes": "Poteri della forgia",
+    "gastas": "Valute spese: {n}",
+    "inicio": "Scegli una valuta e usala sull'oggetto.",
+    "pede_afixo": "{moeda}: clicca un affisso dell'oggetto.",
+    "pede_grupo": "{moeda}: dove germoglia il potere?",
+    "prefixo": "Prefisso",
+    "sufixo": "Suffisso",
+    "cancelar": "Annulla",
+    "nota": "Versione semplificata per il sito: una Spada di livello 80, 8 delle 12 valute e scorte infinite. Nel gioco cadono nelle cacce, e l'affinamento consuma minerale della Miniera.",
+    "msg": {
+      "brotou": "È germogliato: {afixo}",
+      "destruido": "Distrutto: {afixo}",
+      "sangue": "Nuovo tier e valore: {afixo}",
+      "icor": "Nuovo valore: {afixo}",
+      "selo": "Protetto: {afixo}",
+      "reforja": "L'intero oggetto è stato riforgiato.",
+      "brasao": "Salito di 1 tier: {afixo}",
+      "abissal": "È diventato ABISSALE: {afixo}",
+      "abissal_falha": "Lo Stemma ha fallito e si è sgretolato. Non è cambiato nulla.",
+      "cheio": "Nessuno spazio libero in quel gruppo.",
+      "nada": "Nessun affisso può essere bersaglio di questo.",
+      "um_selo": "Un solo affisso protetto alla volta.",
+      "um_abissal": "C'è posto per 1 solo Affisso Abissale per oggetto.",
+      "so_valor": "L'Affisso Abissale non cambia tier: usa l'Icore.",
+      "gasta": "La protezione del Sigillo è stata consumata."
+    },
+    "moeda": {
+      "cinza": [
+        "Cenere Infernale",
+        "Aggiunge 1 affisso nel gruppo che scegli."
+      ],
+      "sangue": [
+        "Sangue Condensato",
+        "Ritira il tier (fino a 1 sopra o sotto) e il valore di 1 affisso."
+      ],
+      "icor": [
+        "Icore Bollente",
+        "Ritira solo il valore di 1 affisso, stesso tier."
+      ],
+      "garra": [
+        "Artiglio Abissale",
+        "Rimuove 1 prefisso a caso."
+      ],
+      "lingua": [
+        "Lingua Abissale",
+        "Rimuove 1 suffisso a caso."
+      ],
+      "selo": [
+        "Sigillo Abissale",
+        "Protegge 1 affisso dalla prossima rimozione o riforgiatura del suo gruppo."
+      ],
+      "essencia": [
+        "Essenza Abissale",
+        "Riforgia l'intero oggetto. L'affisso protetto resta."
+      ],
+      "brasao": [
+        "Stemma dell'Ascensione",
+        "L'affisso scelto sale di 1 tier. Al T9, 25% di probabilità di diventare Abissale."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} Potere",
+      "dano_critico": "{v} Danno critico",
+      "penetracao": "{v} Penetrazione",
+      "dano_elemental": "{v} Danno elementale",
+      "dot": "{v} Danno nel tempo",
+      "add_fogo": "Aggiunge da {a} a {b} danni da Fuoco",
+      "add_trevas": "Aggiunge da {a} a {b} danni da Tenebre",
+      "poder_fogo": "{v} Potere del Fuoco",
+      "chance_critico": "{v} Probabilità di critico",
+      "roubo": "{v} Furto di vita",
+      "velocidade": "{v} Velocità",
+      "mana": "{v} Efficienza del mana",
+      "c_queimadura": "{v} Danno contro Ustione",
+      "c_sangramento": "{v} Danno contro Sanguinamento",
+      "c_veneno": "{v} Danno contro Veleno",
+      "c_imobilizado": "{v} Danno contro Immobilizzato"
+    },
+    "bigorna": {
+      "titulo": "Incudine",
+      "texto": "Ogni livello di affinamento aggiunge +3% a tutto l'oggetto. Fino al livello sicuro della rarità non c'è rischio; oltre, un fallimento fa perdere 1 livello.",
+      "martelar": "Martella",
+      "seguro": "Sicuro fino a +{n}",
+      "chance": "Probabilità di successo: {p}%",
+      "sem_risco": "Nessun rischio",
+      "maximo": "Affinamento massimo",
+      "sucesso": "L'ACCIAIO HA CEDUTO",
+      "falha": "LA BRACE SI È SPENTA"
+    }
   }
 }

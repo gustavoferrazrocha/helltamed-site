@@ -109,7 +109,7 @@ const modelo = ler("src/modelo.html");
 function pagina({ codigo, j }) {
   const lang = j._idioma.html_lang;
   const lista = idiomas.map((o) => `<li><a href="../${o.codigo}/" hreflang="${o.j._idioma.html_lang}" lang="${o.j._idioma.html_lang}" data-codigo="${o.codigo}"${o.codigo === codigo ? ' aria-current="page"' : ""}>${esc(o.j._idioma.nome)}</a></li>`).join("");
-  const dados = JSON.stringify({ el: j.el, raridade: j.raridade, papel: j.papel, criatura: j.criatura, pet: j.pet, circulos: j.lista_circulos, ui: j.ui, ficha: j.ficha, fichas: fichas(codigo) }).replace(/</g, "\\u003c");
+  const dados = JSON.stringify({ el: j.el, raridade: j.raridade, papel: j.papel, criatura: j.criatura, pet: j.pet, circulos: j.lista_circulos, ui: j.ui, ficha: j.ficha, fichas: fichas(codigo), forja: j.forja }).replace(/</g, "\\u003c");
   const especiais = {
     raiz: "../",
     // og:image e twitter:image precisam de endereço absoluto; sem "url" no site.json, caem para relativo
