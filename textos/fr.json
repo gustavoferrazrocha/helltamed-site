@@ -112,5 +112,110 @@
     "glutinho": "Goinfrot", "verme_de_lama": "Ver de Boue", "moedinha_mordedora": "Piécette Mordeuse", "bau_faminto": "Coffre Affamé",
     "bolha_do_estige": "Bulle du Styx", "diabrete_ranzinza": "Diablotin Grincheux", "vela_herege": "Bougie Hérétique", "fogo_fatuo": "Feu Follet de Dité",
     "sanguessuga_rubra": "Sangsue Écarlate", "chifrinho": "Petite Corne", "mascara_trapaceira": "Masque Fourbe", "lagrima_congelada": "Larme Gelée"
+  },
+  "forja": {
+    "titulo": "Forge Abyssale",
+    "texto": "Essayez l'artisanat du jeu sur une Épée de niveau 80. Chaque monnaie fait une seule chose : ajouter, relancer, retirer, protéger ou monter d'un palier. Aucune ne change la rareté.",
+    "item": "Épée",
+    "slot": "Main principale",
+    "nivel": "Niv. {n}",
+    "rotulo_raridade": "Rareté du butin",
+    "novo": "Nouveau butin",
+    "prefixos": "Préfixes",
+    "sufixos": "Suffixes",
+    "livre": "Emplacement libre",
+    "abissal": "ABYSSAL",
+    "protegido": "PROTÉGÉ",
+    "qualidade": "{raridade} : chaque affixe vaut +{n} %",
+    "refino": "Raffinage +{n} : tout l'objet vaut +{p} %",
+    "poderes": "Pouvoirs de la forge",
+    "gastas": "Monnaies dépensées : {n}",
+    "inicio": "Choisissez une monnaie et utilisez-la sur l'objet.",
+    "pede_afixo": "{moeda} : cliquez sur un affixe de l'objet.",
+    "pede_grupo": "{moeda} : où le pouvoir doit-il germer ?",
+    "prefixo": "Préfixe",
+    "sufixo": "Suffixe",
+    "cancelar": "Annuler",
+    "nota": "Version simplifiée pour le site : une Épée de niveau 80, 8 des 12 monnaies et un stock illimité. Dans le jeu, elles tombent pendant les chasses, et le raffinage coûte du minerai de la Mine.",
+    "msg": {
+      "brotou": "A germé : {afixo}",
+      "destruido": "Détruit : {afixo}",
+      "sangue": "Nouveau palier et valeur : {afixo}",
+      "icor": "Nouvelle valeur : {afixo}",
+      "selo": "Protégé : {afixo}",
+      "reforja": "L'objet entier a été reforgé.",
+      "brasao": "+1 palier : {afixo}",
+      "abissal": "Devenu ABYSSAL : {afixo}",
+      "abissal_falha": "Le Blason a échoué et s'est effrité. Rien n'a changé.",
+      "cheio": "Aucun emplacement libre dans ce groupe.",
+      "nada": "Aucun affixe ne peut être ciblé.",
+      "um_selo": "Un seul affixe protégé à la fois.",
+      "um_abissal": "Un seul Affixe Abyssal par objet.",
+      "so_valor": "L'Affixe Abyssal ne change pas de palier : utilisez l'Ichor.",
+      "gasta": "La protection du Sceau a été consommée."
+    },
+    "moeda": {
+      "cinza": [
+        "Cendre Infernale",
+        "Ajoute 1 affixe dans le groupe de votre choix."
+      ],
+      "sangue": [
+        "Sang Condensé",
+        "Relance le palier (jusqu'à 1 au-dessus ou en dessous) et la valeur d'un affixe."
+      ],
+      "icor": [
+        "Ichor Bouillant",
+        "Relance seulement la valeur d'un affixe, même palier."
+      ],
+      "garra": [
+        "Griffe Abyssale",
+        "Retire 1 préfixe au hasard."
+      ],
+      "lingua": [
+        "Langue Abyssale",
+        "Retire 1 suffixe au hasard."
+      ],
+      "selo": [
+        "Sceau Abyssal",
+        "Protège 1 affixe du prochain retrait ou de la prochaine reforge de son groupe."
+      ],
+      "essencia": [
+        "Essence Abyssale",
+        "Reforge l'objet entier. L'affixe protégé reste."
+      ],
+      "brasao": [
+        "Blason de l'Ascension",
+        "L'affixe choisi monte d'1 palier. Au T9, 25 % de chances de devenir Abyssal."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} Puissance",
+      "dano_critico": "{v} Dégâts critiques",
+      "penetracao": "{v} Pénétration",
+      "dano_elemental": "{v} Dégâts élémentaires",
+      "dot": "{v} Dégâts sur la durée",
+      "add_fogo": "Ajoute {a} à {b} dégâts de Feu",
+      "add_trevas": "Ajoute {a} à {b} dégâts de Ténèbres",
+      "poder_fogo": "{v} Puissance de Feu",
+      "chance_critico": "{v} Chance de critique",
+      "roubo": "{v} Vol de vie",
+      "velocidade": "{v} Vitesse",
+      "mana": "{v} Efficacité du mana",
+      "c_queimadura": "{v} Dégâts contre Brûlure",
+      "c_sangramento": "{v} Dégâts contre Saignement",
+      "c_veneno": "{v} Dégâts contre Poison",
+      "c_imobilizado": "{v} Dégâts contre Immobilisé"
+    },
+    "bigorna": {
+      "titulo": "Enclume",
+      "texto": "Chaque niveau de raffinage ajoute +3 % à tout l'objet. Jusqu'au niveau sûr de la rareté, aucun risque ; au-delà, un échec fait perdre 1 niveau.",
+      "martelar": "Marteler",
+      "seguro": "Sûr jusqu'à +{n}",
+      "chance": "Chance de réussite : {p} %",
+      "sem_risco": "Sans risque",
+      "maximo": "Raffinage maximal",
+      "sucesso": "L'ACIER A CÉDÉ",
+      "falha": "LA BRAISE S'EST ÉTEINTE"
+    }
   }
 }

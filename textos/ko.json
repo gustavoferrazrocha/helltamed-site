@@ -112,5 +112,110 @@
     "glutinho": "먹보", "verme_de_lama": "진흙 벌레", "moedinha_mordedora": "깨무는 동전", "bau_faminto": "배고픈 상자",
     "bolha_do_estige": "스틱스 거품", "diabrete_ranzinza": "투덜이 꼬마 악마", "vela_herege": "이단의 양초", "fogo_fatuo": "디스의 도깨비불",
     "sanguessuga_rubra": "붉은 거머리", "chifrinho": "꼬마 뿔", "mascara_trapaceira": "속임수 가면", "lagrima_congelada": "얼어붙은 눈물"
+  },
+  "forja": {
+    "titulo": "심연의 대장간",
+    "texto": "레벨 80 검으로 게임의 제작을 체험해 보세요. 화폐마다 하는 일은 하나뿐입니다: 추가, 재굴림, 제거, 보호, 티어 상승. 희귀도를 바꾸는 화폐는 없습니다.",
+    "item": "검",
+    "slot": "주무기",
+    "nivel": "Lv. {n}",
+    "rotulo_raridade": "드롭 희귀도",
+    "novo": "새 드롭",
+    "prefixos": "접두사",
+    "sufixos": "접미사",
+    "livre": "빈 칸",
+    "abissal": "심연",
+    "protegido": "보호됨",
+    "qualidade": "{raridade}: 모든 옵션 +{n}%",
+    "refino": "강화 +{n}: 아이템의 모든 것 +{p}%",
+    "poderes": "대장간의 힘",
+    "gastas": "사용한 화폐: {n}",
+    "inicio": "화폐를 골라 아이템에 사용하세요.",
+    "pede_afixo": "{moeda}: 아이템의 옵션을 클릭하세요.",
+    "pede_grupo": "{moeda}: 힘이 어디에서 싹틀까요?",
+    "prefixo": "접두사",
+    "sufixo": "접미사",
+    "cancelar": "취소",
+    "nota": "사이트용 간소화 버전: 레벨 80 검 하나, 화폐 12종 중 8종, 무제한 재고. 게임에서는 사냥에서 떨어지고, 강화에는 광산의 광석이 듭니다.",
+    "msg": {
+      "brotou": "싹텄다: {afixo}",
+      "destruido": "파괴됨: {afixo}",
+      "sangue": "새 티어와 수치: {afixo}",
+      "icor": "새 수치: {afixo}",
+      "selo": "보호됨: {afixo}",
+      "reforja": "아이템 전체가 재련되었습니다.",
+      "brasao": "티어 +1: {afixo}",
+      "abissal": "심연이 되었다: {afixo}",
+      "abissal_falha": "문장이 실패하고 부서졌습니다. 아무것도 바뀌지 않았습니다.",
+      "cheio": "그 그룹에 빈 칸이 없습니다.",
+      "nada": "대상으로 삼을 옵션이 없습니다.",
+      "um_selo": "한 번에 하나의 옵션만 보호할 수 있습니다.",
+      "um_abissal": "아이템당 심연 옵션은 1개뿐입니다.",
+      "so_valor": "심연 옵션은 티어가 바뀌지 않습니다: 이코르를 쓰세요.",
+      "gasta": "인장의 보호가 소모되었습니다."
+    },
+    "moeda": {
+      "cinza": [
+        "지옥의 재",
+        "고른 그룹에 옵션 1개를 추가합니다."
+      ],
+      "sangue": [
+        "응축된 피",
+        "옵션 1개의 티어(위아래 최대 1)와 수치를 다시 굴립니다."
+      ],
+      "icor": [
+        "끓는 이코르",
+        "옵션 1개의 수치만 같은 티어에서 다시 굴립니다."
+      ],
+      "garra": [
+        "심연의 발톱",
+        "무작위 접두사 1개를 제거합니다."
+      ],
+      "lingua": [
+        "심연의 혀",
+        "무작위 접미사 1개를 제거합니다."
+      ],
+      "selo": [
+        "심연의 인장",
+        "옵션 1개를 그 그룹의 다음 제거나 재련에서 보호합니다."
+      ],
+      "essencia": [
+        "심연의 정수",
+        "아이템 전체를 재련합니다. 보호된 옵션은 남습니다."
+      ],
+      "brasao": [
+        "승천의 문장",
+        "고른 옵션의 티어가 1 오릅니다. T9에서는 25% 확률로 심연이 됩니다."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} 힘",
+      "dano_critico": "{v} 치명타 피해",
+      "penetracao": "{v} 관통",
+      "dano_elemental": "{v} 원소 피해",
+      "dot": "{v} 지속 피해",
+      "add_fogo": "{a}~{b}의 불 피해 추가",
+      "add_trevas": "{a}~{b}의 어둠 피해 추가",
+      "poder_fogo": "{v} 불의 힘",
+      "chance_critico": "{v} 치명타 확률",
+      "roubo": "{v} 생명력 흡수",
+      "velocidade": "{v} 속도",
+      "mana": "{v} 마나 효율",
+      "c_queimadura": "{v} 화상 대상 피해",
+      "c_sangramento": "{v} 출혈 대상 피해",
+      "c_veneno": "{v} 중독 대상 피해",
+      "c_imobilizado": "{v} 속박 대상 피해"
+    },
+    "bigorna": {
+      "titulo": "모루",
+      "texto": "강화 단계마다 아이템의 모든 것이 +3%. 희귀도의 안전 단계까지는 위험이 없고, 그 위에서는 실패하면 1단계 내려갑니다.",
+      "martelar": "망치질",
+      "seguro": "+{n}까지 안전",
+      "chance": "성공 확률: {p}%",
+      "sem_risco": "위험 없음",
+      "maximo": "최대 강화",
+      "sucesso": "강철이 받아들였다",
+      "falha": "불씨가 꺼졌다"
+    }
   }
 }

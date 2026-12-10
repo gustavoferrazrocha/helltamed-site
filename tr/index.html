@@ -181,6 +181,65 @@ nav .links a:hover{color:#fff}
 .places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin-top:8px}
 .places b{display:block;color:#fff}
 .places span{font-size:14px;color:#cfc8c8}
+/* forja (mini Forja Abissal + Bigorna) */
+.fj{background:linear-gradient(#0b0b10,var(--bg))}
+.fj-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;margin-top:28px;align-items:start}
+.fj-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
+.fj-top .lbl{font-size:13px;color:var(--mute);font-weight:600;margin-right:4px}
+.fj-top .chip{min-height:36px;font-size:13px;padding:0 12px}
+.fj-top .chip[aria-pressed=true]{background:var(--cr);border-color:var(--cr);color:#101012}
+.fj-item{--cr:#3d9bff;background:radial-gradient(circle at 50% 0,#2a0a0c,var(--shark) 70%);border:2px solid var(--cr);border-radius:10px;padding:18px;box-shadow:0 0 0 1px #000,0 18px 40px #0008}
+.fj-head{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center}
+.fj-ico{width:84px;height:84px;border-radius:8px;background:#0008;border:1px solid #ffffff1a;display:grid;place-items:center;position:relative}
+.fj-ico img{width:72px;height:72px;image-rendering:pixelated}
+.fj-ico .rf{position:absolute;right:-6px;top:-8px;background:var(--leg);color:#101012;font:800 13px Montserrat,sans-serif;border-radius:99px;padding:1px 7px}
+.fj-ico.bate{animation:fjbate .5s}
+@keyframes fjbate{20%{transform:rotate(-8deg) scale(1.05)}45%{transform:rotate(6deg)}70%{transform:rotate(-3deg)}}
+.fj-nome{font-family:"Rubik Dirt",Impact,sans-serif;font-size:30px;color:var(--cr);line-height:1}
+.fj-sub{font-size:13px;color:#cfc8c8;margin-top:4px}
+.fj-q{font-size:12px;color:var(--mute);margin-top:2px}
+.fj-q.rfq{color:var(--leg)}
+.fj-gr{margin-top:14px}
+.fj-gr h3{font:800 12px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 6px;display:flex;justify-content:space-between}
+.fj-af{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:left;background:#0006;border:1px solid #ffffff12;border-radius:6px;padding:8px 10px;margin-bottom:6px;color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:default}
+.fj-af .v{color:#fff}
+.fj-af .t{font:800 11px Montserrat,sans-serif;padding:2px 7px;border-radius:4px;background:#3a3a3a;color:#ddd;justify-self:end}
+.fj-af .t.t8{background:#1E8FDE;color:#fff}.fj-af .t.t9{background:var(--fl);color:#101012}.fj-af .t.ab{background:var(--tq);color:#101012}
+.fj-af .bar{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-size:11px;color:var(--mute)}
+.fj-af .bar i{flex:1;height:4px;background:#ffffff14;border-radius:2px;overflow:hidden}
+.fj-af .bar i b{display:block;height:100%;background:currentColor}
+.fj-af .pr{color:var(--tq);font-weight:800}
+.fj-af.vazio{color:var(--mute);font-style:italic;border-style:dashed;background:transparent;display:block}
+.fj-af.ab{border-color:var(--tq);box-shadow:inset 0 0 18px #64E8D122}
+.fj-af.alvo{cursor:pointer;border-color:var(--leg);box-shadow:0 0 0 1px var(--leg)}
+.fj-af.alvo:hover{background:#ff8a2a1f}
+.fj-af.novo{animation:fjnovo .9s}
+@keyframes fjnovo{from{background:#F25D2755;border-color:var(--fl)}}
+.fj-big{margin-top:16px;padding-top:14px;border-top:1px solid #ffffff14;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.fj-big .n{font-family:"Rubik Dirt",Impact,sans-serif;font-size:40px;color:var(--leg);line-height:1;min-width:64px;text-align:center}
+.fj-big h3{font-size:20px;color:#fff}
+.fj-big p{font-size:12px;color:var(--mute);margin:2px 0 0}
+.fj-big .trilha{display:flex;gap:3px;margin-top:6px}
+.fj-big .trilha span{flex:1;height:6px;border-radius:2px;background:#ffffff18}
+.fj-big .trilha span.seg{background:#3FC86A55}.fj-big .trilha span.on{background:var(--leg)}
+.fj-big .btn{min-height:44px;padding:0 16px}
+.fj-pan h3.tt{font-size:22px;color:#fff;margin-bottom:10px}
+.fj-moedas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fj-m{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 10px;align-items:center;text-align:left;background:var(--shark);border:1px solid #ffffff14;border-radius:8px;padding:8px 10px;color:var(--ink);cursor:pointer;font:600 13px/1.35 Montserrat,sans-serif;min-height:64px}
+.fj-m img{grid-row:span 2;width:40px;height:40px;image-rendering:pixelated}
+.fj-m b{color:#fff;font-size:14px}
+.fj-m span{color:#b9b2b2;font-size:12px;font-weight:400}
+.fj-m:hover{border-color:#ffffff40}
+.fj-m[aria-pressed=true]{border-color:var(--leg);background:#2a1608;box-shadow:0 0 0 1px var(--leg)}
+.fj-log{margin-top:12px;min-height:76px;background:#0008;border:1px solid #ffffff12;border-radius:8px;padding:10px 12px;font-size:14px}
+.fj-log p{margin:0}
+.fj-log .esc{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.fj-log .esc button{min-height:40px}
+.fj-log .ruim{color:#ff8a8a}.fj-log .bom{color:#8ef0a8}.fj-log .ab{color:var(--tq);font-weight:800}
+.fj-gast{font-size:12px;color:var(--mute);margin-top:8px}
+.fj-nota{font-size:13px;color:var(--mute);margin-top:18px;max-width:none}
+@media(max-width:900px){.fj-grid{grid-template-columns:minmax(0,1fr)}.fj-pan{order:-1}}
+@media(max-width:600px){.fj-moedas{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.fj-m{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;min-height:0;padding:8px 4px;gap:4px}.fj-m img{grid-row:auto;width:32px;height:32px}.fj-m b{font-size:11px;line-height:1.2;hyphens:auto;overflow-wrap:break-word}.fj-m span{display:none}.fj-big{grid-template-columns:auto minmax(0,1fr)}.fj-big .btn{grid-column:1/-1;justify-content:center}.fj-head{grid-template-columns:64px minmax(0,1fr)}.fj-ico{width:64px;height:64px}.fj-ico img{width:56px;height:56px}.fj-nome{font-size:26px}.fj-item{padding:14px}}
 /* systems */
 .sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
 .sys article{background:var(--shark);border-radius:8px;padding:20px;border:1px solid #ffffff12}
@@ -365,6 +424,24 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
   </div>
 </div></section>
 
+<section class="band fj" id="forja"><div class="wrap">
+  <h2>Uçurum Demirhanesi</h2>
+  <p class="lead" style="margin-top:12px">Oyunun üretim sistemini 80. seviye bir Kılıçta dene. Her para birimi tek bir iş yapar: ekler, yeniden atar, siler, korur ya da kademe yükseltir. Hiçbiri nadirliği değiştirmez.</p>
+  <div class="fj-grid">
+    <div>
+      <div class="fj-top" id="fjRar"><span class="lbl">Ganimet nadirliği</span></div>
+      <div class="fj-item" id="fjItem"></div>
+    </div>
+    <div class="fj-pan">
+      <h3 class="tt">Demirhanenin güçleri</h3>
+      <div class="fj-moedas" id="fjMoedas"></div>
+      <div class="fj-log" id="fjLog" aria-live="polite"></div>
+      <p class="fj-gast" id="fjGast"></p>
+    </div>
+  </div>
+  <p class="fj-nota">Site için basitleştirilmiş sürüm: 80. seviye bir Kılıç, 12 para biriminden 8'i ve sınırsız stok. Oyunda bunlar avlarda düşer, geliştirme de Maden'den cevher harcar.</p>
+</div></section>
+
 <section class="band" id="sistemas"><div class="wrap">
   <h2>Savaşın dışında yapacak çok şey var</h2>
   <div class="sys">
@@ -402,7 +479,7 @@ footer .redes a:hover{color:#fff;border-color:var(--fl)}
 
 <script>
 {
-const R="../",LANG="tr",T={"el":{"agua":"Su","fogo":"Ateş","terra":"Toprak","ar":"Hava","luz":"Işık","trevas":"Karanlık"},"raridade":{"comum":"Sıradan","incomum":"Sıra Dışı","raro":"Nadir","epico":"Destansı","lendario":"Efsanevi"},"papel":{"tank":"Tank","dano":"Hasar","suporte":"Destek","controle":"Kontrol","especial":"Özel"},"criatura":{"agua_viva_errante":"Gezgin Denizanası","aranha_tecela":"Dokumacı Örümcek","baiacu_inflavel":"Şişen Balon Balığı","beija_flor_fulgurante":"Parıltılı Sinekkuşu","bisao_brasado":"Kor Bizonu","bode_do_farol":"Deniz Feneri Tekesi","camaleao_prismatico":"Prizmatik Bukalemun","capivara_herbalista":"Şifacı Kapibara","caranguejo_ermitao":"Keşiş Yengeç","carneiro_montes":"Dağ Koçu","cervo_pactuado":"Ahitli Geyik","coruja_acolita":"Çömez Baykuş","coruja_bibliotecaria":"Kütüphaneci Baykuş","doninha_incendiaria":"Kundakçı Gelincik","dragao_de_komodo":"Komodo Ejderi","escorpiao_necrosante":"Çürütücü Akrep","esquilo_estoquista":"İstifçi Sincap","fenix_cinerea":"Kül Ankası","formiga_rainha":"Uçurumun Kraliçe Karıncası","galo_pugilista":"Boksör Horoz","gamba_fedorento":"Kokarca","garca_do_santuario":"Tapınak Balıkçılı","gaviao_mergulhador":"Dalıcı Şahin","golfinho_brincalhao":"Oyuncu Yunus","gralha_imitadora":"Taklitçi Karga","grilo_bardo":"Ozan Cırcırböceği","javali_ferrabras":"Demirkıran Yaban Domuzu","lemure_sonambulo":"Uyurgezer Lemur","lince_das_brasas":"Kor Vaşağı","louva_a_deus_ceifador":"Orakçı Peygamberdevesi","mariposa_noturna":"Gece Güvesi","morcego_abafador":"Susturucu Yarasa","ourico_abissal":"Uçurum Kirpisi","pangolim_inviolavel":"Dokunulmaz Pangolin","pavao_ilusionista":"İllüzyonist Tavus","pinguim_enfermeiro":"Hemşire Penguen","polvo_relojoeiro":"Saatçi Ahtapot","raposa_nove_planos":"Dokuz Diyarın Tilkisi","rinoceronte_implacavel":"Amansız Gergedan","salamandra_incendiaria":"Kundakçı Semender","sapo_pestilento":"Vebalı Kurbağa","tartaruga_guardia":"Muhafız Kaplumbağa","tatu_escudeiro":"Silahtar Armadillo","texugo_do_mel":"Bal Porsuğu","toupeira_escavadora":"Kazıcı Köstebek","tubarao_abissal":"Uçurum Köpekbalığı","vaca_cozinheira":"Aşçı İnek","vaga_lume_lanterneiro":"Fenerci Ateşböceği","vespa_assassina":"Suikastçı Eşekarısı"},"pet":{"fagulha_abissal":"Uçurum Kıvılcımı","alma_perdida":"Kayıp Ruh","caveirinha":"Kafatasçık","sopro_errante":"Gezgin Esinti","glutinho":"Oburcuk","verme_de_lama":"Çamur Solucanı","moedinha_mordedora":"Isıran Bozukluk","bau_faminto":"Aç Sandık","bolha_do_estige":"Styx Baloncuğu","diabrete_ranzinza":"Huysuz İblisçik","vela_herege":"Sapkın Mum","fogo_fatuo":"Dis'in Cinateşi","sanguessuga_rubra":"Kızıl Sülük","chifrinho":"Boynuzcuk","mascara_trapaceira":"Düzenbaz Maske","lagrima_congelada":"Donmuş Gözyaşı"},"circulos":[["Limbo Kırları","Limbo","Işık","Bitkinlik","Belial"],["Arzular Vadisi","Şehvet","Hava","Sessizlik","Asmodeus"],["Kerberos Bataklığı","Oburluk","Su","Zehir","Beelzebub"],["Plutus Kayalıkları","Açgözlülük","Toprak","Yük","Mammon"],["Styx Bataklığı","Öfke","Karanlık","Kanama","Phlegyas"],["Dis Şehri","Sapkınlık","Ateş","Yanık","Erinyeler"],["Kan Nehri","Şiddet","Ateş ve Su","Avcının İşareti","Aamon"],["Malebolge","Hile","Karanlık ve Hava","İşaretli Av","Geryon"],["Hain Gölü","İhanet","Su ve Hava","Hareketsiz","Leviathan"]],"ui":{"todos":"Tümü","contagem":{"one":"{n} yaratık","other":"{n} yaratık"},"pecado":"Günah: {pecado}. Element: {elemento}.","condicao":"Yeni durum: {condicao}.","senhor":"Efendi: {senhor}, seviye {nivel}","wave":"Dalga {n} / 5","combo":"Kombo"}};
+const R="../",LANG="tr",T={"el":{"agua":"Su","fogo":"Ateş","terra":"Toprak","ar":"Hava","luz":"Işık","trevas":"Karanlık"},"raridade":{"comum":"Sıradan","incomum":"Sıra Dışı","raro":"Nadir","epico":"Destansı","lendario":"Efsanevi"},"papel":{"tank":"Tank","dano":"Hasar","suporte":"Destek","controle":"Kontrol","especial":"Özel"},"criatura":{"agua_viva_errante":"Gezgin Denizanası","aranha_tecela":"Dokumacı Örümcek","baiacu_inflavel":"Şişen Balon Balığı","beija_flor_fulgurante":"Parıltılı Sinekkuşu","bisao_brasado":"Kor Bizonu","bode_do_farol":"Deniz Feneri Tekesi","camaleao_prismatico":"Prizmatik Bukalemun","capivara_herbalista":"Şifacı Kapibara","caranguejo_ermitao":"Keşiş Yengeç","carneiro_montes":"Dağ Koçu","cervo_pactuado":"Ahitli Geyik","coruja_acolita":"Çömez Baykuş","coruja_bibliotecaria":"Kütüphaneci Baykuş","doninha_incendiaria":"Kundakçı Gelincik","dragao_de_komodo":"Komodo Ejderi","escorpiao_necrosante":"Çürütücü Akrep","esquilo_estoquista":"İstifçi Sincap","fenix_cinerea":"Kül Ankası","formiga_rainha":"Uçurumun Kraliçe Karıncası","galo_pugilista":"Boksör Horoz","gamba_fedorento":"Kokarca","garca_do_santuario":"Tapınak Balıkçılı","gaviao_mergulhador":"Dalıcı Şahin","golfinho_brincalhao":"Oyuncu Yunus","gralha_imitadora":"Taklitçi Karga","grilo_bardo":"Ozan Cırcırböceği","javali_ferrabras":"Demirkıran Yaban Domuzu","lemure_sonambulo":"Uyurgezer Lemur","lince_das_brasas":"Kor Vaşağı","louva_a_deus_ceifador":"Orakçı Peygamberdevesi","mariposa_noturna":"Gece Güvesi","morcego_abafador":"Susturucu Yarasa","ourico_abissal":"Uçurum Kirpisi","pangolim_inviolavel":"Dokunulmaz Pangolin","pavao_ilusionista":"İllüzyonist Tavus","pinguim_enfermeiro":"Hemşire Penguen","polvo_relojoeiro":"Saatçi Ahtapot","raposa_nove_planos":"Dokuz Diyarın Tilkisi","rinoceronte_implacavel":"Amansız Gergedan","salamandra_incendiaria":"Kundakçı Semender","sapo_pestilento":"Vebalı Kurbağa","tartaruga_guardia":"Muhafız Kaplumbağa","tatu_escudeiro":"Silahtar Armadillo","texugo_do_mel":"Bal Porsuğu","toupeira_escavadora":"Kazıcı Köstebek","tubarao_abissal":"Uçurum Köpekbalığı","vaca_cozinheira":"Aşçı İnek","vaga_lume_lanterneiro":"Fenerci Ateşböceği","vespa_assassina":"Suikastçı Eşekarısı"},"pet":{"fagulha_abissal":"Uçurum Kıvılcımı","alma_perdida":"Kayıp Ruh","caveirinha":"Kafatasçık","sopro_errante":"Gezgin Esinti","glutinho":"Oburcuk","verme_de_lama":"Çamur Solucanı","moedinha_mordedora":"Isıran Bozukluk","bau_faminto":"Aç Sandık","bolha_do_estige":"Styx Baloncuğu","diabrete_ranzinza":"Huysuz İblisçik","vela_herege":"Sapkın Mum","fogo_fatuo":"Dis'in Cinateşi","sanguessuga_rubra":"Kızıl Sülük","chifrinho":"Boynuzcuk","mascara_trapaceira":"Düzenbaz Maske","lagrima_congelada":"Donmuş Gözyaşı"},"circulos":[["Limbo Kırları","Limbo","Işık","Bitkinlik","Belial"],["Arzular Vadisi","Şehvet","Hava","Sessizlik","Asmodeus"],["Kerberos Bataklığı","Oburluk","Su","Zehir","Beelzebub"],["Plutus Kayalıkları","Açgözlülük","Toprak","Yük","Mammon"],["Styx Bataklığı","Öfke","Karanlık","Kanama","Phlegyas"],["Dis Şehri","Sapkınlık","Ateş","Yanık","Erinyeler"],["Kan Nehri","Şiddet","Ateş ve Su","Avcının İşareti","Aamon"],["Malebolge","Hile","Karanlık ve Hava","İşaretli Av","Geryon"],["Hain Gölü","İhanet","Su ve Hava","Hareketsiz","Leviathan"]],"ui":{"todos":"Tümü","contagem":{"one":"{n} yaratık","other":"{n} yaratık"},"pecado":"Günah: {pecado}. Element: {elemento}.","condicao":"Yeni durum: {condicao}.","senhor":"Efendi: {senhor}, seviye {nivel}","wave":"Dalga {n} / 5","combo":"Kombo"},"forja":{"titulo":"Uçurum Demirhanesi","texto":"Oyunun üretim sistemini 80. seviye bir Kılıçta dene. Her para birimi tek bir iş yapar: ekler, yeniden atar, siler, korur ya da kademe yükseltir. Hiçbiri nadirliği değiştirmez.","item":"Kılıç","slot":"Ana el","nivel":"Sv. {n}","rotulo_raridade":"Ganimet nadirliği","novo":"Yeni ganimet","prefixos":"Ön ekler","sufixos":"Son ekler","livre":"Boş yuva","abissal":"UÇURUM","protegido":"KORUMALI","qualidade":"{raridade}: her ek +{n}% değerinde","refino":"Geliştirme +{n}: eşyadaki her şey +{p}% değerinde","poderes":"Demirhanenin güçleri","gastas":"Harcanan para birimi: {n}","inicio":"Bir para birimi seç ve eşyada kullan.","pede_afixo":"{moeda}: eşyadaki bir eke tıkla.","pede_grupo":"{moeda}: güç nerede filizlensin?","prefixo":"Ön ek","sufixo":"Son ek","cancelar":"İptal","nota":"Site için basitleştirilmiş sürüm: 80. seviye bir Kılıç, 12 para biriminden 8'i ve sınırsız stok. Oyunda bunlar avlarda düşer, geliştirme de Maden'den cevher harcar.","msg":{"brotou":"Filizlendi: {afixo}","destruido":"Yok edildi: {afixo}","sangue":"Yeni kademe ve değer: {afixo}","icor":"Yeni değer: {afixo}","selo":"Korunuyor: {afixo}","reforja":"Eşyanın tamamı yeniden dövüldü.","brasao":"1 kademe yükseldi: {afixo}","abissal":"UÇURUM eki oldu: {afixo}","abissal_falha":"Arma başarısız oldu ve dağıldı. Hiçbir şey değişmedi.","cheio":"Bu grupta boş yuva yok.","nada":"Hiçbir ek bunun hedefi olamaz.","um_selo":"Aynı anda yalnızca bir ek korunabilir.","um_abissal":"Bir eşyaya yalnızca 1 Uçurum Eki sığar.","so_valor":"Uçurum Eki kademe değiştirmez: İkor'u kullan.","gasta":"Mühür'ün koruması harcandı."},"moeda":{"cinza":["Cehennem Külü","Seçtiğin gruba 1 ek ekler."],"sangue":["Yoğun Kan","1 ekin kademesini (en fazla 1 yukarı ya da aşağı) ve değerini yeniden atar."],"icor":["Kaynayan İkor","1 ekin yalnızca değerini aynı kademede yeniden atar."],"garra":["Uçurum Pençesi","Rastgele 1 ön eki siler."],"lingua":["Uçurum Dili","Rastgele 1 son eki siler."],"selo":["Uçurum Mührü","1 eki, grubunun bir sonraki silme ya da yeniden dövmesinden korur."],"essencia":["Uçurum Özü","Eşyanın tamamını yeniden döver. Korunan ek kalır."],"brasao":["Yükseliş Arması","Seçilen ek 1 kademe yükselir. T9'da %25 ihtimalle Uçurum eki olur."]},"afixo":{"poder":"{v} Güç","dano_critico":"{v} Kritik Hasar","penetracao":"{v} Delme","dano_elemental":"{v} Element Hasarı","dot":"{v} Zamanla Hasar","add_fogo":"{a} ile {b} arası Ateş Hasarı ekler","add_trevas":"{a} ile {b} arası Karanlık Hasarı ekler","poder_fogo":"{v} Ateş Gücü","chance_critico":"{v} Kritik Şansı","roubo":"{v} Can Çalma","velocidade":"{v} Hız","mana":"{v} Mana Verimi","c_queimadura":"{v} Yanığa karşı Hasar","c_sangramento":"{v} Kanamaya karşı Hasar","c_veneno":"{v} Zehre karşı Hasar","c_imobilizado":"{v} Hareketsize karşı Hasar"},"bigorna":{"titulo":"Örs","texto":"Her geliştirme seviyesi eşyadaki her şeye +%3 ekler. Nadirliğin güvenli seviyesine kadar risk yok; üstünde başarısızlık 1 seviye düşürür.","martelar":"Çekiçle","seguro":"+{n} seviyesine kadar güvenli","chance":"Başarı şansı: %{p}","sem_risco":"Risk yok","maximo":"En yüksek geliştirme","sucesso":"ÇELİK KABUL ETTİ","falha":"KOR SÖNDÜ"}}};
 /* idioma escolhido no seletor fica salvo para a raiz do site */
 document.querySelectorAll(".lang li a").forEach(a=>a.addEventListener("click",()=>{try{localStorage.setItem("ht_idioma",a.dataset.codigo)}catch(e){}}));
 document.addEventListener("click",e=>{const d=document.querySelector(".lang");if(d.open&&!d.contains(e.target))d.open=false});
@@ -578,6 +655,133 @@ function tick(now){
 }
 init();
 if(reduce)tick(performance.now());else requestAnimationFrame(tick);
+/* forja: mini Forja Abissal + Bigorna, regras e números do jogo (Espada nível 80: tiers T6 a T9) */
+{
+const FT=T.forja,FM=FT.msg;
+/* afixos da Espada: [id, grupo do texto, posição, unidade (n número, f fração, p pontos, a adicionado), peso no sorteio, grupo de exclusão, faixas T6..T9] */
+const S="sufixo",P="prefixo";
+const AF=[
+ ["poder_flat","poder",P,"n",130,"poder_flat",[[111.6,167.4],[180.8,271.1],[292.8,439.2],[474.4,711.6]]],
+ ["poder_pct","poder",P,"f",91,"poder_pct",[[.165,.247],[.194,.292],[.229,.344],[.271,.406]]],
+ ["dano_critico","dano_critico",P,"f",70,"dano_critico",[[.4,.45],[.47,.52],[.54,.59],[.61,.66]]],
+ ["penetracao","penetracao",P,"n",60,"penetracao",[[8.5,9.5],[10,11],[11.5,12.5],[13,14]]],
+ ["dano_elemental","dano_elemental",P,"f",75,"dano_elemental",[[.47,.632],[.508,.682],[.548,.737],[.592,.796]]],
+ ["dot_flat","dot",P,"n",45,"dot_flat",[[200.8,301.3],[325.4,488],[527.1,790.6],[853.9,1280.8]]],
+ ["dot_pct","dot",P,"f",35,"dot_pct",[[.309,.515],[.364,.607],[.43,.717],[.507,.846]]],
+ ["add_fogo","add_fogo",P,"a",10,"add_fogo",[[11.16,22.32,178.5,212],[18.08,36.15,289.2,343.4],[29.28,58.56,468.5,556.4],[47.44,94.87,759,901.3]]],
+ ["add_trevas","add_trevas",P,"a",10,"add_trevas",[[11.16,22.32,178.5,212],[18.08,36.15,289.2,343.4],[29.28,58.56,468.5,556.4],[47.44,94.87,759,901.3]]],
+ ["poder_fogo","poder_fogo",P,"f",10,"poder_fogo",[[.206,.309],[.243,.364],[.287,.43],[.338,.507]]],
+ ["chance_critico","chance_critico",S,"p",80,"chance_critico",[[4.1,4.7],[4.8,5.4],[5.5,6.1],[6.2,6.8]]],
+ ["roubo","roubo",S,"p",55,"roubo",[[2.3,2.6],[2.7,3],[3.1,3.4],[3.5,3.8]]],
+ ["velocidade","velocidade",S,"n",50,"velocidade",[[8.5,9.5],[10,11],[11.5,12.5],[13,14]]],
+ ["mana","mana",S,"p",70,"mana",[[2.3,2.6],[2.7,3],[3.1,3.4],[3.5,3.8]]],
+ ["c_queimadura","c_queimadura",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_sangramento","c_sangramento",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_veneno","c_veneno",S,"f",18,"condicional",[[.088,.147],[.095,.159],[.103,.171],[.111,.185]]],
+ ["c_imobilizado","c_imobilizado",S,"f",18,"condicional",[[.103,.176],[.111,.19],[.12,.206],[.13,.222]]]
+].map(([id,txt,pos,un,peso,gr,fx])=>({id,txt,pos,un,peso,gr,fx}));
+const DEF=Object.fromEntries(AF.map(a=>[a.id,a]));
+/* raridade: espaços por grupo, mínimo no drop, qualidade (x no valor), seguro da Bigorna (balance.json e mina.json) */
+const RAR={comum:{cap:1,min:0,q:1,seg:7},incomum:{cap:[2,1],min:[1,0],q:1.05,seg:6},raro:{cap:2,min:1,q:1.1,seg:5},epico:{cap:3,min:2,q:1.15,seg:4},lendario:{cap:4,min:3,q:1.2,seg:3}};
+const cap=(r,pos)=>{const c=RAR[r].cap;return Array.isArray(c)?c[pos===P?0:1]:c};
+const mini=(r,pos)=>{const c=RAR[r].min;return Array.isArray(c)?c[pos===P?0:1]:c};
+const CHANCE={4:.8,5:.7,6:.6,7:.5,8:.4,9:.3,10:.2},REFINO_MAX=10,ABISSAL_X=1.4,ABISSAL_CHANCE=.25;
+const TIER_PESO={6:4,7:3,8:2,9:1}; /* janela de 4 tiers no nível 80, pesos contados do teto */
+const MOEDAS=["cinza","sangue","icor","garra","lingua","selo","essencia","brasao"];
+const ICONE={cinza:"cinza_infernal",sangue:"sangue_condensado",icor:"icor_fervente",garra:"garra_abissal",lingua:"lingua_abissal",selo:"selo_abissal",essencia:"essencia_abissal",brasao:"brasao_da_ascensao"};
+const PEDE_AFIXO={sangue:1,icor:1,selo:1,brasao:1};
+const rnd=Math.random,pick=a=>a[Math.floor(rnd()*a.length)];
+const sorteio=(itens,peso)=>{let t=itens.reduce((s,x)=>s+peso(x),0),r=rnd()*t;for(const x of itens){r-=peso(x);if(r<0)return x}return itens[itens.length-1]};
+const nf=new Intl.NumberFormat(LANG,{maximumFractionDigits:1});
+let item,refino=0,sel=null,gastas=0,novos=new Set();
+
+function novoAfixo(id,tier){return{id,tier:tier||sorteio([6,7,8,9],t=>TIER_PESO[t]),pos:rnd(),prot:false,ab:false}}
+function candidatos(pos,itemAf){const usados=new Set(itemAf.map(a=>DEF[a.id].gr));return AF.filter(a=>a.pos===pos&&!usados.has(a.gr))}
+function sortearAfixo(pos,itemAf){const c=candidatos(pos,itemAf);return c.length?novoAfixo(sorteio(c,a=>a.peso).id):null}
+function quantos(r,pos,pesos,piso){const lo=Math.max(mini(r,pos),piso||0),hi=cap(r,pos),ns=[];for(let n=lo;n<=hi;n++)ns.push(n);return sorteio(ns,n=>pesos[Math.min(n-lo,pesos.length-1)])}
+function preencher(af,pos,n){for(let i=af.filter(a=>DEF[a.id].pos===pos).length;i<n;i++){const a=sortearAfixo(pos,af);if(a)af.push(a)}}
+function drop(r){const pesos=r==="comum"?[1,1]:[1,2,4,8],af=[];preencher(af,P,quantos(r,P,pesos));preencher(af,S,quantos(r,S,pesos));item={r,af};refino=0;sel=null;novos=new Set()}
+function grupo(pos){return item.af.filter(a=>DEF[a.id].pos===pos)}
+
+function faixa(a){const f=DEF[a.id].fx[(a.ab?9:a.tier)-6];return a.ab?f.map(x=>x*ABISSAL_X):f}
+function num(v,un){const m=RAR[item.r].q*(1+.03*refino);v*=m;if(un==="f")return"+"+nf.format(v*100)+"%";if(un==="p")return"+"+nf.format(v)+"%";return"+"+(v>=10?Math.round(v).toLocaleString(LANG):nf.format(v))}
+function texto(a){const d=DEF[a.id],f=faixa(a),m=RAR[item.r].q*(1+.03*refino),tpl=FT.afixo[d.txt];
+  if(d.un==="a"){const lo=(f[0]+(f[1]-f[0])*a.pos)*m,hi=(f[2]+(f[3]-f[2])*a.pos)*m;return fmt(tpl,{a:Math.round(lo),b:Math.round(hi)})}
+  return fmt(tpl,{v:num(f[0]+(f[1]-f[0])*a.pos,d.un)})}
+
+const $=id=>document.getElementById(id);
+function log(html,esc){$("fjLog").innerHTML=`<p>${html}</p>`+(esc||"")}
+function msg(chave,o,cls){log(`<span class="${cls||""}">${fmt(FM[chave],o||{})}</span>`)}
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+
+function render(){
+  const ra=RAR[item.r],cor=COR_RA[item.r];
+  const el=$("fjItem");el.style.setProperty("--cr",cor);
+  const linha=a=>{const alvo=sel&&podeAlvo(sel,a),cls=["fj-af",a.ab?"ab":"",alvo?"alvo":"",novos.has(a)?"novo":""].join(" "),
+    tag=a.ab?`<span class="t ab">${FT.abissal}</span>`:`<span class="t t${a.tier}">T${a.tier}</span>`,
+    q=Math.round(a.pos*100),corb=a.ab?"var(--tq)":a.tier>=9?"var(--fl)":a.tier>=8?"#1E8FDE":"#9A9A9A",
+    attrs=alvo?`type="button" data-i="${item.af.indexOf(a)}"`:`type="button" disabled`;
+    return`<button class="${cls}" ${attrs}><span class="v">${esc(texto(a))}</span>${tag}<span class="bar" style="color:${corb}"><i><b style="width:${q}%"></b></i>${q}%${a.prot?` · <span class="pr">${FT.protegido}</span>`:""}</span></button>`};
+  const bloco=(pos,tit)=>{const g=grupo(pos),c=cap(item.r,pos);let h=`<div class="fj-gr"><h3><span>${tit}</span><span>${g.length}/${c}</span></h3>`+g.map(linha).join("");for(let i=g.length;i<c;i++)h+=`<div class="fj-af vazio">${FT.livre}</div>`;return h+"</div>"};
+  const seg=ra.seg,prox=refino+1,ch=prox<=seg?1:CHANCE[prox];
+  let trilha="";for(let n=1;n<=REFINO_MAX;n++)trilha+=`<span class="${n<=refino?"on":n<=seg?"seg":""}"></span>`;
+  el.innerHTML=`<div class="fj-head"><div class="fj-ico" id="fjIco"><img src="${R}img/forja/espada.png" alt="">${refino?`<span class="rf">+${refino}</span>`:""}</div><div>
+    <h3 class="fj-nome">${FT.item}${refino?" +"+refino:""}</h3>
+    <div class="fj-sub">${T.raridade[item.r]} · ${FT.slot} · ${fmt(FT.nivel,{n:80})}</div>
+    ${ra.q>1?`<div class="fj-q">${fmt(FT.qualidade,{raridade:T.raridade[item.r],n:Math.round((ra.q-1)*100)})}</div>`:""}
+    ${refino?`<div class="fj-q rfq">${fmt(FT.refino,{n:refino,p:refino*3})}</div>`:""}</div></div>`
+    +bloco(P,FT.prefixos)+bloco(S,FT.sufixos)
+    +`<div class="fj-big"><div class="n">+${refino}</div><div><h3>${FT.bigorna.titulo}</h3><p>${FT.bigorna.texto}</p><p>${fmt(FT.bigorna.seguro,{n:seg})} · ${refino>=REFINO_MAX?FT.bigorna.maximo:prox<=seg?FT.bigorna.sem_risco:fmt(FT.bigorna.chance,{p:Math.round(ch*100)})}</p><div class="trilha">${trilha}</div></div>
+    <button type="button" class="btn" id="fjMartelo"${refino>=REFINO_MAX?" disabled":""}>${FT.bigorna.martelar}</button></div>`;
+  $("fjRar").querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===item.r));
+  $("fjMoedas").querySelectorAll(".fj-m").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===sel));
+  $("fjGast").textContent=fmt(FT.gastas,{n:gastas});
+  novos=new Set();
+}
+
+/* quem pode ser alvo de cada currency que pede afixo */
+function podeAlvo(m,a){if(m==="sangue")return!a.ab;if(m==="brasao")return!a.ab;return true}
+function gastaProtecao(pos){const p=item.af.find(a=>a.prot&&DEF[a.id].pos===pos);if(p){p.prot=false;return true}return false}
+function usar(m,arg){
+  const af=item.af;let extra="";
+  if(m==="cinza"){const pos=arg;if(grupo(pos).length>=cap(item.r,pos))return msg("cheio",{},"ruim");const a=sortearAfixo(pos,af);if(!a)return msg("nada",{},"ruim");af.push(a);novos.add(a);gastas++;sel=null;render();return msg("brotou",{afixo:esc(texto(a))},"bom")}
+  if(m==="garra"||m==="lingua"){const pos=m==="garra"?P:S,c=grupo(pos).filter(a=>!a.prot);if(!c.length)return msg("nada",{},"ruim");const a=pick(c),t=texto(a);item.af=af.filter(x=>x!==a);if(gastaProtecao(pos))extra=" "+FM.gasta;gastas++;render();return log(`<span class="ruim">${fmt(FM.destruido,{afixo:esc(t)})}</span>${extra}`)}
+  if(m==="essencia"){if(!af.length)return msg("nada",{},"ruim");const pr=af.find(a=>a.prot),total=cap(item.r,P)+cap(item.r,S),piso=Math.ceil(total/2);let nv,ok=false;
+    for(let tent=0;tent<50&&!ok;tent++){nv=pr?[pr]:[];const nP=quantos(item.r,P,[1,2,4,8],pr&&DEF[pr.id].pos===P?1:0),nS=quantos(item.r,S,[1,2,4,8],pr&&DEF[pr.id].pos===S?1:0);preencher(nv,P,nP);preencher(nv,S,nS);ok=nv.length>=piso&&nv.length>0}
+    if(pr)pr.prot=false;item.af=nv;nv.forEach(a=>a!==pr&&novos.add(a));gastas++;render();return log(`<span class="bom">${FM.reforja}</span>${pr?" "+FM.gasta:""}`)}
+  const a=af[arg];if(!a)return;
+  if(m==="sangue"){if(a.ab)return msg("so_valor",{},"ruim");const ts=[a.tier-1,a.tier,a.tier+1].filter(t=>t>=6&&t<=9);a.tier=pick(ts);a.pos=rnd();novos.add(a);gastas++;render();return msg("sangue",{afixo:esc(texto(a))},"bom")}
+  if(m==="icor"){a.pos=rnd();novos.add(a);gastas++;render();return msg("icor",{afixo:esc(texto(a))},"bom")}
+  if(m==="selo"){if(af.some(x=>x.prot))return msg("um_selo",{},"ruim");a.prot=true;gastas++;sel=null;render();return msg("selo",{afixo:esc(texto(a))},"bom")}
+  if(m==="brasao"){if(a.ab)return msg("so_valor",{},"ruim");
+    if(a.tier<9){a.tier++;a.pos=rnd();novos.add(a);gastas++;render();return msg("brasao",{afixo:esc(texto(a))},"bom")}
+    if(af.some(x=>x.ab))return msg("um_abissal",{},"ruim");
+    gastas++;if(rnd()<ABISSAL_CHANCE){a.ab=true;novos.add(a);render();return log(`<span class="ab">${fmt(FM.abissal,{afixo:esc(texto(a))})}</span>`)}
+    render();return msg("abissal_falha",{},"ruim")}
+}
+function escolher(m){
+  sel=sel===m?null:m;render();
+  if(!sel)return log(FT.inicio);
+  const nome=FT.moeda[m][0],desc=`<span class="mute">${FT.moeda[m][1]}</span><br>`;
+  if(m==="cinza")return log(desc+fmt(FT.pede_grupo,{moeda:`<b>${nome}</b>`}),`<div class="esc"><button type="button" class="chip" data-g="${P}">${FT.prefixo}</button><button type="button" class="chip" data-g="${S}">${FT.sufixo}</button><button type="button" class="chip" data-g="">${FT.cancelar}</button></div>`);
+  if(PEDE_AFIXO[m])return log(desc+fmt(FT.pede_afixo,{moeda:`<b>${nome}</b>`}),`<div class="esc"><button type="button" class="chip" data-g="">${FT.cancelar}</button></div>`);
+  usar(m);
+}
+$("fjRar").insertAdjacentHTML("beforeend",Object.keys(RAR).map(r=>`<button type="button" class="chip" data-r="${r}" style="--cr:${COR_RA[r]}" aria-pressed="false">${T.raridade[r]}</button>`).join("")+`<button type="button" class="chip" data-r="">↻ ${FT.novo}</button>`);
+$("fjRar").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;drop(b.dataset.r||item.r);render();log(FT.inicio)});
+$("fjMoedas").innerHTML=MOEDAS.map(m=>`<button type="button" class="fj-m" data-m="${m}" aria-pressed="false"><img src="${R}img/forja/${ICONE[m]}.png" alt="" loading="lazy"><b>${FT.moeda[m][0]}</b><span>${FT.moeda[m][1]}</span></button>`).join("");
+$("fjMoedas").addEventListener("click",e=>{const b=e.target.closest(".fj-m");if(b)escolher(b.dataset.m)});
+$("fjLog").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;if(!b.dataset.g){sel=null;render();return log(FT.inicio)}usar("cinza",b.dataset.g)});
+$("fjItem").addEventListener("click",e=>{
+  if(e.target.closest("#fjMartelo")){
+    if(refino>=REFINO_MAX)return;const seg=RAR[item.r].seg,alvo=refino+1,ch=alvo<=seg?1:CHANCE[alvo],ok=rnd()<ch;
+    if(ok)refino=alvo;else refino=Math.max(seg,refino-1);sel=null;
+    render();const ico=$("fjIco");ico.classList.add("bate");
+    return log(`<span class="${ok?"bom":"ruim"}"><b>+${refino} · ${ok?FT.bigorna.sucesso:FT.bigorna.falha}</b></span>`)}
+  const b=e.target.closest(".fj-af.alvo");if(b&&sel)usar(sel,+b.dataset.i);
+});
+drop("raro");render();log(FT.inicio);
+}
 }
 </script>
 </body>

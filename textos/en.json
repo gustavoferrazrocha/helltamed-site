@@ -112,5 +112,110 @@
     "glutinho": "Gobbler", "verme_de_lama": "Mud Worm", "moedinha_mordedora": "Biting Coin", "bau_faminto": "Hungry Chest",
     "bolha_do_estige": "Styx Bubble", "diabrete_ranzinza": "Grumpy Imp", "vela_herege": "Heretic Candle", "fogo_fatuo": "Will-o'-Wisp of Dis",
     "sanguessuga_rubra": "Crimson Leech", "chifrinho": "Little Horn", "mascara_trapaceira": "Trickster Mask", "lagrima_congelada": "Frozen Tear"
+  },
+  "forja": {
+    "titulo": "Abyssal Forge",
+    "texto": "Try the game's crafting on a level 80 Sword. Each currency does one thing: add, reroll, remove, protect or raise a tier. None of them changes rarity.",
+    "item": "Sword",
+    "slot": "Main Hand",
+    "nivel": "Lv. {n}",
+    "rotulo_raridade": "Drop rarity",
+    "novo": "New drop",
+    "prefixos": "Prefixes",
+    "sufixos": "Suffixes",
+    "livre": "Free slot",
+    "abissal": "ABYSSAL",
+    "protegido": "PROTECTED",
+    "qualidade": "{raridade}: every affix is worth +{n}%",
+    "refino": "Refinement +{n}: everything on the item is worth +{p}%",
+    "poderes": "Forge powers",
+    "gastas": "Currencies spent: {n}",
+    "inicio": "Pick a currency and use it on the item.",
+    "pede_afixo": "{moeda}: click an affix on the item.",
+    "pede_grupo": "{moeda}: where does the power sprout?",
+    "prefixo": "Prefix",
+    "sufixo": "Suffix",
+    "cancelar": "Cancel",
+    "nota": "Simplified version for the website: one level 80 Sword, 8 of the 12 currencies and an endless supply. In the game they drop in hunts, and refining costs ore from the Mine.",
+    "msg": {
+      "brotou": "Sprouted: {afixo}",
+      "destruido": "Destroyed: {afixo}",
+      "sangue": "New tier and value: {afixo}",
+      "icor": "New value: {afixo}",
+      "selo": "Protected: {afixo}",
+      "reforja": "The whole item was reforged.",
+      "brasao": "Up 1 tier: {afixo}",
+      "abissal": "Became ABYSSAL: {afixo}",
+      "abissal_falha": "The Crest failed and crumbled. Nothing changed.",
+      "cheio": "No free slot in that group.",
+      "nada": "No affix can be targeted by this.",
+      "um_selo": "Only one protected affix at a time.",
+      "um_abissal": "Only 1 Abyssal Affix fits on an item.",
+      "so_valor": "The Abyssal Affix doesn't change tier: use the Ichor.",
+      "gasta": "The Seal's protection was spent."
+    },
+    "moeda": {
+      "cinza": [
+        "Infernal Ash",
+        "Adds 1 affix to the group you choose."
+      ],
+      "sangue": [
+        "Condensed Blood",
+        "Rerolls the tier (up to 1 up or down) and the value of 1 affix."
+      ],
+      "icor": [
+        "Boiling Ichor",
+        "Rerolls only the value of 1 affix, same tier."
+      ],
+      "garra": [
+        "Abyssal Claw",
+        "Removes 1 random prefix."
+      ],
+      "lingua": [
+        "Abyssal Tongue",
+        "Removes 1 random suffix."
+      ],
+      "selo": [
+        "Abyssal Seal",
+        "Protects 1 affix from the next removal or reforge of its group."
+      ],
+      "essencia": [
+        "Abyssal Essence",
+        "Reforges the whole item. The protected affix stays."
+      ],
+      "brasao": [
+        "Crest of Ascension",
+        "The chosen affix goes up 1 tier. At T9, 25% chance to become Abyssal."
+      ]
+    },
+    "afixo": {
+      "poder": "{v} Power",
+      "dano_critico": "{v} Crit Damage",
+      "penetracao": "{v} Penetration",
+      "dano_elemental": "{v} Elemental Damage",
+      "dot": "{v} Damage over Time",
+      "add_fogo": "Adds {a} to {b} Fire Damage",
+      "add_trevas": "Adds {a} to {b} Darkness Damage",
+      "poder_fogo": "{v} Fire Power",
+      "chance_critico": "{v} Crit Chance",
+      "roubo": "{v} Life Steal",
+      "velocidade": "{v} Speed",
+      "mana": "{v} Mana Efficiency",
+      "c_queimadura": "{v} Damage against Burn",
+      "c_sangramento": "{v} Damage against Bleed",
+      "c_veneno": "{v} Damage against Poison",
+      "c_imobilizado": "{v} Damage against Immobilized"
+    },
+    "bigorna": {
+      "titulo": "Anvil",
+      "texto": "Each refinement level adds +3% to everything on the item. Up to the rarity's safe level there is no risk; past it, failure drops 1 level.",
+      "martelar": "Hammer",
+      "seguro": "Safe up to +{n}",
+      "chance": "Success chance: {p}%",
+      "sem_risco": "No risk",
+      "maximo": "Max refinement",
+      "sucesso": "THE STEEL ACCEPTED",
+      "falha": "THE EMBER DIED"
+    }
   }
 }

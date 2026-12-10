@@ -49,6 +49,14 @@ Vídeo (`.mp4`/`.webm`) toca mudo e em loop, e pesa bem menos que GIF: prefira p
 Quadros com mídia abrem ampliados ao clicar. As legendas ficam em `midia.*` nos textos (as das telas reaproveitam
 nomes já traduzidos, como `refugio.titulo`).
 
+## Forja (seção `#forja`)
+
+Mini Forja Abissal + Bigorna, só no navegador. Os números ficam no bloco `forja` do script em `src/modelo.html`
+e vêm do jogo: afixos da Espada nível 80 (T6 a T9) de `data/equipamentos/afixos/`, espaços, mínimo e qualidade por
+raridade de `data/balance.json > equipamento`, Afixo Abissal (x1,4, 25% no Brasão) e refino (`data/mina.json > refino`:
+seguro por raridade, chance acima dele, +3% por nível). Ícones em `img/forja/` (copiados de `assets/currencies/`).
+Textos na chave `forja` dos JSON. Se o jogo mudar esses números, atualize as tabelas `AF` e `RAR` à mão.
+
 ## Adicionar um idioma
 
 Copie `textos/en.json` para `textos/<codigo>.json`, traduza, preencha `_idioma` e acrescente o código em `site.json`.
