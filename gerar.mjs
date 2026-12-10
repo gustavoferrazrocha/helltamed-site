@@ -63,6 +63,9 @@ function pagina({ codigo, j }) {
   const dados = JSON.stringify({ el: j.el, raridade: j.raridade, papel: j.papel, criatura: j.criatura, pet: j.pet, circulos: j.lista_circulos, ui: j.ui }).replace(/</g, "\\u003c");
   const especiais = {
     raiz: "../",
+    // og:image e twitter:image precisam de endereço absoluto; sem "url" no site.json, caem para relativo
+    url_img: temUrl ? url : "../",
+    meta_url: temUrl ? `<meta property="og:url" content="${url}${codigo}/">\n` : "",
     html_lang: lang,
     og_locale: j._idioma.og_locale,
     nome_idioma: esc(j._idioma.curto),
@@ -90,6 +93,18 @@ function raiz() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hell Tamed</title>
+<meta property="og:title" content="Hell Tamed">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hell Tamed">
+${temUrl ? `<meta property="og:url" content="${url}">\n` : ""}<meta property="og:image" content="${temUrl ? url : ""}img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${temUrl ? url : ""}img/og.jpg">
+<meta name="theme-color" content="#101012">
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="512x512" href="img/icone-512.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 ${alternativos(null)}
 <script>
 (function(){var L=${JSON.stringify(codigos)},B=${JSON.stringify(porBase)},s=null;
