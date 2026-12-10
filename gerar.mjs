@@ -69,6 +69,8 @@ function botoesFinais(j) {
   if (LINKS.discord) b.push(`<a class="btn${b.length ? " ghost" : ""}" ${fora(LINKS.discord)}>${esc(j.final.discord)}</a>`);
   // Sem Steam nem Discord, a chamada final fica como antes: criaturas e topo.
   if (!b.length) b.push(`<a class="btn" href="#criaturas">${esc(j.final.cta)}</a>`, `<a class="btn ghost" href="#topo">${esc(j.final.topo)}</a>`);
+  // Só um dos dois: o segundo botão volta a ser o das criaturas.
+  else if (b.length === 1) b.push(`<a class="btn ghost" href="#criaturas">${esc(j.final.cta)}</a>`);
   return b.join("");
 }
 function redes(j) {
