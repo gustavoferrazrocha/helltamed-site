@@ -4,7 +4,7 @@
     "titulo": "Hell Tamed: GDR collezionistico con combattimenti tattici automatici",
     "descricao": "Doma creature, schiera una squadra di quattro su una griglia 3x3 e discendi i Nove Cerchi dell'Inferno. Combattimenti automatici in tempo reale, combo e Ultimate."
   },
-  "nav": { "rotulo": "Principale", "como": "Come funziona", "combate": "Combattimento", "criaturas": "Creature", "circulos": "I Cerchi", "sistemas": "Sistemi", "duvidas": "FAQ", "idioma": "Lingua" },
+  "nav": { "rotulo": "Principale", "como": "Come funziona", "combate": "Combattimento", "criaturas": "Creature", "circulos": "I Cerchi", "sistemas": "Sistemi", "duvidas": "FAQ", "idioma": "Lingua", "midia": "Media" },
   "hero": {
     "lema": "Nessuno scende da solo.",
     "texto": "Un GDR collezionistico con combattimenti tattici automatici. Doma creature, schiera una squadra di quattro sulla griglia e discendi i Nove Cerchi dell'Inferno. Vince chi costruisce la squadra giusta, non chi clicca più veloce."
@@ -25,6 +25,7 @@
   "passo2": { "titulo": "Scendi in una caccia", "texto": "Scegli la regione e la difficoltà. Cinque ondate in 3-5 minuti, che si ripetono in loop." },
   "passo3": { "titulo": "Raccogli il bottino", "texto": "Equipaggiamento, materiali, copie e, con un po' di fortuna, una creatura selvatica disposta a combattere al tuo fianco." },
   "passo4": { "titulo": "Investi e scendi più a fondo", "texto": "Livelli, Risvegli, Forgia e Marchi. Raccogli il Sigillo del Signore e affronta il boss del Cerchio." },
+  "midia": { "titulo": "Guarda il gioco in azione", "texto": "Screenshot e GIF presi direttamente dal gioco in sviluppo. Le immagini arriveranno qui man mano che Hell Tamed prende forma.", "captura": "Screenshot", "em_breve": "In arrivo", "leg_hunt": "Una caccia: combo a catena e Ultimate", "leg_time": "Schierare la squadra sulla griglia 3x3", "anterior": "Precedente", "proximo": "Successiva", "fechar": "Chiudi" },
   "combate": { "titulo": "Combattimento tattico in tempo reale" },
   "regra1": { "icone": "A", "titulo": "ATB continuo, niente turni", "texto": "Ogni creatura ha la sua barra. Più Velocità significa agire più spesso. L'Auto è attivo; tu scegli solo quando lanciare ogni Ultimate e su quale bersaglio." },
   "regra2": { "icone": "C", "titulo": "Catene di combo", "texto": "L'Attacco Base applica una condizione. Gli alleati che vi reagiscono inseguono il bersaglio uno dopo l'altro, e la catena riempie il mana della squadra." },

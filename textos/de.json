@@ -4,7 +4,7 @@
     "titulo": "Hell Tamed: Sammel-RPG mit automatischen Taktikkämpfen",
     "descricao": "Zähme Kreaturen, stelle ein Viererteam auf einem 3x3-Raster auf und steige durch die Neun Kreise der Hölle hinab. Automatische Echtzeitkämpfe, Kombos und Ultimates."
   },
-  "nav": { "rotulo": "Hauptmenü", "como": "So funktioniert's", "combate": "Kampf", "criaturas": "Kreaturen", "circulos": "Die Kreise", "sistemas": "Systeme", "duvidas": "FAQ", "idioma": "Sprache" },
+  "nav": { "rotulo": "Hauptmenü", "como": "So funktioniert's", "combate": "Kampf", "criaturas": "Kreaturen", "circulos": "Die Kreise", "sistemas": "Systeme", "duvidas": "FAQ", "idioma": "Sprache", "midia": "Medien" },
   "hero": {
     "lema": "Niemand steigt allein hinab.",
     "texto": "Ein Sammel-RPG mit automatischen Taktikkämpfen. Zähme Kreaturen, stelle ein Viererteam auf dem Raster auf und steige durch die Neun Kreise der Hölle hinab. Es gewinnt, wer das richtige Team baut, nicht wer am schnellsten klickt."
@@ -25,6 +25,7 @@
   "passo2": { "titulo": "Steig in eine Jagd hinab", "texto": "Wähle Region und Schwierigkeit. Fünf Wellen in 3 bis 5 Minuten, die sich in einer Schleife wiederholen." },
   "passo3": { "titulo": "Sammle die Beute", "texto": "Ausrüstung, Materialien, Kopien und mit Glück eine wilde Kreatur, die an deiner Seite kämpfen will." },
   "passo4": { "titulo": "Investiere und steig tiefer", "texto": "Stufen, Erweckungen, Schmiede und Marken. Sammle das Siegel des Fürsten und stelle dich dem Boss des Kreises." },
+  "midia": { "titulo": "Das Spiel in Bewegung", "texto": "Screenshots und GIFs direkt aus dem Spiel in Entwicklung. Neue Bilder kommen hierher, während Hell Tamed Gestalt annimmt.", "captura": "Screenshot", "em_breve": "Demnächst", "leg_hunt": "Eine Jagd: Kombo-Ketten und Ultimate", "leg_time": "Das Team im 3x3-Raster aufstellen", "anterior": "Zurück", "proximo": "Weiter", "fechar": "Schließen" },
   "combate": { "titulo": "Taktischer Echtzeitkampf" },
   "regra1": { "icone": "A", "titulo": "Durchgehendes ATB, keine Züge", "texto": "Jede Kreatur hat ihren eigenen Balken. Hohes Tempo heißt öfter handeln. Der Automodus ist an; du wählst nur, wann jede Ultimate ausgelöst wird und auf welches Ziel." },
   "regra2": { "icone": "K", "titulo": "Kombo-Ketten", "texto": "Der Basisangriff verursacht einen Zustand. Verbündete, die darauf reagieren, verfolgen das Ziel nacheinander, und die Kette füllt das Mana des Teams." },

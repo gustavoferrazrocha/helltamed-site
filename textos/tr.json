@@ -4,7 +4,7 @@
     "titulo": "Hell Tamed: otomatik taktik savaşlı yaratık toplama RPG'si",
     "descricao": "Yaratıkları evcilleştir, 3x3 ızgaraya dört kişilik bir takım kur ve Cehennem'in Dokuz Çemberi'ne in. Gerçek zamanlı otomatik savaşlar, komboler ve Ultimate'ler."
   },
-  "nav": { "rotulo": "Ana menü", "como": "Nasıl oynanır", "combate": "Savaş", "criaturas": "Yaratıklar", "circulos": "Çemberler", "sistemas": "Sistemler", "duvidas": "SSS", "idioma": "Dil" },
+  "nav": { "rotulo": "Ana menü", "como": "Nasıl oynanır", "combate": "Savaş", "criaturas": "Yaratıklar", "circulos": "Çemberler", "sistemas": "Sistemler", "duvidas": "SSS", "idioma": "Dil", "midia": "Medya" },
   "hero": {
     "lema": "Kimse tek başına inmez.",
     "texto": "Otomatik taktik savaşlı bir yaratık toplama RPG'si. Yaratıkları evcilleştir, ızgaraya dört kişilik bir takım yerleştir ve Cehennem'in Dokuz Çemberi'ne in. Kazanan en hızlı tıklayan değil, doğru takımı kuran olur."
@@ -25,6 +25,7 @@
   "passo2": { "titulo": "Ava in", "texto": "Bölgeyi ve zorluğu seç. 3 ila 5 dakikada 5 dalga, döngü halinde tekrarlanır." },
   "passo3": { "titulo": "Ganimeti topla", "texto": "Ekipman, malzeme, kopyalar ve şansın varsa yanında savaşmayı kabul eden vahşi bir yaratık." },
   "passo4": { "titulo": "Yatırım yap ve daha derine in", "texto": "Seviye, Uyanışlar, Demirhane ve İşaretler. Efendi'nin Mührü'nü topla ve Çember'in boss'uyla yüzleş." },
+  "midia": { "titulo": "Oyunu hareket halinde gör", "texto": "Geliştirilmekte olan oyundan doğrudan ekran görüntüleri ve GIF'ler. Hell Tamed şekillendikçe yeni görseller buraya eklenecek.", "captura": "Ekran görüntüsü", "em_breve": "Yakında", "leg_hunt": "Bir av: zincirleme kombolar ve Ultimate", "leg_time": "Takımı 3x3 ızgarada kurmak", "anterior": "Önceki", "proximo": "Sonraki", "fechar": "Kapat" },
   "combate": { "titulo": "Gerçek zamanlı taktik savaş" },
   "regra1": { "icone": "A", "titulo": "Kesintisiz ATB, tur yok", "texto": "Her yaratığın kendi çubuğu var. Yüksek Hız daha sık hamle demek. Otomatik mod açık gelir; sen sadece her Ultimate'i ne zaman ve hangi hedefe atacağını seçersin." },
   "regra2": { "icone": "K", "titulo": "Kombo zincirleri", "texto": "Temel Saldırı bir durum uygular. Bu duruma tepki veren müttefikler hedefi peş peşe kovalar ve zincir takımın manasını doldurur." },
